@@ -15917,7 +15917,21 @@
    "fabric": "PC2082ECO",
    "fabName": "BROWN SUSTAINABLE 65/35 POLY/COTTON (X133 - AM300)",
    "std": 164
+  },
+  {
+   "ref": "WO-2064",
+   "code": "OHCTTLINCOLN3803",
+   "desc": "BLACK LINCOLN SLIM FIT TROUSER SZ 38\" - TALL LEG",
+   "qty": 5,
+   "due": "2026-12-09",
+   "created": "2026-11-30",
+   "printedAt": "2026-11-30",
+   "customer": "",
+   "k": "WO-2064|OHCTTLINCOLN3803|PCFLEXI03",
+   "fabric": "PCFLEXI03",
+   "fabName": "BLACK FLEXI STRETCH - 65/35 POLY COTTON - 220gm 145cm",
+   "std": 6.9
   }
  ],
- "savedAt": "2026-11-30T12:33:54.100Z"
+ "savedAt": "2026-11-30T12:35:12.174Z"
 }
