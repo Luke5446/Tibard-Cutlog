@@ -62,8 +62,7 @@
    "std": 37.2,
    "why": "printed more than a week before the cutting log began: cut before there was a list",
    "created": "2026-09-04",
-   "revivedAt": "2026-10-01",
-   "cancelledAt": "2026-11-30"
+   "revivedAt": "2026-11-30"
   },
   {
    "ref": "WO-1053",
@@ -13363,7 +13362,7 @@
    "fabName": "Navy 100% polyester mesh (Philip Whitfield & Sons) — oval crown, rating 0.04 m as the red",
    "std": 9.92,
    "extra": true,
-   "cancelledAt": "2026-11-30"
+   "revivedAt": "2026-11-30"
   },
   {
    "ref": "WO-1861",
@@ -15692,5 +15691,5 @@
    "std": 48.5
   }
  ],
- "savedAt": "2026-11-30T08:51:14.567Z"
+ "savedAt": "2026-11-30T09:04:37.266Z"
 }
