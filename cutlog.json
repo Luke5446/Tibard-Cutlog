@@ -15808,7 +15808,21 @@
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
    "std": 10.68
+  },
+  {
+   "ref": "WO-2059",
+   "code": "OHAPP078601",
+   "desc": "WHITE 100% COTTON UTILITY BIB APRON BASE",
+   "qty": 12,
+   "due": "2026-12-04",
+   "created": "2026-11-30",
+   "printedAt": "2026-11-30",
+   "customer": "",
+   "k": "WO-2059|OHAPP078601|CO5001ECO",
+   "fabric": "CO5001ECO",
+   "fabName": "WHITE 100% SUSTAINABLE COTTON (X149 - AM 5)",
+   "std": 10.08
   }
  ],
- "savedAt": "2026-11-30T10:46:23.621Z"
+ "savedAt": "2026-11-30T10:54:10.733Z"
 }
