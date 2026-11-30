@@ -15676,7 +15676,21 @@
    "fabName": "Cocoa 100% organic cotton 260 gsm X149ECO-AM307 (Tiajo) — waist ties, rating 0.10 m",
    "std": 0.4,
    "extra": true
+  },
+  {
+   "ref": "WO-2051",
+   "code": "OHAP300503PCL",
+   "desc": "BLACK POLY/COTTON 6\" LONGER BIB APRON",
+   "qty": 50,
+   "due": "2026-12-23",
+   "created": "2026-11-30",
+   "printedAt": "2026-11-30",
+   "customer": "",
+   "k": "WO-2051|OHAP300503PCL|PC2003ECO",
+   "fabric": "PC2003ECO",
+   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
+   "std": 48.5
   }
  ],
- "savedAt": "2026-11-30T08:47:38.013Z"
+ "savedAt": "2026-11-30T08:51:14.567Z"
 }
