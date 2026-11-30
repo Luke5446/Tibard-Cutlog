@@ -15647,7 +15647,36 @@
    "cutAt": "2026-11-26",
    "at": "2026-11-26T15:53:27.361Z",
    "metres": 13.6
+  },
+  {
+   "ref": "S-OH118258-Pt1",
+   "code": "OHAP3005241/222CTDR",
+   "desc": "SLATE GREY 100% COTTON BIB APRON WITH COCOA FABRIC TIES - NO NECK STRAP",
+   "qty": 4,
+   "due": "2026-12-09",
+   "created": "2026-11-30",
+   "printedAt": "2026-11-30",
+   "customer": "Seasonality Ltd",
+   "k": "S-OH118258-Pt1|OHAP3005241/222CTDR|CO5241ECO",
+   "fabric": "CO5241ECO",
+   "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
+   "std": 4.12
+  },
+  {
+   "ref": "S-OH118258-Pt1",
+   "code": "OHAP3005241/222CTDR",
+   "desc": "SLATE GREY 100% COTTON BIB APRON WITH COCOA FABRIC TIES - NO NECK STRAP",
+   "qty": 4,
+   "due": "2026-12-09",
+   "created": "2026-11-30",
+   "printedAt": "2026-11-30",
+   "customer": "Seasonality Ltd",
+   "k": "S-OH118258-Pt1|OHAP3005241/222CTDR|CO5222ECO",
+   "fabric": "CO5222ECO",
+   "fabName": "Cocoa 100% organic cotton 260 gsm X149ECO-AM307 (Tiajo) — waist ties, rating 0.10 m",
+   "std": 0.4,
+   "extra": true
   }
  ],
- "savedAt": "2026-11-30T08:42:29.504Z"
+ "savedAt": "2026-11-30T08:47:38.013Z"
 }
