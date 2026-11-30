@@ -15828,7 +15828,21 @@
    "fabric": "CO5001ECO",
    "fabName": "WHITE 100% SUSTAINABLE COTTON (X149 - AM 5)",
    "std": 10.08
+  },
+  {
+   "ref": "WO-2060",
+   "code": "OHCJCUMBRIA3601",
+   "desc": "WHITE L/S PRESS STUD CUMBRIA CHEF JACKET SZ 36\"",
+   "qty": 10,
+   "due": "2026-12-08",
+   "created": "2026-11-30",
+   "printedAt": "2026-11-30",
+   "customer": "",
+   "k": "WO-2060|OHCJCUMBRIA3601|PC2001ECO",
+   "fabric": "PC2001ECO",
+   "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
+   "std": 14.8
   }
  ],
- "savedAt": "2026-11-30T11:46:11.043Z"
+ "savedAt": "2026-11-30T12:01:53.191Z"
 }
