@@ -15828,7 +15828,13 @@
    "k": "WO-2058|OHCTTLANCASHIREXXL03|PC2003ECO",
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 10.68
+   "std": 10.68,
+   "cutAt": "2026-11-30",
+   "at": "2026-11-30T15:03:37.103Z",
+   "metres": 12.46,
+   "qtyCut": 7,
+   "note": "7 CUT 12.74",
+   "adjustedAt": "2026-11-30T15:03:37.103Z"
   },
   {
    "ref": "WO-2059",
@@ -15987,5 +15993,5 @@
    "std": 8.28
   }
  ],
- "savedAt": "2026-11-30T14:34:03.439Z"
+ "savedAt": "2026-11-30T15:03:37.103Z"
 }
