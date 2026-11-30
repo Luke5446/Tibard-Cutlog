@@ -15859,7 +15859,51 @@
    "fabric": "CO5241ECO",
    "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
    "std": 51.5
+  },
+  {
+   "ref": "WO-2062",
+   "code": "OHAP3005241/222CTLC",
+   "desc": "SLATE GREY LEATHER ADJ NECK STRAP WITH CLASPS, COCOA TIES",
+   "qty": 20,
+   "due": "2026-12-22",
+   "created": "2026-11-30",
+   "printedAt": "2026-11-30",
+   "customer": "",
+   "k": "WO-2062|OHAP3005241/222CTLC|CO5241ECO",
+   "fabric": "CO5241ECO",
+   "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
+   "std": 20.6
+  },
+  {
+   "ref": "WO-2062",
+   "code": "OHAP3005241/222CTLC",
+   "desc": "SLATE GREY LEATHER ADJ NECK STRAP WITH CLASPS, COCOA TIES",
+   "qty": 20,
+   "due": "2026-12-22",
+   "created": "2026-11-30",
+   "printedAt": "2026-11-30",
+   "customer": "",
+   "k": "WO-2062|OHAP3005241/222CTLC|CO5222ECO",
+   "fabric": "CO5222ECO",
+   "fabName": "Cocoa 100% organic cotton 260 gsm X149ECO-AM307 (Tiajo) — waist ties, rating 0.10 m",
+   "std": 2,
+   "extra": true
+  },
+  {
+   "ref": "WO-2062",
+   "code": "OHAP3005241/222CTLC",
+   "desc": "SLATE GREY LEATHER ADJ NECK STRAP WITH CLASPS, COCOA TIES",
+   "qty": 20,
+   "due": "2026-12-22",
+   "created": "2026-11-30",
+   "printedAt": "2026-11-30",
+   "customer": "",
+   "k": "WO-2062|OHAP3005241/222CTLC|LEATHERHIDE",
+   "fabric": "LEATHERHIDE",
+   "fabName": "Leather for the neck strap — cut 62 cm x 2.5 cm (0.021 of a hide, All Costings)",
+   "std": 0.42,
+   "extra": true
   }
  ],
- "savedAt": "2026-11-30T12:32:02.599Z"
+ "savedAt": "2026-11-30T12:32:56.867Z"
 }
