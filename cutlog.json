@@ -14903,7 +14903,13 @@
    "k": "S-OH118161-Pt1|OHSTRAP07|CO5007",
    "fabric": "CO5007",
    "fabName": "RED 3110 COTTON 255GSM 150CM",
-   "std": 5.75
+   "std": 5.75,
+   "cutAt": "2026-12-01",
+   "at": "2026-12-01T15:34:22.724Z",
+   "metres": 7.13,
+   "qtyCut": 31,
+   "note": "31 CUT 5.85 USED",
+   "adjustedAt": "2026-12-01T15:34:22.724Z"
   },
   {
    "ref": "WO-2004",
@@ -16386,5 +16392,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-01T15:00:19.106Z"
+ "savedAt": "2026-12-01T15:34:22.724Z"
 }
