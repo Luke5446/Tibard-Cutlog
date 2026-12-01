@@ -16355,7 +16355,36 @@
    "fabric": "CO5224DEN",
    "fabName": "MURRAY INDIGO DENIM 100% COTTON 315GM",
    "std": 17.76
+  },
+  {
+   "ref": "WO-2098",
+   "code": "OHCJSMDEVON5201",
+   "desc": "WHITE S/S RING STUD MESH BACK DEVON CHEF JACKET SZ 52\"",
+   "qty": 10,
+   "due": "2026-12-07",
+   "created": "2026-12-01",
+   "printedAt": "2026-12-01",
+   "customer": "",
+   "k": "WO-2098|OHCJSMDEVON5201|PC14001",
+   "fabric": "PC14001",
+   "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
+   "std": 12.5
+  },
+  {
+   "ref": "WO-2098",
+   "code": "OHCJSMDEVON5201",
+   "desc": "WHITE S/S RING STUD MESH BACK DEVON CHEF JACKET SZ 52\"",
+   "qty": 10,
+   "due": "2026-12-07",
+   "created": "2026-12-01",
+   "printedAt": "2026-12-01",
+   "customer": "",
+   "k": "WO-2098|OHCJSMDEVON5201|MESH2290901",
+   "fabric": "MESH2290901",
+   "fabName": "Coolmax mesh fabric qual 22909 white",
+   "std": 2.8,
+   "extra": true
   }
  ],
- "savedAt": "2026-12-01T14:59:31.269Z"
+ "savedAt": "2026-12-01T15:00:19.106Z"
 }
