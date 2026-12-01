@@ -16327,7 +16327,21 @@
    "fabric": "PCFLEXI03",
    "fabName": "BLACK FLEXI STRETCH - 65/35 POLY COTTON - 220gm 145cm",
    "std": 5.44
+  },
+  {
+   "ref": "WO-2096",
+   "code": "AP300501",
+   "desc": "WHITE 100% COTTON BIB APRON 28\" WIDE",
+   "qty": 50,
+   "due": "2026-12-07",
+   "created": "2026-12-01",
+   "printedAt": "2026-12-01",
+   "customer": "",
+   "k": "WO-2096|AP300501|CO5001ECO",
+   "fabric": "CO5001ECO",
+   "fabName": "WHITE 100% SUSTAINABLE COTTON (X149 - AM 5)",
+   "std": 26.5
   }
  ],
- "savedAt": "2026-12-01T14:48:06.205Z"
+ "savedAt": "2026-12-01T14:55:31.512Z"
 }
