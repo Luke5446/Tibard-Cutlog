@@ -15800,7 +15800,10 @@
    "k": "WO-2056|OHCJSMDEVON4601|PC14001",
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
-   "std": 21.2
+   "std": 21.2,
+   "cutAt": "2026-12-01",
+   "at": "2026-12-01T08:53:07.314Z",
+   "metres": 21.2
   },
   {
    "ref": "WO-2056",
@@ -16214,5 +16217,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-01T08:53:02.723Z"
+ "savedAt": "2026-12-01T08:53:07.314Z"
 }
