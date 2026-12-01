@@ -7597,7 +7597,10 @@
    "k": "WO-1574|OHAPP0534224DEN|CO5224DEN",
    "fabric": "CO5224DEN",
    "fabName": "MURRAY INDIGO DENIM 100% COTTON 315GM",
-   "std": 8.88
+   "std": 8.88,
+   "cutAt": "2026-12-01",
+   "at": "2026-12-01T10:53:11.830Z",
+   "metres": 8.88
   },
   {
    "ref": "WO-1576",
@@ -16269,5 +16272,5 @@
    "std": 2.3
   }
  ],
- "savedAt": "2026-12-01T10:47:15.006Z"
+ "savedAt": "2026-12-01T10:53:11.830Z"
 }
