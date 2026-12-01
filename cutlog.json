@@ -16341,7 +16341,21 @@
    "fabric": "CO5001ECO",
    "fabName": "WHITE 100% SUSTAINABLE COTTON (X149 - AM 5)",
    "std": 26.5
+  },
+  {
+   "ref": "WO-2097",
+   "code": "OHAPP0534224DEN",
+   "desc": "INDIGO DENIM ADJ NECK STRAP BIB APRON + CENTRE FRONT POCKET",
+   "qty": 32,
+   "due": "2026-12-23",
+   "created": "2026-12-01",
+   "printedAt": "2026-12-01",
+   "customer": "",
+   "k": "WO-2097|OHAPP0534224DEN|CO5224DEN",
+   "fabric": "CO5224DEN",
+   "fabName": "MURRAY INDIGO DENIM 100% COTTON 315GM",
+   "std": 17.76
   }
  ],
- "savedAt": "2026-12-01T14:55:31.512Z"
+ "savedAt": "2026-12-01T14:59:31.269Z"
 }
