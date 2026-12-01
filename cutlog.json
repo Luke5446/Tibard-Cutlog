@@ -16131,7 +16131,21 @@
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 0.77,
    "extra": true
+  },
+  {
+   "ref": "WO-2080",
+   "code": "OHAP052031",
+   "desc": "NAVY/WHTE 100% COTTON ADJUSTABLE STRAP BUTCHERS BIB APRON",
+   "qty": 200,
+   "due": "2026-12-14",
+   "created": "2026-12-01",
+   "printedAt": "2026-12-01",
+   "customer": "",
+   "k": "WO-2080|OHAP052031|CO6030",
+   "fabric": "CO6030",
+   "fabName": "NAVY/WHITE STRIPE 3110 COTTON 255GSM 91CM WIDE - discharge",
+   "std": 206
   }
  ],
- "savedAt": "2026-12-01T08:09:42.251Z"
+ "savedAt": "2026-12-01T08:10:39.795Z"
 }
