@@ -16174,7 +16174,36 @@
    "fabName": "Coolmax mesh fabric qual 22909 white cut side /underarm panel x 2 pair",
    "std": 0.06,
    "extra": true
+  },
+  {
+   "ref": "WO-2083",
+   "code": "WAGHTM016007",
+   "desc": "RED/MESH VELCRO FASTEN ONE SIZE SKULL CAP + WAGAMAMA LOGO",
+   "qty": 50,
+   "due": "2026-12-15",
+   "created": "2026-12-01",
+   "printedAt": "2026-12-01",
+   "customer": "",
+   "k": "WO-2083|WAGHTM016007|PC2X13307",
+   "fabric": "PC2X13307",
+   "fabName": "RED POLY/COTTON 200G (X133 COLOUR 111)",
+   "std": 7.5
+  },
+  {
+   "ref": "WO-2083",
+   "code": "WAGHTM016007",
+   "desc": "RED/MESH VELCRO FASTEN ONE SIZE SKULL CAP + WAGAMAMA LOGO",
+   "qty": 50,
+   "due": "2026-12-15",
+   "created": "2026-12-01",
+   "printedAt": "2026-12-01",
+   "customer": "",
+   "k": "WO-2083|WAGHTM016007|MESHPW31407",
+   "fabric": "MESHPW31407",
+   "fabName": "Red 100% polyester mesh (Philip Whitfield & Sons) — oval crown, rating 0.04 m",
+   "std": 2,
+   "extra": true
   }
  ],
- "savedAt": "2026-12-01T08:11:19.007Z"
+ "savedAt": "2026-12-01T08:33:38.367Z"
 }
