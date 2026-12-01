@@ -16045,7 +16045,21 @@
    "fabric": "CO5015ECO",
    "fabName": "NAVY 100% SUSTAINABLE COTTON (X149 - AM303)",
    "std": 7
+  },
+  {
+   "ref": "WO-2076",
+   "code": "OHAPP0535110/DS",
+   "desc": "PUTTY CROSSOVER BIB APRON BASE + 2 HIP POCKETS",
+   "qty": 38,
+   "due": "2026-12-08",
+   "created": "2026-12-01",
+   "printedAt": "2026-12-01",
+   "customer": "",
+   "k": "WO-2076|OHAPP0535110/DS|CO5364ECO",
+   "fabric": "CO5364ECO",
+   "fabName": "PUTTY 100% SUSTAINABLE COTTON (X149 - AM305)",
+   "std": 20.92
   }
  ],
- "savedAt": "2026-12-01T08:04:17.233Z"
+ "savedAt": "2026-12-01T08:06:02.083Z"
 }
