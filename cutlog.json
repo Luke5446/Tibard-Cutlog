@@ -14808,7 +14808,10 @@
    "k": "WO-1995|OHCJSMCHESHIRE3801|PC14001",
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
-   "std": 11.8
+   "std": 11.8,
+   "cutAt": "2026-12-01",
+   "at": "2026-12-01T09:35:33.262Z",
+   "metres": 11.8
   },
   {
    "ref": "WO-1995",
@@ -16220,5 +16223,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-01T09:35:28.974Z"
+ "savedAt": "2026-12-01T09:35:33.262Z"
 }
