@@ -16145,7 +16145,36 @@
    "fabric": "CO6030",
    "fabName": "NAVY/WHITE STRIPE 3110 COTTON 255GSM 91CM WIDE - discharge",
    "std": 206
+  },
+  {
+   "ref": "WO-2081",
+   "code": "OHLCJHAMPSHIRE0801",
+   "desc": "WHITE LADIES L/S HAMPSHIRE FLY FRONT ZIP CHEF JACKET SZ 08",
+   "qty": 2,
+   "due": "2026-12-14",
+   "created": "2026-12-01",
+   "printedAt": "2026-12-01",
+   "customer": "",
+   "k": "WO-2081|OHLCJHAMPSHIRE0801|PC14001",
+   "fabric": "PC14001",
+   "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
+   "std": 2.02
+  },
+  {
+   "ref": "WO-2081",
+   "code": "OHLCJHAMPSHIRE0801",
+   "desc": "WHITE LADIES L/S HAMPSHIRE FLY FRONT ZIP CHEF JACKET SZ 08",
+   "qty": 2,
+   "due": "2026-12-14",
+   "created": "2026-12-01",
+   "printedAt": "2026-12-01",
+   "customer": "",
+   "k": "WO-2081|OHLCJHAMPSHIRE0801|MESH2290901",
+   "fabric": "MESH2290901",
+   "fabName": "Coolmax mesh fabric qual 22909 white cut side /underarm panel x 2 pair",
+   "std": 0.06,
+   "extra": true
   }
  ],
- "savedAt": "2026-12-01T08:10:39.795Z"
+ "savedAt": "2026-12-01T08:11:19.007Z"
 }
