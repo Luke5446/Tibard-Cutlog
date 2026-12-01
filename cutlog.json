@@ -13871,7 +13871,10 @@
    "fabric": "MESH2290901",
    "fabName": "Coolmax mesh fabric qual 22909 white cut side /underarm panel x 2 pair",
    "std": 0.12,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-12-01",
+   "at": "2026-12-01T08:35:12.969Z",
+   "metres": 0.12
   },
   {
    "ref": "WO-1898",
@@ -16208,5 +16211,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-01T08:35:09.876Z"
+ "savedAt": "2026-12-01T08:35:12.969Z"
 }
