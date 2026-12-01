@@ -16088,7 +16088,21 @@
    "fabName": "Coolmax mesh fabric qual 22909 white cut side panel X 1 pair + cut underarm panel X 1 pair",
    "std": 1.26,
    "extra": true
+  },
+  {
+   "ref": "WO-2078",
+   "code": "OHAPP054415",
+   "desc": "NAVY 100% COTTON ADJ BIB APRON, SELF FABRIC TIES + POCKET",
+   "qty": 90,
+   "due": "2026-12-23",
+   "created": "2026-12-01",
+   "printedAt": "2026-12-01",
+   "customer": "",
+   "k": "WO-2078|OHAPP054415|CO5015ECO",
+   "fabric": "CO5015ECO",
+   "fabName": "NAVY 100% SUSTAINABLE COTTON (X149 - AM303)",
+   "std": 92.7
   }
  ],
- "savedAt": "2026-12-01T08:06:49.717Z"
+ "savedAt": "2026-12-01T08:08:33.123Z"
 }
