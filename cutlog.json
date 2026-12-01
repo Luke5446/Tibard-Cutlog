@@ -16031,7 +16031,21 @@
    "fabric": "CO5015ECO",
    "fabName": "NAVY 100% SUSTAINABLE COTTON (X149 - AM303)",
    "std": 24.3
+  },
+  {
+   "ref": "WO-2075",
+   "code": "OHSTRAP15WAIST",
+   "desc": "NAVY DETACHABLE SHORT WAIST STRAP",
+   "qty": 50,
+   "due": "2026-12-07",
+   "created": "2026-12-01",
+   "printedAt": "2026-12-01",
+   "customer": "",
+   "k": "WO-2075|OHSTRAP15WAIST|CO5015ECO",
+   "fabric": "CO5015ECO",
+   "fabName": "NAVY 100% SUSTAINABLE COTTON (X149 - AM303)",
+   "std": 7
   }
  ],
- "savedAt": "2026-12-01T08:03:39.821Z"
+ "savedAt": "2026-12-01T08:04:17.233Z"
 }
