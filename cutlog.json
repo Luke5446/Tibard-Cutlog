@@ -15741,7 +15741,10 @@
    "k": "WO-2052|OHAPP0544222|CO5222ECO",
    "fabric": "CO5222ECO",
    "fabName": "COCOA BROWN 100% SUSTAINABLE COTTON (X149 - AMN307)",
-   "std": 51.5
+   "std": 51.5,
+   "cutAt": "2026-12-01",
+   "at": "2026-12-01T10:15:34.541Z",
+   "metres": 51.5
   },
   {
    "ref": "WO-2053",
@@ -16252,5 +16255,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-01T10:04:32.794Z"
+ "savedAt": "2026-12-01T10:15:34.541Z"
 }
