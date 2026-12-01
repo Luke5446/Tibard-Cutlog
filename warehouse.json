@@ -22709,7 +22709,37 @@
    "qty": 16,
    "desc": "NAVY 100% COTTON ADJ BIB APRON, SELF FABRIC TIES + POCKET",
    "bookedAt": "2026-11-30T17:18:13.014Z"
+  },
+  {
+   "k": "book|WO-1814|CT3082MM03|2026-12-01|20",
+   "kind": "book",
+   "ref": "WO-1814",
+   "code": "CT3082MM03",
+   "completed": "2026-12-01",
+   "qty": 20,
+   "desc": "BLACK CHEFS ELASTICATED DRAWSTRING TROUSERS SZ MED (30-32\")",
+   "bookedAt": "2026-12-01T16:44:41.490Z"
+  },
+  {
+   "k": "book|WO-2022|AP300501|2026-12-01|36",
+   "kind": "book",
+   "ref": "WO-2022",
+   "code": "AP300501",
+   "completed": "2026-12-01",
+   "qty": 36,
+   "desc": "WHITE 100% COTTON BIB APRON 28\" WIDE",
+   "bookedAt": "2026-12-01T16:44:41.490Z"
+  },
+  {
+   "k": "book|S-TIB875896-Pt1|CTT3082LL03|2026-12-01|3",
+   "kind": "book",
+   "ref": "S-TIB875896-Pt1",
+   "code": "CTT3082LL03",
+   "completed": "2026-12-01",
+   "qty": 3,
+   "desc": "BLACK ELASTICATED/DRAWSTRING CHEF TROUSERS WITH SIDE SEAM POCKETS SZ LARGE (34\"-36\") - TALL LEG",
+   "bookedAt": "2026-12-01T16:44:41.490Z"
   }
  ],
- "savedAt": "2026-11-30T17:18:13.403Z"
+ "savedAt": "2026-12-01T16:44:41.958Z"
 }
