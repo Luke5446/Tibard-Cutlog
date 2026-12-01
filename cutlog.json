@@ -13853,7 +13853,10 @@
    "k": "WO-1897|OHLCJSHAMPSHIRE1401|PC14001",
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
-   "std": 4.08
+   "std": 4.08,
+   "cutAt": "2026-12-01",
+   "at": "2026-12-01T08:35:09.876Z",
+   "metres": 4.08
   },
   {
    "ref": "WO-1897",
@@ -16205,5 +16208,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-01T08:33:38.367Z"
+ "savedAt": "2026-12-01T08:35:09.876Z"
 }
