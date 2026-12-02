@@ -1018,7 +1018,8 @@
    "day": "2026-11-25",
    "code": "CO5005",
    "abc": "C",
-   "at": "2026-11-25T13:37:42.207Z"
+   "at": "2026-11-25T13:37:42.207Z",
+   "countedK": "count|CO5005|2026-12-02T15:29:11.550Z"
   },
   {
    "k": "pick|2026-11-25|CO5241ECO",
@@ -1167,7 +1168,30 @@
     "sageAt": "2026-12-02"
    },
    "diff": 0
+  },
+  {
+   "k": "count|CO5005|2026-12-02T15:29:11.550Z",
+   "kind": "count",
+   "code": "CO5005",
+   "name": "MAROON 3110 TRACKER COTTON 255GSM 150CM",
+   "supName": "P&R Fabrics Ltd",
+   "day": "2026-12-02",
+   "at": "2026-12-02T15:29:11.550Z",
+   "counted": 79,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-11-25",
+   "abc": "C",
+   "expected": {
+    "inSage": 78.8,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 78.8,
+    "sageAt": "2026-12-02"
+   },
+   "diff": 0.2
   }
  ],
- "savedAt": "2026-12-02T15:29:02.380Z"
+ "savedAt": "2026-12-02T15:29:12.076Z"
 }
