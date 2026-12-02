@@ -567,8 +567,7 @@
    "std": 1.65,
    "why": "printed more than a week before the cutting log began: cut before there was a list",
    "created": "2026-09-17",
-   "revivedAt": "2026-10-01",
-   "cancelledAt": "2026-12-01"
+   "revivedAt": "2026-12-01"
   },
   {
    "ref": "WO-1201",
@@ -585,8 +584,7 @@
    "extra": true,
    "why": "printed more than a week before the cutting log began: cut before there was a list",
    "created": "2026-09-17",
-   "revivedAt": "2026-10-01",
-   "cancelledAt": "2026-12-01"
+   "revivedAt": "2026-12-01"
   },
   {
    "ref": "WO-1202",
@@ -16449,5 +16447,5 @@
    "std": 21.21
   }
  ],
- "savedAt": "2026-12-02T08:45:01.654Z"
+ "savedAt": "2026-12-02T08:54:16.345Z"
 }
