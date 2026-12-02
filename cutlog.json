@@ -16527,7 +16527,7 @@
    "ref": "WO-2107",
    "code": "OHTAB24",
    "desc": "BOTTLE GREEN WEBBING STUDDED SHORT NECK STRAP",
-   "qty": 100,
+   "qty": 20,
    "due": "2026-12-08",
    "created": "2026-12-02",
    "printedAt": "2026-12-02",
@@ -16535,9 +16535,9 @@
    "k": "WO-2107|OHTAB24|CMP-WEB-PU-25-24",
    "fabric": "CMP-WEB-PU-25-24",
    "fabName": "BOTTLE GREEN 25MM POLYURETHENE WEBBING",
-   "std": 20,
-   "cancelledAt": "2026-12-02"
+   "std": 4,
+   "revivedAt": "2026-12-02"
   }
  ],
- "savedAt": "2026-12-02T10:48:09.120Z"
+ "savedAt": "2026-12-02T10:49:09.134Z"
 }
