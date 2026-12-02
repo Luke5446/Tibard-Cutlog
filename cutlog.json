@@ -16496,7 +16496,21 @@
    "fabric": "CO5003ECO",
    "fabName": "BLACK 100% SUSTAINABLE COTTON (X149 - AM8)",
    "std": 42
+  },
+  {
+   "ref": "WO-2106",
+   "code": "OHAPP065115",
+   "desc": "NAVY LADIES ADJUSTABLE BIB APRON, S/F TIES + POCKET",
+   "qty": 32,
+   "due": "2027-01-06",
+   "created": "2026-12-02",
+   "printedAt": "2026-12-02",
+   "customer": "",
+   "k": "WO-2106|OHAPP065115|PC2015ECO",
+   "fabric": "PC2015ECO",
+   "fabName": "NAVY SUSTAINABLE 65/35 POLY/COTTON (X133 - AM297)",
+   "std": 21.2
   }
  ],
- "savedAt": "2026-12-02T10:20:05.589Z"
+ "savedAt": "2026-12-02T10:31:01.608Z"
 }
