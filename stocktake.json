@@ -1027,7 +1027,8 @@
    "day": "2026-11-25",
    "code": "CO5241ECO",
    "abc": "A",
-   "at": "2026-11-25T13:37:42.207Z"
+   "at": "2026-11-25T13:37:42.207Z",
+   "countedK": "count|CO5241ECO|2026-12-02T15:38:09.467Z"
   },
   {
    "k": "pick|2026-11-26|PC2082ECO",
@@ -1191,7 +1192,30 @@
     "sageAt": "2026-12-02"
    },
    "diff": 0.2
+  },
+  {
+   "k": "count|CO5241ECO|2026-12-02T15:38:09.467Z",
+   "kind": "count",
+   "code": "CO5241ECO",
+   "name": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
+   "supName": "Tiajo Comercio De Texteis LDA",
+   "day": "2026-12-02",
+   "at": "2026-12-02T15:38:09.467Z",
+   "counted": 797,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-11-25",
+   "abc": "A",
+   "expected": {
+    "inSage": 814.75,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 76.22,
+    "toHand": 814.75,
+    "sageAt": "2026-12-02"
+   },
+   "diff": -17.75
   }
  ],
- "savedAt": "2026-12-02T15:29:12.076Z"
+ "savedAt": "2026-12-02T15:38:09.801Z"
 }
