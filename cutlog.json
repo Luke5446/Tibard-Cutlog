@@ -16546,7 +16546,21 @@
    "cutAt": "2026-12-02",
    "at": "2026-12-02T10:49:23.957Z",
    "metres": 4
+  },
+  {
+   "ref": "WO-2108",
+   "code": "OHTAB82",
+   "desc": "BROWN WEBBING STUDDED SHORT NECK STRAP",
+   "qty": 100,
+   "due": "2027-01-11",
+   "created": "2026-12-02",
+   "printedAt": "2026-12-02",
+   "customer": "",
+   "k": "WO-2108|OHTAB82|CMP-WEB-PU-25-82",
+   "fabric": "CMP-WEB-PU-25-82",
+   "fabName": "BROWN 25MM POLYURETHENE WEBBING",
+   "std": 20
   }
  ],
- "savedAt": "2026-12-02T10:51:27.284Z"
+ "savedAt": "2026-12-02T10:51:58.662Z"
 }
