@@ -1036,7 +1036,8 @@
    "day": "2026-11-26",
    "code": "PC2082ECO",
    "abc": "A",
-   "at": "2026-11-26T16:50:39.689Z"
+   "at": "2026-11-26T16:50:39.689Z",
+   "countedK": "count|PC2082ECO|2026-12-02T15:38:27.382Z"
   },
   {
    "k": "pick|2026-11-26|PC9068",
@@ -1215,7 +1216,30 @@
     "sageAt": "2026-12-02"
    },
    "diff": -17.75
+  },
+  {
+   "k": "count|PC2082ECO|2026-12-02T15:38:27.382Z",
+   "kind": "count",
+   "code": "PC2082ECO",
+   "name": "BROWN SUSTAINABLE 65/35 POLY/COTTON (X133 - AM300)",
+   "supName": "Tiajo Comercio De Texteis LDA",
+   "day": "2026-12-02",
+   "at": "2026-12-02T15:38:27.382Z",
+   "counted": 1104,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-11-26",
+   "abc": "A",
+   "expected": {
+    "inSage": 1114.99,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 164,
+    "toHand": 1114.99,
+    "sageAt": "2026-12-02"
+   },
+   "diff": -10.99
   }
  ],
- "savedAt": "2026-12-02T15:38:09.801Z"
+ "savedAt": "2026-12-02T15:38:27.758Z"
 }
