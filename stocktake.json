@@ -1054,7 +1054,8 @@
    "day": "2026-11-30",
    "code": "PC2253",
    "abc": "C",
-   "at": "2026-11-30T12:55:52.249Z"
+   "at": "2026-11-30T12:55:52.249Z",
+   "countedK": "count|PC2253|2026-12-02T15:39:40.128Z"
   },
   {
    "k": "pick|2026-11-30|CO7007",
@@ -1287,7 +1288,30 @@
     "sageAt": "2026-12-02"
    },
    "diff": 4
+  },
+  {
+   "k": "count|PC2253|2026-12-02T15:39:40.128Z",
+   "kind": "count",
+   "code": "PC2253",
+   "name": "SURF BLUE POLY/COTTON 195gm",
+   "supName": "P&R Fabrics Ltd",
+   "day": "2026-12-02",
+   "at": "2026-12-02T15:39:40.128Z",
+   "counted": 0,
+   "note": "Eric has taken.",
+   "why": "pick",
+   "listedOn": "2026-11-30",
+   "abc": "C",
+   "expected": {
+    "inSage": 111,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 111,
+    "sageAt": "2026-12-02"
+   },
+   "diff": -111
   }
  ],
- "savedAt": "2026-12-02T15:38:51.027Z"
+ "savedAt": "2026-12-02T15:39:40.664Z"
 }
