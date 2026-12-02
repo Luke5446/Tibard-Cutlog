@@ -990,7 +990,8 @@
    "day": "2026-11-18",
    "code": "CMP-WEB-PU-25-82",
    "abc": "C",
-   "at": "2026-11-18T17:03:27.258Z"
+   "at": "2026-11-18T17:03:27.258Z",
+   "countedK": "count|CMP-WEB-PU-25-82|2026-12-02T15:28:27.432Z"
   },
   {
    "k": "pick|2026-11-19|PC2068",
@@ -1071,7 +1072,30 @@
    "code": "CO5209",
    "abc": "C",
    "at": "2026-12-02T08:25:28.901Z"
+  },
+  {
+   "k": "count|CMP-WEB-PU-25-82|2026-12-02T15:28:27.432Z",
+   "kind": "count",
+   "code": "CMP-WEB-PU-25-82",
+   "name": "BROWN 25MM POLYURETHENE WEBBING",
+   "supName": "Newlace Ltd",
+   "day": "2026-12-02",
+   "at": "2026-12-02T15:28:27.432Z",
+   "counted": 66.8,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-11-18",
+   "abc": "C",
+   "expected": {
+    "inSage": 86.8,
+    "cutLive": 20,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 66.8,
+    "sageAt": "2026-12-02"
+   },
+   "diff": 0
   }
  ],
- "savedAt": "2026-12-02T08:25:28.901Z"
+ "savedAt": "2026-12-02T15:28:27.743Z"
 }
