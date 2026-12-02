@@ -16433,7 +16433,21 @@
    "cutAt": "2026-12-02",
    "at": "2026-12-02T08:33:49.771Z",
    "metres": 19.58
+  },
+  {
+   "ref": "WO-2102",
+   "code": "OHAPP0630682KP",
+   "desc": "HEATHER GREEN ADJ BIB APRON, LEATHER STRAP + KANGAROO PKT",
+   "qty": 25,
+   "due": "2026-12-10",
+   "created": "2026-12-02",
+   "printedAt": "2026-12-02",
+   "customer": "",
+   "k": "WO-2102|OHAPP0630682KP|PC90682",
+   "fabric": "PC90682",
+   "fabName": "HEATHER GREEN COT/POLY 55/45 300GSM(2860 VT/SK COL97KS)",
+   "std": 21.21
   }
  ],
- "savedAt": "2026-12-02T08:33:49.771Z"
+ "savedAt": "2026-12-02T08:45:01.654Z"
 }
