@@ -1000,7 +1000,8 @@
    "day": "2026-11-19",
    "code": "PC2068",
    "abc": "C",
-   "at": "2026-11-19T08:22:39.784Z"
+   "at": "2026-11-19T08:22:39.784Z",
+   "countedK": "count|PC2068|2026-12-02T15:29:01.915Z"
   },
   {
    "k": "pick|2026-11-19|MESHPW31401",
@@ -1143,7 +1144,30 @@
     "sageAt": "2026-12-02"
    },
    "diff": -78.97
+  },
+  {
+   "k": "count|PC2068|2026-12-02T15:29:01.915Z",
+   "kind": "count",
+   "code": "PC2068",
+   "name": "BISCUIT POLY COTTON 195GSM 150CM",
+   "supName": "USE A/C 503  CARRINGTONS CARE",
+   "day": "2026-12-02",
+   "at": "2026-12-02T15:29:01.915Z",
+   "counted": 16,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-11-19",
+   "abc": "C",
+   "expected": {
+    "inSage": 16,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 16,
+    "sageAt": "2026-12-02"
+   },
+   "diff": 0
   }
  ],
- "savedAt": "2026-12-02T15:28:52.504Z"
+ "savedAt": "2026-12-02T15:29:02.380Z"
 }
