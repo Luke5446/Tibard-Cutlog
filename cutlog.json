@@ -16577,8 +16577,11 @@
    "k": "WO-2109|OHTAB83|CMP-WEB-PU-25-83",
    "fabric": "CMP-WEB-PU-25-83",
    "fabName": "OLIVE 25MM POLYURETHENE WEBBING",
-   "std": 20
+   "std": 20,
+   "cutAt": "2026-12-02",
+   "at": "2026-12-02T10:54:53.793Z",
+   "metres": 20
   }
  ],
- "savedAt": "2026-12-02T10:54:41.476Z"
+ "savedAt": "2026-12-02T10:54:53.793Z"
 }
