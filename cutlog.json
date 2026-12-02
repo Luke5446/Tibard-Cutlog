@@ -16522,7 +16522,21 @@
    "fabric": "PC2015ECO",
    "fabName": "NAVY SUSTAINABLE 65/35 POLY/COTTON (X133 - AM297)",
    "std": 21.2
+  },
+  {
+   "ref": "WO-2107",
+   "code": "OHTAB24",
+   "desc": "BOTTLE GREEN WEBBING STUDDED SHORT NECK STRAP",
+   "qty": 100,
+   "due": "2026-12-08",
+   "created": "2026-12-02",
+   "printedAt": "2026-12-02",
+   "customer": "",
+   "k": "WO-2107|OHTAB24|CMP-WEB-PU-25-24",
+   "fabric": "CMP-WEB-PU-25-24",
+   "fabName": "BOTTLE GREEN 25MM POLYURETHENE WEBBING",
+   "std": 20
   }
  ],
- "savedAt": "2026-12-02T10:45:01.070Z"
+ "savedAt": "2026-12-02T10:45:20.724Z"
 }
