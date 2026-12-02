@@ -1008,7 +1008,8 @@
    "day": "2026-11-19",
    "code": "MESHPW31401",
    "abc": "B",
-   "at": "2026-11-19T08:22:39.784Z"
+   "at": "2026-11-19T08:22:39.784Z",
+   "countedK": "count|MESHPW31401|2026-12-02T15:28:52.170Z"
   },
   {
    "k": "pick|2026-11-25|CO5005",
@@ -1119,7 +1120,30 @@
     "sageAt": "2026-12-02"
    },
    "diff": 0
+  },
+  {
+   "k": "count|MESHPW31401|2026-12-02T15:28:52.170Z",
+   "kind": "count",
+   "code": "MESHPW31401",
+   "name": "WHITE 100% POLYESTER MESH 160CM, 60\" 150g (Q2102)",
+   "supName": "Edinburgh Textiles Ltd",
+   "day": "2026-12-02",
+   "at": "2026-12-02T15:28:52.170Z",
+   "counted": 44,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-11-19",
+   "abc": "B",
+   "expected": {
+    "inSage": 122.97,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 122.97,
+    "sageAt": "2026-12-02"
+   },
+   "diff": -78.97
   }
  ],
- "savedAt": "2026-12-02T15:28:36.550Z"
+ "savedAt": "2026-12-02T15:28:52.504Z"
 }
