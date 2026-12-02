@@ -16455,7 +16455,21 @@
    "fabric": "PC90682",
    "fabName": "HEATHER GREEN COT/POLY 55/45 300GSM(2860 VT/SK COL97KS)",
    "std": 21.21
+  },
+  {
+   "ref": "WO-2103",
+   "code": "WCL222203",
+   "desc": "BLACK 100% COTTON WAITERS CLOTH 22X22 (3110)",
+   "qty": 150,
+   "due": "2026-12-14",
+   "created": "2026-12-02",
+   "printedAt": "2026-12-02",
+   "customer": "",
+   "k": "WO-2103|WCL222203|CO5003ECO",
+   "fabric": "CO5003ECO",
+   "fabName": "BLACK 100% SUSTAINABLE COTTON (X149 - AM8)",
+   "std": 42
   }
  ],
- "savedAt": "2026-12-02T09:54:33.233Z"
+ "savedAt": "2026-12-02T09:57:43.352Z"
 }
