@@ -16581,7 +16581,21 @@
    "cutAt": "2026-12-02",
    "at": "2026-12-02T10:54:53.793Z",
    "metres": 20
+  },
+  {
+   "ref": "WO-2110",
+   "code": "OHTAB131",
+   "desc": "SAND WEBBING STUDDED SHORT NECK STRAP",
+   "qty": 100,
+   "due": "2027-01-11",
+   "created": "2026-12-02",
+   "printedAt": "2026-12-02",
+   "customer": "",
+   "k": "WO-2110|OHTAB131|CMP-WEB-PU-25-131",
+   "fabric": "CMP-WEB-PU-25-131",
+   "fabName": "SAND 25MM POLYURETHENE WEBBING",
+   "std": 20
   }
  ],
- "savedAt": "2026-12-02T10:54:53.793Z"
+ "savedAt": "2026-12-02T10:55:40.298Z"
 }
