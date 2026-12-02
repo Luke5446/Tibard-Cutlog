@@ -16594,8 +16594,11 @@
    "k": "WO-2110|OHTAB131|CMP-WEB-PU-25-131",
    "fabric": "CMP-WEB-PU-25-131",
    "fabName": "SAND 25MM POLYURETHENE WEBBING",
-   "std": 20
+   "std": 20,
+   "cutAt": "2026-12-02",
+   "at": "2026-12-02T10:55:48.594Z",
+   "metres": 20
   }
  ],
- "savedAt": "2026-12-02T10:55:40.298Z"
+ "savedAt": "2026-12-02T10:55:48.594Z"
 }
