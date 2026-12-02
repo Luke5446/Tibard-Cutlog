@@ -1080,7 +1080,8 @@
    "day": "2026-12-02",
    "code": "CO5209",
    "abc": "C",
-   "at": "2026-12-02T08:25:28.901Z"
+   "at": "2026-12-02T08:25:28.901Z",
+   "countedK": "count|CO5209|2026-12-02T15:40:01.165Z"
   },
   {
    "k": "count|CMP-WEB-PU-25-82|2026-12-02T15:28:27.432Z",
@@ -1311,7 +1312,30 @@
     "sageAt": "2026-12-02"
    },
    "diff": -111
+  },
+  {
+   "k": "count|CO5209|2026-12-02T15:40:01.165Z",
+   "kind": "count",
+   "code": "CO5209",
+   "name": "NATURAL 3110 COTTON 255GSM 150CM",
+   "supName": "P&R Fabrics Ltd",
+   "day": "2026-12-02",
+   "at": "2026-12-02T15:40:01.165Z",
+   "counted": 83,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-12-02",
+   "abc": "C",
+   "expected": {
+    "inSage": 81.94,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 81.94,
+    "sageAt": "2026-12-02"
+   },
+   "diff": 1.06
   }
  ],
- "savedAt": "2026-12-02T15:39:40.664Z"
+ "savedAt": "2026-12-02T15:40:01.509Z"
 }
