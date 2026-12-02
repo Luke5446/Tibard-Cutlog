@@ -16638,7 +16638,21 @@
    "cutAt": "2026-12-02",
    "at": "2026-12-02T10:55:48.594Z",
    "metres": 20
+  },
+  {
+   "ref": "WO-2114",
+   "code": "OHAPP0544222",
+   "desc": "COCOA 100% COTTON ADJ BIB APRON, SELF FABRIC TIES + POCKET",
+   "qty": 80,
+   "due": "2027-01-11",
+   "created": "2026-12-02",
+   "printedAt": "2026-12-02",
+   "customer": "",
+   "k": "WO-2114|OHAPP0544222|CO5222ECO",
+   "fabric": "CO5222ECO",
+   "fabName": "COCOA BROWN 100% SUSTAINABLE COTTON (X149 - AMN307)",
+   "std": 82.4
   }
  ],
- "savedAt": "2026-12-02T14:17:50.969Z"
+ "savedAt": "2026-12-02T14:28:52.322Z"
 }
