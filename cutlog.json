@@ -13107,10 +13107,7 @@
    "k": "WO-1848|OHCJSMSTRATFORD4401|PC14001",
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
-   "std": 28.44,
-   "cutAt": "2026-11-25",
-   "at": "2026-11-25T08:07:59.344Z",
-   "metres": 28.44
+   "std": 28.44
   },
   {
    "ref": "WO-1848",
@@ -16606,5 +16603,5 @@
    "metres": 20
   }
  ],
- "savedAt": "2026-12-02T10:57:31.785Z"
+ "savedAt": "2026-12-02T11:02:52.588Z"
 }
