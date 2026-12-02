@@ -982,7 +982,8 @@
    "day": "2026-11-18",
    "code": "PC2056",
    "abc": "C",
-   "at": "2026-11-18T17:03:27.258Z"
+   "at": "2026-11-18T17:03:27.258Z",
+   "countedK": "count|PC2056|2026-12-02T15:28:36.230Z"
   },
   {
    "k": "pick|2026-11-18|CMP-WEB-PU-25-82",
@@ -1095,7 +1096,30 @@
     "sageAt": "2026-12-02"
    },
    "diff": 0
+  },
+  {
+   "k": "count|PC2056|2026-12-02T15:28:36.230Z",
+   "kind": "count",
+   "code": "PC2056",
+   "name": "AQUA POLY/COTTON 190GSM 150CM",
+   "supName": "USE A/C 503  CARRINGTONS CARE",
+   "day": "2026-12-02",
+   "at": "2026-12-02T15:28:36.230Z",
+   "counted": 179,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-11-18",
+   "abc": "C",
+   "expected": {
+    "inSage": 179,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 179,
+    "sageAt": "2026-12-02"
+   },
+   "diff": 0
   }
  ],
- "savedAt": "2026-12-02T15:28:27.743Z"
+ "savedAt": "2026-12-02T15:28:36.550Z"
 }
