@@ -16559,8 +16559,11 @@
    "k": "WO-2108|OHTAB82|CMP-WEB-PU-25-82",
    "fabric": "CMP-WEB-PU-25-82",
    "fabName": "BROWN 25MM POLYURETHENE WEBBING",
-   "std": 20
+   "std": 20,
+   "cutAt": "2026-12-02",
+   "at": "2026-12-02T10:52:09.007Z",
+   "metres": 20
   }
  ],
- "savedAt": "2026-12-02T10:51:58.662Z"
+ "savedAt": "2026-12-02T10:52:09.007Z"
 }
