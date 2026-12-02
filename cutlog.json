@@ -16536,8 +16536,11 @@
    "fabric": "CMP-WEB-PU-25-24",
    "fabName": "BOTTLE GREEN 25MM POLYURETHENE WEBBING",
    "std": 4,
-   "revivedAt": "2026-12-02"
+   "revivedAt": "2026-12-02",
+   "cutAt": "2026-12-02",
+   "at": "2026-12-02T10:49:23.957Z",
+   "metres": 4
   }
  ],
- "savedAt": "2026-12-02T10:49:09.134Z"
+ "savedAt": "2026-12-02T10:49:23.957Z"
 }
