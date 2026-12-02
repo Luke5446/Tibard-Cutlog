@@ -16535,8 +16535,9 @@
    "k": "WO-2107|OHTAB24|CMP-WEB-PU-25-24",
    "fabric": "CMP-WEB-PU-25-24",
    "fabName": "BOTTLE GREEN 25MM POLYURETHENE WEBBING",
-   "std": 20
+   "std": 20,
+   "cancelledAt": "2026-12-02"
   }
  ],
- "savedAt": "2026-12-02T10:45:20.724Z"
+ "savedAt": "2026-12-02T10:48:09.120Z"
 }
