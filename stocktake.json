@@ -1072,7 +1072,8 @@
    "day": "2026-12-02",
    "code": "PC2109",
    "abc": "C",
-   "at": "2026-12-02T08:25:28.901Z"
+   "at": "2026-12-02T08:25:28.901Z",
+   "countedK": "count|PC2109|2026-12-02T15:40:08.100Z"
   },
   {
    "k": "pick|2026-12-02|CO5209",
@@ -1335,7 +1336,30 @@
     "sageAt": "2026-12-02"
    },
    "diff": 1.06
+  },
+  {
+   "k": "count|PC2109|2026-12-02T15:40:08.100Z",
+   "kind": "count",
+   "code": "PC2109",
+   "name": "CORAL POLY/COTTON 200G (X133 COLOUR 161)",
+   "supName": "Tiajo Comercio De Texteis LDA",
+   "day": "2026-12-02",
+   "at": "2026-12-02T15:40:08.100Z",
+   "counted": 12,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-12-02",
+   "abc": "C",
+   "expected": {
+    "inSage": 9.4,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 9.4,
+    "sageAt": "2026-12-02"
+   },
+   "diff": 2.6
   }
  ],
- "savedAt": "2026-12-02T15:40:01.509Z"
+ "savedAt": "2026-12-02T15:40:08.405Z"
 }
