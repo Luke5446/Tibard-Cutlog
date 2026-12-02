@@ -22859,7 +22859,27 @@
    "qty": 15,
    "desc": "BLACK 100% COTTON SHORT NARROW WIDTH BIB APRON + 2 HIP PKTS",
    "bookedAt": "2026-12-01T16:50:46.362Z"
+  },
+  {
+   "k": "book|WO-2037|SHAAPP054203|2026-12-02|40",
+   "kind": "book",
+   "ref": "WO-2037",
+   "code": "SHAAPP054203",
+   "completed": "2026-12-02",
+   "qty": 40,
+   "desc": "BLACK 100% POLYESTER BIB APRON",
+   "bookedAt": "2026-12-02T16:42:51.440Z"
+  },
+  {
+   "k": "book|WO-2090|SHAAPP054203|2026-12-02|40",
+   "kind": "book",
+   "ref": "WO-2090",
+   "code": "SHAAPP054203",
+   "completed": "2026-12-02",
+   "qty": 40,
+   "desc": "BLACK 100% POLYESTER BIB APRON",
+   "bookedAt": "2026-12-02T16:42:51.440Z"
   }
  ],
- "savedAt": "2026-12-01T16:50:46.870Z"
+ "savedAt": "2026-12-02T16:42:51.898Z"
 }
