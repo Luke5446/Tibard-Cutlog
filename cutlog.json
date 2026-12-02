@@ -15957,12 +15957,7 @@
    "fabric": "CO5001ECO",
    "fabName": "WHITE 100% SUSTAINABLE COTTON (X149 - AM 5)",
    "std": 10.08,
-   "cutAt": "2026-12-02",
-   "at": "2026-12-02T09:45:29.182Z",
-   "metres": 13,
-   "qtyCut": 14,
-   "note": "Run Out 13m roll.",
-   "adjustedAt": "2026-12-02T09:45:29.182Z"
+   "qtyCut": 14
   },
   {
    "ref": "WO-2060",
@@ -16628,5 +16623,5 @@
    "metres": 20
   }
  ],
- "savedAt": "2026-12-02T11:38:26.933Z"
+ "savedAt": "2026-12-02T12:35:34.960Z"
 }
