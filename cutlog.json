@@ -13847,7 +13847,7 @@
    "fabric": "CMP-WEB-PU-25-83",
    "fabName": "OLIVE 25MM POLYURETHENE WEBBING",
    "std": 7,
-   "cancelledAt": "2026-12-02"
+   "revivedAt": "2026-12-02"
   },
   {
    "ref": "WO-1897",
@@ -16848,5 +16848,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-02T16:04:47.772Z"
+ "savedAt": "2026-12-02T16:12:30.011Z"
 }
