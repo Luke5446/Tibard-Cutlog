@@ -16564,7 +16564,21 @@
    "cutAt": "2026-12-02",
    "at": "2026-12-02T10:52:09.007Z",
    "metres": 20
+  },
+  {
+   "ref": "WO-2109",
+   "code": "OHTAB83",
+   "desc": "OLIVE WEBBING STUDDED SHORT NECK STRAP",
+   "qty": 100,
+   "due": "2027-01-11",
+   "created": "2026-12-02",
+   "printedAt": "2026-12-02",
+   "customer": "",
+   "k": "WO-2109|OHTAB83|CMP-WEB-PU-25-83",
+   "fabric": "CMP-WEB-PU-25-83",
+   "fabName": "OLIVE 25MM POLYURETHENE WEBBING",
+   "std": 20
   }
  ],
- "savedAt": "2026-12-02T10:53:48.995Z"
+ "savedAt": "2026-12-02T10:54:41.476Z"
 }
