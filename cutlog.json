@@ -17274,7 +17274,21 @@
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 0.8,
    "extra": true
+  },
+  {
+   "ref": "WO-2136",
+   "code": "OHSTRAP153",
+   "desc": "KHAKI DETACHABLE LONG BIB STRAP",
+   "qty": 60,
+   "due": "2026-12-07",
+   "created": "2026-12-03",
+   "printedAt": "2026-12-03",
+   "customer": "",
+   "k": "WO-2136|OHSTRAP153|CO5153ECO",
+   "fabric": "CO5153ECO",
+   "fabName": "KHAKI 100% SUSTAINABLE COTTON (X149 - AM306)",
+   "std": 13.8
   }
  ],
- "savedAt": "2026-12-03T14:20:05.010Z"
+ "savedAt": "2026-12-03T14:21:55.529Z"
 }
