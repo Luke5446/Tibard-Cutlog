@@ -23078,7 +23078,18 @@
    "pickCode": "AP300503",
    "qty": 15,
    "printedAt": "2026-12-03T10:39:02.874Z"
+  },
+  {
+   "k": "pick|S-TIB876425-Pt1|TRGAP300503SHARP",
+   "kind": "pick",
+   "ref": "S-TIB876425-Pt1",
+   "code": "TRGAP300503SHARP",
+   "pickCode": "AP300503",
+   "qty": 15,
+   "due": "2026-12-10",
+   "customer": "Areas UK F&B Concessions Ltd -  Direct Sale",
+   "pickedAt": "2026-12-03T10:43:41.588Z"
   }
  ],
- "savedAt": "2026-12-03T10:39:02.874Z"
+ "savedAt": "2026-12-03T10:43:41.588Z"
 }
