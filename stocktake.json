@@ -1375,7 +1375,8 @@
    "day": "2026-12-03",
    "code": "PC2X133153",
    "abc": "A",
-   "at": "2026-12-03T08:16:13.091Z"
+   "at": "2026-12-03T08:16:13.091Z",
+   "countedK": "count|PC2X133153|2026-12-03T08:44:20.857Z"
   },
   {
    "k": "count|PC2003ECO|2026-12-03T08:44:12.117Z",
@@ -1399,7 +1400,30 @@
     "sageAt": "2026-12-03"
    },
    "diff": -40.18
+  },
+  {
+   "k": "count|PC2X133153|2026-12-03T08:44:20.857Z",
+   "kind": "count",
+   "code": "PC2X133153",
+   "name": "KHAKI POLY/COTTON 200G (X133 COLOUR 124)",
+   "supName": "Tiajo Comercio De Texteis LDA",
+   "day": "2026-12-03",
+   "at": "2026-12-03T08:44:20.857Z",
+   "counted": 465,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-12-03",
+   "abc": "A",
+   "expected": {
+    "inSage": 466.75,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 466.75,
+    "sageAt": "2026-12-03"
+   },
+   "diff": -1.75
   }
  ],
- "savedAt": "2026-12-03T08:44:12.409Z"
+ "savedAt": "2026-12-03T08:44:21.270Z"
 }
