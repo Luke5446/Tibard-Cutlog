@@ -1366,7 +1366,8 @@
    "day": "2026-12-03",
    "code": "PC2003ECO",
    "abc": "A",
-   "at": "2026-12-03T08:16:13.091Z"
+   "at": "2026-12-03T08:16:13.091Z",
+   "countedK": "count|PC2003ECO|2026-12-03T08:44:12.117Z"
   },
   {
    "k": "pick|2026-12-03|PC2X133153",
@@ -1375,7 +1376,30 @@
    "code": "PC2X133153",
    "abc": "A",
    "at": "2026-12-03T08:16:13.091Z"
+  },
+  {
+   "k": "count|PC2003ECO|2026-12-03T08:44:12.117Z",
+   "kind": "count",
+   "code": "PC2003ECO",
+   "name": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
+   "supName": "Tiajo Comercio De Texteis LDA",
+   "day": "2026-12-03",
+   "at": "2026-12-03T08:44:12.117Z",
+   "counted": 1628,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-12-03",
+   "abc": "A",
+   "expected": {
+    "inSage": 2157.8,
+    "cutLive": 489.61999999999995,
+    "notWrittenOff": 0,
+    "waiting": 105.79,
+    "toHand": 1668.18,
+    "sageAt": "2026-12-03"
+   },
+   "diff": -40.18
   }
  ],
- "savedAt": "2026-12-03T08:16:13.091Z"
+ "savedAt": "2026-12-03T08:44:12.409Z"
 }
