@@ -16375,7 +16375,13 @@
    "k": "WO-2083|WAGHTM016007|PC2X13307",
    "fabric": "PC2X13307",
    "fabName": "RED POLY/COTTON 200G (X133 COLOUR 111)",
-   "std": 7.5
+   "std": 7.5,
+   "cutAt": "2026-12-03",
+   "at": "2026-12-03T09:04:58.867Z",
+   "metres": 8.4,
+   "qtyCut": 56,
+   "note": "4.97 USED",
+   "adjustedAt": "2026-12-03T09:04:58.867Z"
   },
   {
    "ref": "WO-2083",
@@ -16390,7 +16396,13 @@
    "fabric": "MESHPW31407",
    "fabName": "Red 100% polyester mesh (Philip Whitfield & Sons) — oval crown, rating 0.04 m",
    "std": 2,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-12-03",
+   "at": "2026-12-03T09:04:58.867Z",
+   "metres": 2.24,
+   "qtyCut": 56,
+   "note": "cut for 56 of 50",
+   "adjustedAt": "2026-12-03T09:04:58.867Z"
   },
   {
    "ref": "WO-2084",
@@ -17096,5 +17108,5 @@
    "metres": 19.58
   }
  ],
- "savedAt": "2026-12-03T09:03:41.245Z"
+ "savedAt": "2026-12-03T09:04:58.867Z"
 }
