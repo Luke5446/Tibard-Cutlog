@@ -15301,7 +15301,12 @@
    "k": "S-OH118096-Pt1|OHAPP063103PC/DS|PC2003ECO",
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 10.32
+   "std": 10.32,
+   "cutAt": "2026-12-03",
+   "at": "2026-12-03T08:49:07.431Z",
+   "metres": 9.84,
+   "note": "Garment Rating = 0.41m",
+   "adjustedAt": "2026-12-03T08:49:07.431Z"
   },
   {
    "ref": "WO-2020",
@@ -17076,5 +17081,5 @@
    "metres": 19.58
   }
  ],
- "savedAt": "2026-12-03T08:28:39.019Z"
+ "savedAt": "2026-12-03T08:49:07.431Z"
 }
