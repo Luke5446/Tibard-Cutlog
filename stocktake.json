@@ -679,11 +679,12 @@
    },
    "diff": 35.16,
    "pmOk": true,
-   "pmAt": "2026-12-03T13:18:34.030Z",
+   "pmAt": "2026-12-03T13:19:38.887Z",
    "closedAt": "2026-12-03T13:18:51.211Z",
    "closedHow": "addstock",
    "exportedAt": "2026-12-03T13:18:51.211Z",
-   "exportFile": "StockTake_AddStock_2026-12-03_1318.csv"
+   "exportFile": "StockTake_AddStock_2026-12-03_1318.csv",
+   "pmNote": "jk"
   },
   {
    "k": "pick|2026-11-09|PO7128",
@@ -1583,5 +1584,5 @@
    "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
   }
  ],
- "savedAt": "2026-12-03T13:18:51.538Z"
+ "savedAt": "2026-12-03T13:19:38.887Z"
 }
