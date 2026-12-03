@@ -569,7 +569,9 @@
    },
    "diff": 0,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:19:54.056Z"
+   "pmAt": "2026-12-03T11:19:54.056Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "matched"
   },
   {
    "k": "count|PC999K382|2026-10-29T08:45:10.383Z",
@@ -594,7 +596,11 @@
    },
    "diff": -5.7,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:19:55.663Z"
+   "pmAt": "2026-12-03T11:19:55.663Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-03T11:25:03.541Z",
+   "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
   },
   {
    "k": "pick|2026-11-02|PC2105",
@@ -750,7 +756,11 @@
    },
    "diff": -91,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:23:35.088Z"
+   "pmAt": "2026-12-03T11:23:35.088Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-03T11:25:03.541Z",
+   "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
   },
   {
    "k": "count|COR4743103|2026-11-16T08:24:13.437Z",
@@ -775,7 +785,11 @@
    },
    "diff": -43,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:23:37.634Z"
+   "pmAt": "2026-12-03T11:23:37.634Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-03T11:25:03.541Z",
+   "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
   },
   {
    "k": "count|PO7128|2026-11-16T08:25:57.694Z",
@@ -800,7 +814,11 @@
    },
    "diff": -210,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:23:39.188Z"
+   "pmAt": "2026-12-03T11:23:39.188Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-03T11:25:03.541Z",
+   "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
   },
   {
    "k": "count|PO5693|2026-11-16T08:28:25.284Z",
@@ -825,7 +843,11 @@
    },
    "diff": -17,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:23:41.771Z"
+   "pmAt": "2026-12-03T11:23:41.771Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-03T11:25:03.541Z",
+   "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
   },
   {
    "k": "count|PODIAZ15|2026-11-16T08:48:36.100Z",
@@ -850,7 +872,9 @@
    },
    "diff": 0,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:24:14.060Z"
+   "pmAt": "2026-12-03T11:24:14.060Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "matched"
   },
   {
    "k": "count|PCFLEXI03|2026-11-16T08:48:52.515Z",
@@ -875,7 +899,11 @@
    },
    "diff": -13.05,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:24:16.073Z"
+   "pmAt": "2026-12-03T11:24:16.073Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-03T11:25:03.541Z",
+   "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
   },
   {
    "k": "count|CO5007|2026-11-16T08:49:15.880Z",
@@ -900,7 +928,11 @@
    },
    "diff": -0.4,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:24:21.424Z"
+   "pmAt": "2026-12-03T11:24:21.424Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-03T11:25:03.541Z",
+   "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
   },
   {
    "k": "count|PC90242|2026-11-16T08:49:44.363Z",
@@ -925,7 +957,11 @@
    },
    "diff": -0.41,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:24:18.214Z"
+   "pmAt": "2026-12-03T11:24:18.214Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-03T11:25:03.541Z",
+   "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
   },
   {
    "k": "count|PC6200|2026-11-16T08:50:03.821Z",
@@ -996,7 +1032,11 @@
    },
    "diff": -1.75,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:24:23.512Z"
+   "pmAt": "2026-12-03T11:24:23.512Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-03T11:25:03.541Z",
+   "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
   },
   {
    "k": "pick|2026-11-18|PC2056",
@@ -1129,7 +1169,9 @@
    },
    "diff": 0,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:24:25.086Z"
+   "pmAt": "2026-12-03T11:24:25.086Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "matched"
   },
   {
    "k": "count|PC2056|2026-12-02T15:28:36.230Z",
@@ -1154,7 +1196,9 @@
    },
    "diff": 0,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:24:27.072Z"
+   "pmAt": "2026-12-03T11:24:27.072Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "matched"
   },
   {
    "k": "count|MESHPW31401|2026-12-02T15:28:52.170Z",
@@ -1179,7 +1223,11 @@
    },
    "diff": -78.97,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:24:32.581Z"
+   "pmAt": "2026-12-03T11:24:32.581Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-03T11:25:03.541Z",
+   "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
   },
   {
    "k": "count|PC2068|2026-12-02T15:29:01.915Z",
@@ -1204,7 +1252,9 @@
    },
    "diff": 0,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:24:34.278Z"
+   "pmAt": "2026-12-03T11:24:34.278Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "matched"
   },
   {
    "k": "count|CO5005|2026-12-02T15:29:11.550Z",
@@ -1252,7 +1302,11 @@
    },
    "diff": -17.75,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:24:37.327Z"
+   "pmAt": "2026-12-03T11:24:37.327Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-03T11:25:03.541Z",
+   "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
   },
   {
    "k": "count|PC2082ECO|2026-12-02T15:38:27.382Z",
@@ -1277,7 +1331,11 @@
    },
    "diff": -10.99,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:24:41.250Z"
+   "pmAt": "2026-12-03T11:24:41.250Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-03T11:25:03.541Z",
+   "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
   },
   {
    "k": "count|PC9068|2026-12-02T15:38:39.537Z",
@@ -1302,7 +1360,11 @@
    },
    "diff": -14.01,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:24:43.121Z"
+   "pmAt": "2026-12-03T11:24:43.121Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-03T11:25:03.541Z",
+   "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
   },
   {
    "k": "count|CO7007|2026-12-02T15:38:50.484Z",
@@ -1350,7 +1412,11 @@
    },
    "diff": -111,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:24:45.556Z"
+   "pmAt": "2026-12-03T11:24:45.556Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-03T11:25:03.541Z",
+   "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
   },
   {
    "k": "count|CO5209|2026-12-02T15:40:01.165Z",
@@ -1439,7 +1505,11 @@
    },
    "diff": -40.18,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:24:49.164Z"
+   "pmAt": "2026-12-03T11:24:49.164Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-03T11:25:03.541Z",
+   "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
   },
   {
    "k": "count|PC2X133153|2026-12-03T08:44:20.857Z",
@@ -1464,8 +1534,12 @@
    },
    "diff": -1.75,
    "pmOk": true,
-   "pmAt": "2026-12-03T11:24:53.567Z"
+   "pmAt": "2026-12-03T11:24:53.567Z",
+   "closedAt": "2026-12-03T11:25:03.541Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-03T11:25:03.541Z",
+   "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
   }
  ],
- "savedAt": "2026-12-03T11:24:53.567Z"
+ "savedAt": "2026-12-03T11:25:03.821Z"
 }
