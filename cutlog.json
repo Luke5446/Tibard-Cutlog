@@ -17220,7 +17220,21 @@
    "cutAt": "2026-12-03",
    "at": "2026-12-03T13:36:34.583Z",
    "metres": 0.44
+  },
+  {
+   "ref": "S-OH118422-Pt1",
+   "code": "OHKNAPP0630241/222HP2",
+   "desc": "SLATE GREY/COCOA ADJUSTABLE BIB APRON WITH CONTRAST STRAP & SELF FABRIC TIES, 2 HIP POCKETS + KNOOPS LOGO",
+   "qty": 100,
+   "due": "2026-12-21",
+   "created": "2026-12-03",
+   "printedAt": "2026-12-03",
+   "customer": "Knoops Procurement",
+   "k": "S-OH118422-Pt1|OHKNAPP0630241/222HP2|CO5241ECO",
+   "fabric": "CO5241ECO",
+   "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
+   "std": 71
   }
  ],
- "savedAt": "2026-12-03T13:36:34.583Z"
+ "savedAt": "2026-12-03T14:08:03.467Z"
 }
