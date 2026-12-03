@@ -17047,7 +17047,21 @@
    "fabName": "Coolmax mesh fabric qual 22909 white cut side panel X 1 pair + cut underarm panel X 1 pair",
    "std": 0.9,
    "extra": true
+  },
+  {
+   "ref": "WO-2129",
+   "code": "OHCTLANCASHIREXXL03",
+   "desc": "BLACK LANCASHIRE TROUSERS SZ XXL",
+   "qty": 11,
+   "due": "2026-12-07",
+   "created": "2026-12-03",
+   "printedAt": "2026-12-03",
+   "customer": "",
+   "k": "WO-2129|OHCTLANCASHIREXXL03|PC2003ECO",
+   "fabric": "PC2003ECO",
+   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
+   "std": 19.58
   }
  ],
- "savedAt": "2026-12-03T08:10:14.073Z"
+ "savedAt": "2026-12-03T08:15:45.924Z"
 }
