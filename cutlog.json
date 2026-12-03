@@ -16437,7 +16437,10 @@
    "fabric": "MESH2290903",
    "fabName": "Mesh quality 22909 black (Clarkson Knitting) — back centre panel",
    "std": 5,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-12-03",
+   "at": "2026-12-03T10:52:25.591Z",
+   "metres": 5
   },
   {
    "ref": "S-TIB876613-Pt1",
@@ -17114,5 +17117,5 @@
    "metres": 19.58
   }
  ],
- "savedAt": "2026-12-03T09:11:46.633Z"
+ "savedAt": "2026-12-03T10:52:25.591Z"
 }
