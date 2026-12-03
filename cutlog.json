@@ -15631,7 +15631,12 @@
    "k": "S-TIB876330-Pt1|OHCJSNORFOLK3807S|PC2X13307",
    "fabric": "PC2X13307",
    "fabName": "RED POLY/COTTON 200G (X133 COLOUR 111)",
-   "std": 13.32
+   "std": 13.32,
+   "cutAt": "2026-12-03",
+   "at": "2026-12-03T09:00:26.103Z",
+   "metres": 12.69,
+   "note": "12.69 USED",
+   "adjustedAt": "2026-12-03T09:00:26.103Z"
   },
   {
    "ref": "S-TIB876330-Pt2",
@@ -17081,5 +17086,5 @@
    "metres": 19.58
   }
  ],
- "savedAt": "2026-12-03T08:49:07.431Z"
+ "savedAt": "2026-12-03T09:00:26.103Z"
 }
