@@ -15287,7 +15287,10 @@
    "k": "S-TIB875943-Pt1|CT3082XS28|PC2028",
    "fabric": "PC2028",
    "fabName": "BLACK/WHITE CHECK GINGHAM P/C 190GSM 150CM",
-   "std": 3.26
+   "std": 3.26,
+   "cutAt": "2026-12-03",
+   "at": "2026-12-03T09:11:30.898Z",
+   "metres": 3.26
   },
   {
    "ref": "S-OH118096-Pt1",
@@ -17108,5 +17111,5 @@
    "metres": 19.58
   }
  ],
- "savedAt": "2026-12-03T09:04:58.867Z"
+ "savedAt": "2026-12-03T09:11:30.898Z"
 }
