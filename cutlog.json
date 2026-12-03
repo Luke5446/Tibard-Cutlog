@@ -16874,7 +16874,21 @@
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
    "std": 13
+  },
+  {
+   "ref": "WO-2122",
+   "code": "OHCTLANCASHIRESS03",
+   "desc": "BLACK LANCASHIRE TROUSERS SZ SMALL",
+   "qty": 30,
+   "due": "2027-01-06",
+   "created": "2026-12-03",
+   "printedAt": "2026-12-03",
+   "customer": "",
+   "k": "WO-2122|OHCTLANCASHIRESS03|PC2003ECO",
+   "fabric": "PC2003ECO",
+   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
+   "std": 53.4
   }
  ],
- "savedAt": "2026-12-03T08:02:10.374Z"
+ "savedAt": "2026-12-03T08:03:00.716Z"
 }
