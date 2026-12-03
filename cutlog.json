@@ -16036,7 +16036,10 @@
    "k": "WO-2060|OHCJCUMBRIA3601|PC2001ECO",
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
-   "std": 14.8
+   "std": 14.8,
+   "cutAt": "2026-12-03",
+   "at": "2026-12-03T09:11:46.633Z",
+   "metres": 14.8
   },
   {
    "ref": "WO-2061",
@@ -17111,5 +17114,5 @@
    "metres": 19.58
   }
  ],
- "savedAt": "2026-12-03T09:11:30.898Z"
+ "savedAt": "2026-12-03T09:11:46.633Z"
 }
