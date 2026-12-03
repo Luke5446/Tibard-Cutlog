@@ -16860,7 +16860,21 @@
    "fabric": "PC2083ECO",
    "fabName": "Olive 65% recycled polyester 35% organic cotton 200gsm x133eco- am298 — rating 1.00 M",
    "std": 32.78
+  },
+  {
+   "ref": "WO-2121",
+   "code": "OHHTM016003",
+   "desc": "BLACK MESH VELCRO FASTEN ONE SIZE SKULL CAP",
+   "qty": 100,
+   "due": "2026-12-23",
+   "created": "2026-12-03",
+   "printedAt": "2026-12-03",
+   "customer": "",
+   "k": "WO-2121|OHHTM016003|PC2003ECO",
+   "fabric": "PC2003ECO",
+   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
+   "std": 13
   }
  ],
- "savedAt": "2026-12-02T16:57:59.552Z"
+ "savedAt": "2026-12-03T08:02:10.374Z"
 }
