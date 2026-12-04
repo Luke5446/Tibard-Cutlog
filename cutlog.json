@@ -12615,7 +12615,13 @@
    "fabric": "MESH2290901",
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 1.2,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-12-04",
+   "at": "2026-12-04T08:53:14.981Z",
+   "metres": 1.08,
+   "qtyCut": 27,
+   "note": "cut for 27 of 30",
+   "adjustedAt": "2026-12-04T08:53:14.981Z"
   },
   {
    "ref": "WO-1827",
@@ -17489,5 +17495,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-04T08:52:58.014Z"
+ "savedAt": "2026-12-04T08:53:14.981Z"
 }
