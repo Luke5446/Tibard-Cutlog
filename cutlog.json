@@ -16139,7 +16139,12 @@
    "k": "WO-2064|OHCTTLINCOLN3803|PCFLEXI03",
    "fabric": "PCFLEXI03",
    "fabName": "BLACK FLEXI STRETCH - 65/35 POLY COTTON - 220gm 145cm",
-   "std": 6.9
+   "std": 6.9,
+   "cutAt": "2026-12-04",
+   "at": "2026-12-04T08:41:02.710Z",
+   "metres": 7.7,
+   "note": "Garment Rating = 1.54m",
+   "adjustedAt": "2026-12-04T08:41:02.710Z"
   },
   {
    "ref": "WO-2067",
@@ -17476,5 +17481,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-04T08:24:49.793Z"
+ "savedAt": "2026-12-04T08:41:02.710Z"
 }
