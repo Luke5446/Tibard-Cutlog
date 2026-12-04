@@ -14973,7 +14973,12 @@
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
    "std": 15.1,
-   "qtyCut": 12
+   "qtyCut": 12,
+   "cutAt": "2026-12-04",
+   "at": "2026-12-04T10:54:07.823Z",
+   "metres": 18.12,
+   "note": "cut for 12 of 10",
+   "adjustedAt": "2026-12-04T10:54:07.823Z"
   },
   {
    "ref": "WO-2003",
@@ -17543,5 +17548,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-04T10:53:50.589Z"
+ "savedAt": "2026-12-04T10:54:07.823Z"
 }
