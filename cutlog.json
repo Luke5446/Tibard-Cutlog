@@ -17707,7 +17707,21 @@
    "fabric": "CO5173ECO",
    "fabName": "SAGE GREEN 100% SUSTAINABLE COTTON (X149 - AMN304)",
    "std": 206
+  },
+  {
+   "ref": "S-OH118591-Pt1",
+   "code": "OHCJCUMBRIA5801",
+   "desc": "WHITE L/S CUMBRIA PRESS STUD POLY/COTTON CHEF JACKET SZ 58\"",
+   "qty": 1,
+   "due": "2026-12-04",
+   "created": "2026-12-07",
+   "printedAt": "2026-12-07",
+   "customer": "Big Mamma Holdings Ltd",
+   "k": "S-OH118591-Pt1|OHCJCUMBRIA5801|PC2001ECO",
+   "fabric": "PC2001ECO",
+   "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
+   "std": 2.09
   }
  ],
- "savedAt": "2026-12-07T10:18:59.478Z"
+ "savedAt": "2026-12-07T10:19:45.449Z"
 }
