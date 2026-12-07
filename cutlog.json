@@ -17608,7 +17608,51 @@
    "fabric": "PVC600D03",
    "fabName": "BLACK RECYCLED TEXTURED POLYESTER 430GSM",
    "std": 27.6
+  },
+  {
+   "ref": "WO-2181",
+   "code": "OHAP300531/222CTLC",
+   "desc": "NAVY/WHITE LEATHER ADJ NECK STRAP WITH CLASPS, COCOA TIES",
+   "qty": 30,
+   "due": "2026-12-17",
+   "created": "2026-12-07",
+   "printedAt": "2026-12-07",
+   "customer": "",
+   "k": "WO-2181|OHAP300531/222CTLC|CO6030",
+   "fabric": "CO6030",
+   "fabName": "NAVY/WHITE STRIPE 3110 COTTON 255GSM 91CM WIDE - discharge",
+   "std": 30.9
+  },
+  {
+   "ref": "WO-2181",
+   "code": "OHAP300531/222CTLC",
+   "desc": "NAVY/WHITE LEATHER ADJ NECK STRAP WITH CLASPS, COCOA TIES",
+   "qty": 30,
+   "due": "2026-12-17",
+   "created": "2026-12-07",
+   "printedAt": "2026-12-07",
+   "customer": "",
+   "k": "WO-2181|OHAP300531/222CTLC|CO5222ECO",
+   "fabric": "CO5222ECO",
+   "fabName": "Cocoa 3110 100% cotton (P and R) — waist ties, rating 0.10 m — was CO5222, changed to the Tiajo ECO cloth CO5222ECO 23 Nov 2026",
+   "std": 3,
+   "extra": true
+  },
+  {
+   "ref": "WO-2181",
+   "code": "OHAP300531/222CTLC",
+   "desc": "NAVY/WHITE LEATHER ADJ NECK STRAP WITH CLASPS, COCOA TIES",
+   "qty": 30,
+   "due": "2026-12-17",
+   "created": "2026-12-07",
+   "printedAt": "2026-12-07",
+   "customer": "",
+   "k": "WO-2181|OHAP300531/222CTLC|LEATHERHIDE",
+   "fabric": "LEATHERHIDE",
+   "fabName": "Leather for the neck strap — cut 62 cm x 2.5 cm (0.021 of a hide, All Costings)",
+   "std": 0.63,
+   "extra": true
   }
  ],
- "savedAt": "2026-12-07T09:42:38.342Z"
+ "savedAt": "2026-12-07T09:50:30.971Z"
 }
