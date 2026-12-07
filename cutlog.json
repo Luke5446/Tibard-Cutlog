@@ -17334,7 +17334,10 @@
    "k": "S-OH118422-Pt1|OHKNAPP0630241/222HP2|CO5241ECO",
    "fabric": "CO5241ECO",
    "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
-   "std": 71
+   "std": 71,
+   "cutAt": "2026-12-07",
+   "at": "2026-12-07T15:23:50.602Z",
+   "metres": 71
   },
   {
    "ref": "WO-2135",
@@ -17857,7 +17860,12 @@
    "fabric": "CO5222ECO",
    "fabName": "Cocoa 100% organic cotton 260 gsm X149ECO-AM307 (Tiajo) for the fabric loop — contrast marker KNOOPSA 0.19 m long, 21 loops a lay (0.009 m each, Luke 7 Dec 2026); the sheet gives the location as A6, Sage holds the cloth at A4",
    "std": 1.05,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-12-07",
+   "at": "2026-12-07T15:23:50.602Z",
+   "metres": 0,
+   "note": "Cut from Waste",
+   "adjustedAt": "2026-12-07T15:23:50.602Z"
   },
   {
    "ref": "WO-2186",
@@ -17904,5 +17912,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-07T14:18:35.899Z"
+ "savedAt": "2026-12-07T15:23:50.602Z"
 }
