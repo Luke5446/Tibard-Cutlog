@@ -17332,8 +17332,8 @@
    "customer": "Knoops Procurement",
    "k": "S-OH118422-Pt1|OHKNAPP0630241/222HP2|CO5222ECO",
    "fabric": "CO5222ECO",
-   "fabName": "Cocoa 100% organic cotton 260 gsm X149ECO-AM307 (Tiajo) for the fabric loop — contrast marker KNOOPSA 0.16 m long, 21 loops a lay (0.0076 m each; Luke's costing rates it 0.009 m, 7 Dec 2026); the sheet gives the location as A6, Sage holds the cloth at A4",
-   "std": 0.91,
+   "fabName": "Cocoa 100% organic cotton 260 gsm X149ECO-AM307 (Tiajo) for the fabric loop — contrast marker KNOOPSA 0.19 m long, 21 loops a lay (0.009 m each, Luke 7 Dec 2026); the sheet gives the location as A6, Sage holds the cloth at A4",
+   "std": 1.05,
    "extra": true
   },
   {
