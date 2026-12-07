@@ -17784,7 +17784,21 @@
    "fabric": "PC2015ECO",
    "fabName": "Navy 65% recycled polyester 35% organic cotton 200gsm x133eco-am297 — rating 0.70M",
    "std": 89.79
+  },
+  {
+   "ref": "S-OH118670-Pt1",
+   "code": "OHCJCUMBRIA5801",
+   "desc": "WHITE L/S CUMBRIA PRESS STUD POLY/COTTON CHEF JACKET SZ 58\"",
+   "qty": 5,
+   "due": "2026-12-21",
+   "created": "2026-12-07",
+   "printedAt": "2026-12-07",
+   "customer": "Dorchester Hotel Limited",
+   "k": "S-OH118670-Pt1|OHCJCUMBRIA5801|PC2001ECO",
+   "fabric": "PC2001ECO",
+   "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
+   "std": 10.45
   }
  ],
- "savedAt": "2026-12-07T12:13:00.367Z"
+ "savedAt": "2026-12-07T12:13:31.232Z"
 }
