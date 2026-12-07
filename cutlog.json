@@ -17834,7 +17834,51 @@
    "fabName": "Cocoa 100% organic cotton 260 gsm X149ECO-AM307 (Tiajo) for the fabric loop — contrast marker KNOOPSA 0.19 m long, 21 loops a lay (0.009 m each, Luke 7 Dec 2026); the sheet gives the location as A6, Sage holds the cloth at A4",
    "std": 1.05,
    "extra": true
+  },
+  {
+   "ref": "WO-2186",
+   "code": "OHAP3005241/222CTLC",
+   "desc": "SLATE GREY LEATHER ADJ NECK STRAP WITH CLASPS, COCOA TIES",
+   "qty": 50,
+   "due": "2026-12-14",
+   "created": "2026-12-07",
+   "printedAt": "2026-12-07",
+   "customer": "",
+   "k": "WO-2186|OHAP3005241/222CTLC|CO5241ECO",
+   "fabric": "CO5241ECO",
+   "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
+   "std": 51.5
+  },
+  {
+   "ref": "WO-2186",
+   "code": "OHAP3005241/222CTLC",
+   "desc": "SLATE GREY LEATHER ADJ NECK STRAP WITH CLASPS, COCOA TIES",
+   "qty": 50,
+   "due": "2026-12-14",
+   "created": "2026-12-07",
+   "printedAt": "2026-12-07",
+   "customer": "",
+   "k": "WO-2186|OHAP3005241/222CTLC|CO5222ECO",
+   "fabric": "CO5222ECO",
+   "fabName": "Cocoa 100% organic cotton 260 gsm X149ECO-AM307 (Tiajo) — waist ties, rating 0.10 m",
+   "std": 5,
+   "extra": true
+  },
+  {
+   "ref": "WO-2186",
+   "code": "OHAP3005241/222CTLC",
+   "desc": "SLATE GREY LEATHER ADJ NECK STRAP WITH CLASPS, COCOA TIES",
+   "qty": 50,
+   "due": "2026-12-14",
+   "created": "2026-12-07",
+   "printedAt": "2026-12-07",
+   "customer": "",
+   "k": "WO-2186|OHAP3005241/222CTLC|LEATHERHIDE",
+   "fabric": "LEATHERHIDE",
+   "fabName": "Leather for the neck strap — cut 62 cm x 2.5 cm (0.021 of a hide, All Costings)",
+   "std": 1.05,
+   "extra": true
   }
  ],
- "savedAt": "2026-12-07T13:28:40.363Z"
+ "savedAt": "2026-12-07T13:35:43.325Z"
 }
