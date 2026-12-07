@@ -17721,7 +17721,21 @@
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
    "std": 2.09
+  },
+  {
+   "ref": "S-OH118595-Pt1",
+   "code": "OHCJSSUFFOLK4801L",
+   "desc": "WHITE S/S SUFFOLK CONCEALED STUD CHEF JACKET SZ 48\" - LONG",
+   "qty": 2,
+   "due": "2026-12-18",
+   "created": "2026-12-07",
+   "printedAt": "2026-12-07",
+   "customer": "Alastair Spalding",
+   "k": "S-OH118595-Pt1|OHCJSSUFFOLK4801L|PC2001ECO",
+   "fabric": "PC2001ECO",
+   "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
+   "std": 3.46
   }
  ],
- "savedAt": "2026-12-07T10:19:45.449Z"
+ "savedAt": "2026-12-07T10:19:56.301Z"
 }
