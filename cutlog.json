@@ -17652,7 +17652,21 @@
    "fabName": "Leather for the neck strap — cut 62 cm x 2.5 cm (0.021 of a hide, All Costings)",
    "std": 0.63,
    "extra": true
+  },
+  {
+   "ref": "WO-2182",
+   "code": "OHLCJSYORK1801",
+   "desc": "WHITE LADIES S/S YORK PRESS STUD CHEF JACKET SZ 18",
+   "qty": 12,
+   "due": "2026-12-14",
+   "created": "2026-12-07",
+   "printedAt": "2026-12-07",
+   "customer": "",
+   "k": "WO-2182|OHLCJSYORK1801|PC2001ECO",
+   "fabric": "PC2001ECO",
+   "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
+   "std": 18.6
   }
  ],
- "savedAt": "2026-12-07T09:50:30.971Z"
+ "savedAt": "2026-12-07T09:51:43.795Z"
 }
