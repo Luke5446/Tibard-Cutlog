@@ -17339,7 +17339,13 @@
    "k": "WO-2136|OHSTRAP153|CO5153ECO",
    "fabric": "CO5153ECO",
    "fabName": "KHAKI 100% SUSTAINABLE COTTON (X149 - AM306)",
-   "std": 13.8
+   "std": 13.8,
+   "cutAt": "2026-12-07",
+   "at": "2026-12-07T09:06:10.231Z",
+   "metres": 11.7,
+   "qtyCut": 66,
+   "note": "Garment Rating = 0.1772m",
+   "adjustedAt": "2026-12-07T09:06:10.231Z"
   },
   {
    "ref": "WO-2137",
@@ -17597,5 +17603,5 @@
    "std": 27.6
   }
  ],
- "savedAt": "2026-12-07T08:52:44.538Z"
+ "savedAt": "2026-12-07T09:06:10.231Z"
 }
