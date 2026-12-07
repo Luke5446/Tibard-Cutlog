@@ -17005,7 +17005,12 @@
    "k": "S-OH118341-Pt1|OHAPB0003|PC2083ECO",
    "fabric": "PC2083ECO",
    "fabName": "Olive 65% recycled polyester 35% organic cotton 200gsm x133eco- am298 — rating 1.00 M",
-   "std": 32.78
+   "std": 32.78,
+   "cutAt": "2026-12-07",
+   "at": "2026-12-07T13:27:48.511Z",
+   "metres": 33.6,
+   "note": "33.60 USED",
+   "adjustedAt": "2026-12-07T13:27:48.511Z"
   },
   {
    "ref": "WO-2121",
@@ -17819,5 +17824,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-07T13:22:46.414Z"
+ "savedAt": "2026-12-07T13:27:48.511Z"
 }
