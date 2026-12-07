@@ -7614,7 +7614,13 @@
    "k": "WO-1576|OHAPP061203DEN|CO5003DEN",
    "fabric": "CO5003DEN",
    "fabName": "MURRAY BLACK DENIM 100% COTTON 315GM",
-   "std": 7.24
+   "std": 7.24,
+   "cutAt": "2026-12-07",
+   "at": "2026-12-07T13:58:22.120Z",
+   "metres": 8.69,
+   "qtyCut": 12,
+   "note": "cut for 12 of 10",
+   "adjustedAt": "2026-12-07T13:58:22.120Z"
   },
   {
    "ref": "WO-1577",
@@ -17889,5 +17895,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-07T13:46:24.707Z"
+ "savedAt": "2026-12-07T13:58:22.120Z"
 }
