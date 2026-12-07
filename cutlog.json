@@ -16470,7 +16470,14 @@
    "k": "WO-2084|CJM0193SS03|PC2003ECO",
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 25.6
+   "std": 25.6,
+   "cutAt": "2026-12-03",
+   "at": "2026-12-07T13:17:23.804Z",
+   "backdated": "2026-12-07",
+   "metres": 28.16,
+   "qtyCut": 22,
+   "note": "cut for 22 of 20",
+   "adjustedAt": "2026-12-07T13:17:23.804Z"
   },
   {
    "ref": "WO-2084",
@@ -17809,5 +17816,5 @@
    "std": 10.45
   }
  ],
- "savedAt": "2026-12-07T13:16:54.440Z"
+ "savedAt": "2026-12-07T13:17:23.804Z"
 }
