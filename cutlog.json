@@ -17756,7 +17756,21 @@
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
    "std": 9.18
+  },
+  {
+   "ref": "WO-2177",
+   "code": "WAGSB077403L",
+   "desc": "BLACK RECYCLED POLYESTER PVC STAFF BAG, LONGER TIES + LOGO",
+   "qty": 60,
+   "due": "2027-01-11",
+   "created": "2026-12-07",
+   "printedAt": "2026-12-07",
+   "customer": "",
+   "k": "WO-2177|WAGSB077403L|PVC600D03",
+   "fabric": "PVC600D03",
+   "fabName": "BLACK RECYCLED TEXTURED POLYESTER 430GSM",
+   "std": 13.8
   }
  ],
- "savedAt": "2026-12-07T12:06:33.351Z"
+ "savedAt": "2026-12-07T12:06:42.907Z"
 }
