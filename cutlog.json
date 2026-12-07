@@ -17770,7 +17770,21 @@
    "fabric": "PVC600D03",
    "fabName": "BLACK RECYCLED TEXTURED POLYESTER 430GSM",
    "std": 13.8
+  },
+  {
+   "ref": "S-OH118597-Pt1",
+   "code": "OHAP0001",
+   "desc": "NAVY LADIES FIXED NECK POLY/COTTON BIB APRON WITH SELF FABRIC TIES",
+   "qty": 135,
+   "due": "2027-01-08",
+   "created": "2026-12-07",
+   "printedAt": "2026-12-07",
+   "customer": "Johnsons Textile Services",
+   "k": "S-OH118597-Pt1|OHAP0001|PC2015ECO",
+   "fabric": "PC2015ECO",
+   "fabName": "Navy 65% recycled polyester 35% organic cotton 200gsm x133eco-am297 — rating 0.70M",
+   "std": 89.79
   }
  ],
- "savedAt": "2026-12-07T12:11:38.493Z"
+ "savedAt": "2026-12-07T12:13:00.367Z"
 }
