@@ -1582,7 +1582,23 @@
    "closedHow": "writeoff",
    "exportedAt": "2026-12-03T11:25:03.541Z",
    "exportFile": "StockTake_WriteOff_2026-12-03_1125.csv"
+  },
+  {
+   "k": "pick|2026-12-07|CO980MULTISTRIPE",
+   "kind": "pick",
+   "day": "2026-12-07",
+   "code": "CO980MULTISTRIPE",
+   "abc": "C",
+   "at": "2026-12-07T08:07:42.024Z"
+  },
+  {
+   "k": "pick|2026-12-07|PC2X13307",
+   "kind": "pick",
+   "day": "2026-12-07",
+   "code": "PC2X13307",
+   "abc": "B",
+   "at": "2026-12-07T08:07:42.024Z"
   }
  ],
- "savedAt": "2026-12-03T13:19:38.887Z"
+ "savedAt": "2026-12-07T08:07:42.024Z"
 }
