@@ -17578,7 +17578,21 @@
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
    "std": 3.1
+  },
+  {
+   "ref": "WO-2176",
+   "code": "WAGSB077403",
+   "desc": "BLACK RECYCLED POLYESTER PVC STAFF BAG + WAGAMAMA LOGO",
+   "qty": 120,
+   "due": "2027-01-11",
+   "created": "2026-12-07",
+   "printedAt": "2026-12-07",
+   "customer": "",
+   "k": "WO-2176|WAGSB077403|PVC600D03",
+   "fabric": "PVC600D03",
+   "fabName": "BLACK RECYCLED TEXTURED POLYESTER 430GSM",
+   "std": 27.6
   }
  ],
- "savedAt": "2026-12-04T12:25:52.246Z"
+ "savedAt": "2026-12-07T08:43:45.385Z"
 }
