@@ -17302,7 +17302,11 @@
    "fabric": "MESHPW31415",
    "fabName": "NAVY 100% POLYESTER MESH 160CM (PW314)",
    "std": 0.08,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-11-27",
+   "at": "2026-12-08T09:51:03.465Z",
+   "backdated": "2026-12-08",
+   "metres": 0.08
   },
   {
    "ref": "S-OH118344-Pt2",
@@ -18420,5 +18424,5 @@
    "std": 51.84
   }
  ],
- "savedAt": "2026-12-08T09:50:51.528Z"
+ "savedAt": "2026-12-08T09:51:03.465Z"
 }
