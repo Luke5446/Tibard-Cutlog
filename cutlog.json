@@ -17692,7 +17692,12 @@
    "k": "WO-2181|OHAP300531/222CTLC|CO6030",
    "fabric": "CO6030",
    "fabName": "NAVY/WHITE STRIPE 3110 COTTON 255GSM 91CM WIDE - discharge",
-   "std": 30.9
+   "std": 30.9,
+   "cutAt": "2026-12-08",
+   "at": "2026-12-08T11:05:13.728Z",
+   "metres": 24.6,
+   "note": "24.60 used",
+   "adjustedAt": "2026-12-08T11:05:13.728Z"
   },
   {
    "ref": "WO-2181",
@@ -17707,7 +17712,12 @@
    "fabric": "CO5222ECO",
    "fabName": "Cocoa 3110 100% cotton (P and R) — waist ties, rating 0.10 m — was CO5222, changed to the Tiajo ECO cloth CO5222ECO 23 Nov 2026",
    "std": 3,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-12-08",
+   "at": "2026-12-08T11:05:13.728Z",
+   "metres": 4,
+   "note": "4.0 used",
+   "adjustedAt": "2026-12-08T11:05:13.728Z"
   },
   {
    "ref": "WO-2181",
@@ -17722,7 +17732,10 @@
    "fabric": "LEATHERHIDE",
    "fabName": "Leather for the neck strap — cut 62 cm x 2.5 cm (0.021 of a hide, All Costings)",
    "std": 0.63,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-12-08",
+   "at": "2026-12-08T11:05:13.728Z",
+   "metres": 0.63
   },
   {
    "ref": "WO-2182",
@@ -18660,5 +18673,5 @@
    "std": 51.5
   }
  ],
- "savedAt": "2026-12-08T11:03:42.550Z"
+ "savedAt": "2026-12-08T11:05:13.728Z"
 }
