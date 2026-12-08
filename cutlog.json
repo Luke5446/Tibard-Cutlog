@@ -17283,7 +17283,11 @@
    "k": "S-OH118245-Pt1|OHCJSMOXFORD4015|PC2015ECO",
    "fabric": "PC2015ECO",
    "fabName": "NAVY SUSTAINABLE 65/35 POLY/COTTON (X133 - AM297)",
-   "std": 2.64
+   "std": 2.64,
+   "cutAt": "2026-11-27",
+   "at": "2026-12-08T09:50:51.528Z",
+   "backdated": "2026-12-08",
+   "metres": 2.64
   },
   {
    "ref": "S-OH118245-Pt1",
@@ -18416,5 +18420,5 @@
    "std": 51.84
   }
  ],
- "savedAt": "2026-12-08T09:48:19.524Z"
+ "savedAt": "2026-12-08T09:50:51.528Z"
 }
