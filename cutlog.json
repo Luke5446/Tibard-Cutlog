@@ -16348,7 +16348,13 @@
    "k": "WO-2078|OHAPP054415|CO5015ECO",
    "fabric": "CO5015ECO",
    "fabName": "NAVY 100% SUSTAINABLE COTTON (X149 - AM303)",
-   "std": 92.7
+   "std": 92.7,
+   "cutAt": "2026-12-08",
+   "at": "2026-12-08T15:49:09.410Z",
+   "metres": 79.35,
+   "qtyCut": 91,
+   "note": "91 CUT 79.35 USED",
+   "adjustedAt": "2026-12-08T15:49:09.410Z"
   },
   {
    "ref": "WO-2079",
@@ -18740,5 +18746,5 @@
    "std": 16.8
   }
  ],
- "savedAt": "2026-12-08T15:47:59.488Z"
+ "savedAt": "2026-12-08T15:49:09.410Z"
 }
