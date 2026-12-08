@@ -16230,20 +16230,6 @@
    "std": 8.28
   },
   {
-   "ref": "S-OH118434-Pt1",
-   "code": "OHAP300505",
-   "desc": "MAROON POLY/COTTON BIB APRON",
-   "qty": 50,
-   "due": "2026-12-21",
-   "created": "2026-12-01",
-   "printedAt": "2026-12-01",
-   "customer": "Adam Handling Collection",
-   "k": "S-OH118434-Pt1|OHAP300505|PC2005",
-   "fabric": "PC2005",
-   "fabName": "MAROON POLY/COTTN 195GSM 150CM",
-   "std": 51.5
-  },
-  {
    "ref": "WO-2074",
    "code": "OHAPP063115DS",
    "desc": "NAVY CUSTOM WAIST APRON BASE + 2 HIP POCKETS",
@@ -18658,7 +18644,21 @@
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 0.4,
    "extra": true
+  },
+  {
+   "ref": "S-OH118434-Pt1",
+   "code": "OHAP300505",
+   "desc": "MAROON POLY/COTTON BIB APRON",
+   "qty": 50,
+   "due": "2026-12-21",
+   "created": "2026-12-01",
+   "printedAt": "2026-12-01",
+   "customer": "Adam Handling Collection",
+   "k": "S-OH118434-Pt1|OHAP300505|PC2X13306",
+   "fabric": "PC2X13306",
+   "fabName": "BURGUNDY POLY/COTTON 200G (X133 COLOUR 133)",
+   "std": 51.5
   }
  ],
- "savedAt": "2026-12-08T11:02:49.277Z"
+ "savedAt": "2026-12-08T11:03:42.550Z"
 }
