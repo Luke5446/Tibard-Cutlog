@@ -1598,7 +1598,8 @@
    "day": "2026-12-07",
    "code": "PC2X13307",
    "abc": "B",
-   "at": "2026-12-07T08:07:42.024Z"
+   "at": "2026-12-07T08:07:42.024Z",
+   "countedK": "count|PC2X13307|2026-12-08T14:22:53.875Z"
   },
   {
    "k": "pick|2026-12-08|CO5001ECO",
@@ -1638,7 +1639,30 @@
     "sageAt": "2026-12-08"
    },
    "diff": 0
+  },
+  {
+   "k": "count|PC2X13307|2026-12-08T14:22:53.875Z",
+   "kind": "count",
+   "code": "PC2X13307",
+   "name": "RED POLY/COTTON 200G (X133 COLOUR 111)",
+   "supName": "Tiajo Comercio De Texteis LDA",
+   "day": "2026-12-08",
+   "at": "2026-12-08T14:22:53.875Z",
+   "counted": 0,
+   "note": "Vimal remembers using everything up on 3/12/26",
+   "why": "pick",
+   "listedOn": "2026-12-07",
+   "abc": "B",
+   "expected": {
+    "inSage": 141.49,
+    "cutLive": 105.22,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 36.27,
+    "sageAt": "2026-12-08"
+   },
+   "diff": -36.27
   }
  ],
- "savedAt": "2026-12-08T14:21:34.858Z"
+ "savedAt": "2026-12-08T14:22:54.228Z"
 }
