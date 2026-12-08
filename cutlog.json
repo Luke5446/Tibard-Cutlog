@@ -18501,20 +18501,6 @@
    "std": 51.84
   },
   {
-   "ref": "WO-2230",
-   "code": "OHCTLANCASHIRELL03",
-   "desc": "BLACK LANCASHIRE TROUSERS SZ LARGE",
-   "qty": 50,
-   "due": "2026-12-17",
-   "created": "2026-11-19",
-   "printedAt": "2026-11-19",
-   "customer": "",
-   "k": "WO-2230|OHCTLANCASHIRELL03|PC2003ECO",
-   "fabric": "PC2003ECO",
-   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 89
-  },
-  {
    "ref": "WO-2231",
    "code": "OHAP300503PCL",
    "desc": "BLACK POLY/COTTON 6\" LONGER BIB APRON",
@@ -18648,5 +18634,5 @@
    "adjustedAt": "2026-12-08T13:25:30.932Z"
   }
  ],
- "savedAt": "2026-12-08T13:25:58.336Z"
+ "savedAt": "2026-12-08T13:49:11.251Z"
 }
