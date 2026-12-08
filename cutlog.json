@@ -18501,20 +18501,6 @@
    "std": 51.84
   },
   {
-   "ref": "WO-2232",
-   "code": "OHAPP0630682KP",
-   "desc": "HEATHER GREEN ADJ BIB APRON, LEATHER STRAP + KANGAROO PKT",
-   "qty": 25,
-   "due": "2026-12-10",
-   "created": "2026-12-02",
-   "printedAt": "2026-12-02",
-   "customer": "",
-   "k": "WO-2232|OHAPP0630682KP|PC90682",
-   "fabric": "PC90682",
-   "fabName": "HEATHER GREEN COT/POLY 55/45 300GSM(2860 VT/SK COL97KS)",
-   "std": 21.21
-  },
-  {
    "ref": "WO-2233",
    "code": "WCL222203",
    "desc": "BLACK 100% COTTON WAITERS CLOTH 22X22 (3110)",
@@ -18704,7 +18690,36 @@
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 0.8,
    "extra": true
+  },
+  {
+   "ref": "WO-2232",
+   "code": "OHCJMCHESHIRE4601",
+   "desc": "WHITE L/S CHESHIRE PRESS STUD CHEF JACKET SZ 46''",
+   "qty": 10,
+   "due": "2026-12-17",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2232|OHCJMCHESHIRE4601|PC14001",
+   "fabric": "PC14001",
+   "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
+   "std": 14.9
+  },
+  {
+   "ref": "WO-2232",
+   "code": "OHCJMCHESHIRE4601",
+   "desc": "WHITE L/S CHESHIRE PRESS STUD CHEF JACKET SZ 46''",
+   "qty": 10,
+   "due": "2026-12-17",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2232|OHCJMCHESHIRE4601|MESH2290901",
+   "fabric": "MESH2290901",
+   "fabName": "Coolmax mesh fabric, qual 22909, white",
+   "std": 1.1,
+   "extra": true
   }
  ],
- "savedAt": "2026-12-08T14:28:44.792Z"
+ "savedAt": "2026-12-08T14:28:58.340Z"
 }
