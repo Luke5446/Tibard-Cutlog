@@ -18218,7 +18218,21 @@
    "fabric": "CO5364ECO",
    "fabName": "PUTTY 100% SUSTAINABLE COTTON (X149 - AM305)",
    "std": 15.39
+  },
+  {
+   "ref": "WO-2209",
+   "code": "OHAPP063115DS",
+   "desc": "NAVY CUSTOM WAIST APRON BASE + 2 HIP POCKETS",
+   "qty": 40,
+   "due": "2027-01-18",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2209|OHAPP063115DS|CO5015ECO",
+   "fabric": "CO5015ECO",
+   "fabName": "NAVY 100% SUSTAINABLE COTTON (X149 - AM303)",
+   "std": 16.2
   }
  ],
- "savedAt": "2026-12-08T09:46:53.396Z"
+ "savedAt": "2026-12-08T09:46:58.273Z"
 }
