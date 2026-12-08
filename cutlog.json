@@ -18091,7 +18091,21 @@
    "fabric": "CO5241ECO",
    "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
    "std": 55
+  },
+  {
+   "ref": "WO-2201",
+   "code": "OHAPP053583",
+   "desc": "OLIVE ADJUSTABLE BIB APRON WITH ANTIQUE BUCKLE + 2 PKTS",
+   "qty": 50,
+   "due": "2027-01-18",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2201|OHAPP053583|CO5083ECO",
+   "fabric": "CO5083ECO",
+   "fabName": "OLIVE GREEN 100% SUSTAINABLE COTTON (X149 - AMN302)",
+   "std": 28.39
   }
  ],
- "savedAt": "2026-12-08T09:46:00.416Z"
+ "savedAt": "2026-12-08T09:46:05.368Z"
 }
