@@ -16700,12 +16700,7 @@
    "fabric": "PC90682",
    "fabName": "HEATHER GREEN COT/POLY 55/45 300GSM(2860 VT/SK COL97KS)",
    "std": 21.21,
-   "cutAt": "2026-12-07",
-   "at": "2026-12-07T09:35:21.212Z",
-   "metres": 20.36,
-   "qtyCut": 24,
-   "note": "16.95 USED 24 CUT",
-   "adjustedAt": "2026-12-07T09:35:21.212Z"
+   "qtyCut": 24
   },
   {
    "ref": "WO-2103",
@@ -18721,5 +18716,5 @@
    "std": 51.5
   }
  ],
- "savedAt": "2026-12-08T12:02:30.735Z"
+ "savedAt": "2026-12-08T12:09:32.290Z"
 }
