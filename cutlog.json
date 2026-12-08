@@ -18501,35 +18501,6 @@
    "std": 51.84
   },
   {
-   "ref": "WO-2234",
-   "code": "OHCJSMOXFORD4601",
-   "desc": "WHITE S/S DETACH BUTTON OXFORD CHEF JACKET SZ 46\"",
-   "qty": 20,
-   "due": "2026-12-15",
-   "created": "2026-12-02",
-   "printedAt": "2026-12-02",
-   "customer": "",
-   "k": "WO-2234|OHCJSMOXFORD4601|PC14001",
-   "fabric": "PC14001",
-   "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
-   "std": 28.2
-  },
-  {
-   "ref": "WO-2234",
-   "code": "OHCJSMOXFORD4601",
-   "desc": "WHITE S/S DETACH BUTTON OXFORD CHEF JACKET SZ 46\"",
-   "qty": 20,
-   "due": "2026-12-15",
-   "created": "2026-12-02",
-   "printedAt": "2026-12-02",
-   "customer": "",
-   "k": "WO-2234|OHCJSMOXFORD4601|MESH2290901",
-   "fabric": "MESH2290901",
-   "fabName": "Coolmax mesh fabric, qual 22909, white",
-   "std": 0.8,
-   "extra": true
-  },
-  {
    "ref": "WO-2235",
    "code": "OHAPP0786153",
    "desc": "KHAKI POLY/COTTON UTILITY BIB APRON BASE",
@@ -18721,5 +18692,5 @@
    "std": 21.21
   }
  ],
- "savedAt": "2026-12-08T15:00:52.970Z"
+ "savedAt": "2026-12-08T15:01:20.621Z"
 }
