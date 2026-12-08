@@ -18147,7 +18147,21 @@
    "fabric": "CO5241ECO",
    "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
    "std": 51.5
+  },
+  {
+   "ref": "WO-2205",
+   "code": "OHAPP0596GD",
+   "desc": "GREY DENIM BIB APRON, RETAIL POCKET, REVERSED TIES OHAPP0596",
+   "qty": 10,
+   "due": "2027-01-18",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2205|OHAPP0596GD|CO5014DEN",
+   "fabric": "CO5014DEN",
+   "fabName": "MURRAY LT GREY DENIM 100% COTTON 315GM",
+   "std": 7.24
   }
  ],
- "savedAt": "2026-12-08T09:46:21.763Z"
+ "savedAt": "2026-12-08T09:46:27.081Z"
 }
