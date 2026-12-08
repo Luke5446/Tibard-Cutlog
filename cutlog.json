@@ -17760,7 +17760,7 @@
    "ref": "WO-2184",
    "code": "OHAPP0544173",
    "desc": "SAGE GREEN ADJ BIB APRON, SELF FABRIC TIES + POCKET",
-   "qty": 200,
+   "qty": 100,
    "due": "2026-12-22",
    "created": "2026-12-07",
    "printedAt": "2026-12-07",
@@ -17768,7 +17768,7 @@
    "k": "WO-2184|OHAPP0544173|CO5173ECO",
    "fabric": "CO5173ECO",
    "fabName": "SAGE GREEN 100% SUSTAINABLE COTTON (X149 - AMN304)",
-   "std": 206
+   "std": 103
   },
   {
    "ref": "S-OH118591-Pt1",
@@ -17967,5 +17967,5 @@
    "std": 20.6
   }
  ],
- "savedAt": "2026-12-08T09:24:05.959Z"
+ "savedAt": "2026-12-08T09:32:51.251Z"
 }
