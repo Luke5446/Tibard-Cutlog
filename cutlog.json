@@ -18035,7 +18035,21 @@
    "fabric": "CO5364ECO",
    "fabName": "PUTTY 100% SUSTAINABLE COTTON (X149 - AM305)",
    "std": 29.17
+  },
+  {
+   "ref": "WO-2197",
+   "code": "OHAPP0535110/DSSHT",
+   "desc": "PUTTY SHORT CROSSOVER BIB APRON BASE + 2 PKTS",
+   "qty": 20,
+   "due": "2027-01-18",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2197|OHAPP0535110/DSSHT|CO5364ECO",
+   "fabric": "CO5364ECO",
+   "fabName": "PUTTY 100% SUSTAINABLE COTTON (X149 - AM305)",
+   "std": 10.6
   }
  ],
- "savedAt": "2026-12-08T09:45:36.668Z"
+ "savedAt": "2026-12-08T09:45:41.935Z"
 }
