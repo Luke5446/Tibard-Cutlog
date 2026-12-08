@@ -18501,20 +18501,6 @@
    "std": 51.84
   },
   {
-   "ref": "WO-2235",
-   "code": "OHAPP0786153",
-   "desc": "KHAKI POLY/COTTON UTILITY BIB APRON BASE",
-   "qty": 20,
-   "due": "2026-12-09",
-   "created": "2026-12-03",
-   "printedAt": "2026-12-03",
-   "customer": "",
-   "k": "WO-2235|OHAPP0786153|PC2X133153",
-   "fabric": "PC2X133153",
-   "fabName": "KHAKI POLY/COTTON 200G (X133 COLOUR 124)",
-   "std": 16.8
-  },
-  {
    "ref": "WO-2237",
    "code": "OHCJSMOXFORD4001",
    "desc": "WHITE S/S DETACH BUTTON OXFORD CHEF JACKET SZ 40\"",
@@ -18692,5 +18678,5 @@
    "std": 21.21
   }
  ],
- "savedAt": "2026-12-08T15:01:20.621Z"
+ "savedAt": "2026-12-08T15:07:30.511Z"
 }
