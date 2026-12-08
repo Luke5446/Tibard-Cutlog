@@ -17965,7 +17965,21 @@
    "fabric": "PC999K382",
    "fabName": "BROWN 67/33 POLY/COTTON 300GM (ART 2886 VT / 99K3)",
    "std": 20.6
+  },
+  {
+   "ref": "WO-2192",
+   "code": "OHAP052031",
+   "desc": "NAVY/WHTE 100% COTTON ADJUSTABLE STRAP BUTCHERS BIB APRON",
+   "qty": 100,
+   "due": "2027-01-18",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2192|OHAP052031|CO6030",
+   "fabric": "CO6030",
+   "fabName": "NAVY/WHITE STRIPE 3110 COTTON 255GSM 91CM WIDE - discharge",
+   "std": 103
   }
  ],
- "savedAt": "2026-12-08T09:32:51.251Z"
+ "savedAt": "2026-12-08T09:45:12.261Z"
 }
