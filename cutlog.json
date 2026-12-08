@@ -18267,20 +18267,6 @@
    "created": "2026-12-08",
    "printedAt": "2026-12-08",
    "customer": "",
-   "k": "WO-2206|OHAPP059703/153DEN|CO5003ECO",
-   "fabric": "CO5003ECO",
-   "fabName": "BLACK 100% SUSTAINABLE COTTON (X149 - AM8)",
-   "std": 7.8
-  },
-  {
-   "ref": "WO-2206",
-   "code": "OHAPP059703/153DEN",
-   "desc": "BLACK DENIM-KHAKI CONTRAST BIB APRON + 2 HIP POCKETS",
-   "qty": 12,
-   "due": "2027-01-18",
-   "created": "2026-12-08",
-   "printedAt": "2026-12-08",
-   "customer": "",
    "k": "WO-2206|OHAPP059703/153DEN|CO5153ECO",
    "fabric": "CO5153ECO",
    "fabName": "Khaki 3110 100% cotton (for neck and waist ties) — contrast marker 0597A (neck tie + ties) — was CO5153, changed to the Tiajo ECO cloth CO5153ECO 23 Nov 2026",
@@ -18687,7 +18673,21 @@
    "fabric": "PC90682",
    "fabName": "HEATHER GREEN COT/POLY 55/45 300GSM(2860 VT/SK COL97KS)",
    "std": 21.21
+  },
+  {
+   "ref": "WO-2206",
+   "code": "OHAPP059703/153DEN",
+   "desc": "BLACK DENIM-KHAKI CONTRAST BIB APRON + 2 HIP POCKETS",
+   "qty": 12,
+   "due": "2027-01-18",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2206|OHAPP059703/153DEN|CO5003DEN",
+   "fabric": "CO5003DEN",
+   "fabName": "MURRAY BLACK DENIM 100% COTTON 315GM",
+   "std": 7.8
   }
  ],
- "savedAt": "2026-12-08T15:54:27.942Z"
+ "savedAt": "2026-12-08T16:07:07.704Z"
 }
