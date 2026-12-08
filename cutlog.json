@@ -16116,7 +16116,10 @@
    "k": "WO-2062|OHAP3005241/222CTLC|CO5241ECO",
    "fabric": "CO5241ECO",
    "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
-   "std": 20.6
+   "std": 20.6,
+   "cutAt": "2026-12-08",
+   "at": "2026-12-08T11:08:55.306Z",
+   "metres": 20.6
   },
   {
    "ref": "WO-2062",
@@ -16131,7 +16134,10 @@
    "fabric": "CO5222ECO",
    "fabName": "Cocoa 100% organic cotton 260 gsm X149ECO-AM307 (Tiajo) — waist ties, rating 0.10 m",
    "std": 2,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-12-08",
+   "at": "2026-12-08T11:08:55.306Z",
+   "metres": 2
   },
   {
    "ref": "WO-2062",
@@ -16146,7 +16152,10 @@
    "fabric": "LEATHERHIDE",
    "fabName": "Leather for the neck strap — cut 62 cm x 2.5 cm (0.021 of a hide, All Costings)",
    "std": 0.42,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-12-08",
+   "at": "2026-12-08T11:08:55.306Z",
+   "metres": 0.42
   },
   {
    "ref": "WO-2063",
@@ -18686,5 +18695,5 @@
    "std": 51.5
   }
  ],
- "savedAt": "2026-12-08T11:08:24.946Z"
+ "savedAt": "2026-12-08T11:08:55.306Z"
 }
