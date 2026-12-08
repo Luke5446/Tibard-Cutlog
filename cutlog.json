@@ -18133,7 +18133,21 @@
    "fabric": "CO5015ECO",
    "fabName": "NAVY 100% SUSTAINABLE COTTON (X149 - AM303)",
    "std": 206
+  },
+  {
+   "ref": "WO-2204",
+   "code": "OHAPP0544241",
+   "desc": "SLATE GREY ADJ BIB APRON, SELF FABRIC TIES + POCKET",
+   "qty": 50,
+   "due": "2027-01-18",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2204|OHAPP0544241|CO5241ECO",
+   "fabric": "CO5241ECO",
+   "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
+   "std": 51.5
   }
  ],
- "savedAt": "2026-12-08T09:46:16.246Z"
+ "savedAt": "2026-12-08T09:46:21.763Z"
 }
