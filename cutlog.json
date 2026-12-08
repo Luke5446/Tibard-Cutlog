@@ -18274,7 +18274,21 @@
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
    "std": 6.64
+  },
+  {
+   "ref": "WO-2213",
+   "code": "OHAPP065183",
+   "desc": "OLIVE LADIES ADJUSTABLE BIB APRON, S/F TIES + POCKET",
+   "qty": 22,
+   "due": "2027-01-18",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2213|OHAPP065183|PC2083ECO",
+   "fabric": "PC2083ECO",
+   "fabName": "OLIVE GREEN SUSTAINABLE 65/35 POLY/COTTON (X133 - AM298)",
+   "std": 14.59
   }
  ],
- "savedAt": "2026-12-08T09:47:14.680Z"
+ "savedAt": "2026-12-08T09:47:19.964Z"
 }
