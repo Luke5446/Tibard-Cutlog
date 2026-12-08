@@ -18077,7 +18077,21 @@
    "fabric": "CO5241ECO",
    "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
    "std": 56.75
+  },
+  {
+   "ref": "WO-2200",
+   "code": "OHAPP0535241/DS",
+   "desc": "SLATE GREY CROSSOVER BIB APRON BASE + 2 HIP POCKETS",
+   "qty": 100,
+   "due": "2027-01-18",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2200|OHAPP0535241/DS|CO5241ECO",
+   "fabric": "CO5241ECO",
+   "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
+   "std": 55
   }
  ],
- "savedAt": "2026-12-08T09:45:54.242Z"
+ "savedAt": "2026-12-08T09:46:00.416Z"
 }
