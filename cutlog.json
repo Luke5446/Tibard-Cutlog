@@ -18501,20 +18501,6 @@
    "std": 51.84
   },
   {
-   "ref": "WO-2233",
-   "code": "WCL222203",
-   "desc": "BLACK 100% COTTON WAITERS CLOTH 22X22 (3110)",
-   "qty": 150,
-   "due": "2026-12-14",
-   "created": "2026-12-02",
-   "printedAt": "2026-12-02",
-   "customer": "",
-   "k": "WO-2233|WCL222203|CO5003ECO",
-   "fabric": "CO5003ECO",
-   "fabName": "BLACK 100% SUSTAINABLE COTTON (X149 - AM8)",
-   "std": 42
-  },
-  {
    "ref": "WO-2234",
    "code": "OHCJSMOXFORD4601",
    "desc": "WHITE S/S DETACH BUTTON OXFORD CHEF JACKET SZ 46\"",
@@ -18735,5 +18721,5 @@
    "std": 21.21
   }
  ],
- "savedAt": "2026-12-08T14:45:56.995Z"
+ "savedAt": "2026-12-08T15:00:52.970Z"
 }
