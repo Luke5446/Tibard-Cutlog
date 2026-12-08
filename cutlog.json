@@ -18637,8 +18637,13 @@
    "k": "S-OH118434-Pt1|OHAP300505|PC2X13306",
    "fabric": "PC2X13306",
    "fabName": "BURGUNDY POLY/COTTON 200G (X133 COLOUR 133)",
-   "std": 51.5
+   "std": 51.5,
+   "cutAt": "2026-12-08",
+   "at": "2026-12-08T13:25:30.932Z",
+   "metres": 41,
+   "note": "41.0 USED",
+   "adjustedAt": "2026-12-08T13:25:30.932Z"
   }
  ],
- "savedAt": "2026-12-08T13:02:30.580Z"
+ "savedAt": "2026-12-08T13:25:30.932Z"
 }
