@@ -18063,7 +18063,21 @@
    "fabric": "CO5015ECO",
    "fabName": "NAVY 100% SUSTAINABLE COTTON (X149 - AM303)",
    "std": 55
+  },
+  {
+   "ref": "WO-2199",
+   "code": "OHAPP0535241",
+   "desc": "SLATE ADJUSTABLE BIB APRON WITH ANTIQUE BUCKLE + 2 PKTS",
+   "qty": 100,
+   "due": "2027-01-18",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2199|OHAPP0535241|CO5241ECO",
+   "fabric": "CO5241ECO",
+   "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
+   "std": 56.75
   }
  ],
- "savedAt": "2026-12-08T09:45:47.937Z"
+ "savedAt": "2026-12-08T09:45:54.242Z"
 }
