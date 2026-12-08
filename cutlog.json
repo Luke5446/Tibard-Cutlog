@@ -18504,35 +18504,6 @@
    "std": 51.84
   },
   {
-   "ref": "WO-2237",
-   "code": "OHCJSMOXFORD4001",
-   "desc": "WHITE S/S DETACH BUTTON OXFORD CHEF JACKET SZ 40\"",
-   "qty": 20,
-   "due": "2026-12-15",
-   "created": "2026-12-04",
-   "printedAt": "2026-12-04",
-   "customer": "",
-   "k": "WO-2237|OHCJSMOXFORD4001|PC14001",
-   "fabric": "PC14001",
-   "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
-   "std": 26.4
-  },
-  {
-   "ref": "WO-2237",
-   "code": "OHCJSMOXFORD4001",
-   "desc": "WHITE S/S DETACH BUTTON OXFORD CHEF JACKET SZ 40\"",
-   "qty": 20,
-   "due": "2026-12-15",
-   "created": "2026-12-04",
-   "printedAt": "2026-12-04",
-   "customer": "",
-   "k": "WO-2237|OHCJSMOXFORD4001|MESH2290901",
-   "fabric": "MESH2290901",
-   "fabName": "Coolmax mesh fabric, qual 22909, white",
-   "std": 0.8,
-   "extra": true
-  },
-  {
    "ref": "S-OH118434-Pt1",
    "code": "OHAP300505",
    "desc": "MAROON POLY/COTTON BIB APRON",
@@ -18693,7 +18664,21 @@
    "fabric": "CO5003DEN",
    "fabName": "MURRAY BLACK DENIM 100% COTTON 315GM",
    "std": 7.8
+  },
+  {
+   "ref": "WO-2237",
+   "code": "OHLCTSURREY0803",
+   "desc": "BLACK LADIES ADJUSTABLE SURREY SLIM FIT CHEF TROUSER SZ 08",
+   "qty": 10,
+   "due": "2026-12-10",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2237|OHLCTSURREY0803|PC4003ELAST",
+   "fabric": "PC4003ELAST",
+   "fabName": "BLACK 210GSM 35% COTTON/35% POLYESTER/30% T400 (9326 0190/S)",
+   "std": 13.8
   }
  ],
- "savedAt": "2026-12-08T16:15:07.155Z"
+ "savedAt": "2026-12-08T16:22:17.421Z"
 }
