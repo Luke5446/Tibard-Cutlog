@@ -18246,7 +18246,21 @@
    "fabric": "CO5241ECO",
    "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
    "std": 8.91
+  },
+  {
+   "ref": "WO-2211",
+   "code": "OHAPP0634912",
+   "desc": "TEXAS GREEN DENIM BIB APRON, S/F TIES + ANGLED POCKETS",
+   "qty": 30,
+   "due": "2027-01-18",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2211|OHAPP0634912|CO5TEXAS912",
+   "fabric": "CO5TEXAS912",
+   "fabName": "TEXAS GREEN DENIM 100% COTTON TWILL 330GSM (GE62)",
+   "std": 24.45
   }
  ],
- "savedAt": "2026-12-08T09:47:03.883Z"
+ "savedAt": "2026-12-08T09:47:09.825Z"
 }
