@@ -18105,7 +18105,21 @@
    "fabric": "CO5083ECO",
    "fabName": "OLIVE GREEN 100% SUSTAINABLE COTTON (X149 - AMN302)",
    "std": 28.39
+  },
+  {
+   "ref": "WO-2202",
+   "code": "OHAPP054401C",
+   "desc": "WHITE 100% COTTON ADJ BIB APRON, SELF FABRIC TIES + POCKET",
+   "qty": 50,
+   "due": "2027-01-18",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2202|OHAPP054401C|CO5001ECO",
+   "fabric": "CO5001ECO",
+   "fabName": "WHITE 100% SUSTAINABLE COTTON (X149 - AM 5)",
+   "std": 51.5
   }
  ],
- "savedAt": "2026-12-08T09:46:05.368Z"
+ "savedAt": "2026-12-08T09:46:10.713Z"
 }
