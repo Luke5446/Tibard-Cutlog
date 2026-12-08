@@ -18232,7 +18232,21 @@
    "fabric": "CO5015ECO",
    "fabName": "NAVY 100% SUSTAINABLE COTTON (X149 - AM303)",
    "std": 16.2
+  },
+  {
+   "ref": "WO-2210",
+   "code": "OHAPP0631241DS",
+   "desc": "SLATE GREY CUSTOM WAIST APRON BASE + 2 HIP PKTS",
+   "qty": 22,
+   "due": "2027-01-18",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2210|OHAPP0631241DS|CO5241ECO",
+   "fabric": "CO5241ECO",
+   "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
+   "std": 8.91
   }
  ],
- "savedAt": "2026-12-08T09:46:58.273Z"
+ "savedAt": "2026-12-08T09:47:03.883Z"
 }
