@@ -17951,7 +17951,21 @@
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
    "std": 15.12
+  },
+  {
+   "ref": "WO-2191",
+   "code": "OHAPP063082KPLN",
+   "desc": "BROWN ADJ BIB APRON, LEATHER STRAP + KANGAROO PKT",
+   "qty": 20,
+   "due": "2026-12-14",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2191|OHAPP063082KPLN|PC999K382",
+   "fabric": "PC999K382",
+   "fabName": "BROWN 67/33 POLY/COTTON 300GM (ART 2886 VT / 99K3)",
+   "std": 20.6
   }
  ],
- "savedAt": "2026-12-08T08:51:45.162Z"
+ "savedAt": "2026-12-08T09:24:05.959Z"
 }
