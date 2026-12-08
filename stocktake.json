@@ -1589,7 +1589,8 @@
    "day": "2026-12-07",
    "code": "CO980MULTISTRIPE",
    "abc": "C",
-   "at": "2026-12-07T08:07:42.024Z"
+   "at": "2026-12-07T08:07:42.024Z",
+   "countedK": "count|CO980MULTISTRIPE|2026-12-08T14:21:34.440Z"
   },
   {
    "k": "pick|2026-12-07|PC2X13307",
@@ -1614,7 +1615,30 @@
    "code": "PC2001ECO",
    "abc": "A",
    "at": "2026-12-08T09:29:23.090Z"
+  },
+  {
+   "k": "count|CO980MULTISTRIPE|2026-12-08T14:21:34.440Z",
+   "kind": "count",
+   "code": "CO980MULTISTRIPE",
+   "name": "100% COTTON MULTI STRIPE HALF PANAMA (980)",
+   "supName": "Stead McAlpin & Co Ltd",
+   "day": "2026-12-08",
+   "at": "2026-12-08T14:21:34.440Z",
+   "counted": 206,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-12-07",
+   "abc": "C",
+   "expected": {
+    "inSage": 206,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 206,
+    "sageAt": "2026-12-08"
+   },
+   "diff": 0
   }
  ],
- "savedAt": "2026-12-08T09:29:23.090Z"
+ "savedAt": "2026-12-08T14:21:34.858Z"
 }
