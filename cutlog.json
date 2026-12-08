@@ -18330,7 +18330,21 @@
    "fabric": "PC2X13306",
    "fabName": "BURGUNDY POLY/COTTON 200G (X133 COLOUR 133)",
    "std": 25.2
+  },
+  {
+   "ref": "WO-2217",
+   "code": "OHAPP078615",
+   "desc": "NAVY POLY/COTTON UTILITY BIB APRON BASE",
+   "qty": 100,
+   "due": "2027-01-18",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2217|OHAPP078615|PC2015ECO",
+   "fabric": "PC2015ECO",
+   "fabName": "NAVY SUSTAINABLE 65/35 POLY/COTTON (X133 - AM297)",
+   "std": 84
   }
  ],
- "savedAt": "2026-12-08T09:47:37.128Z"
+ "savedAt": "2026-12-08T09:47:42.735Z"
 }
