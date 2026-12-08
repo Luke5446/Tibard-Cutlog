@@ -16102,7 +16102,12 @@
    "k": "WO-2061|OHAPP0544241|CO5241ECO",
    "fabric": "CO5241ECO",
    "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
-   "std": 51.5
+   "std": 51.5,
+   "cutAt": "2026-12-08",
+   "at": "2026-12-08T15:47:59.488Z",
+   "metres": 41.75,
+   "note": "41.75 USED",
+   "adjustedAt": "2026-12-08T15:47:59.488Z"
   },
   {
    "ref": "WO-2062",
@@ -18735,5 +18740,5 @@
    "std": 16.8
   }
  ],
- "savedAt": "2026-12-08T15:43:30.751Z"
+ "savedAt": "2026-12-08T15:47:59.488Z"
 }
