@@ -17979,7 +17979,21 @@
    "fabric": "CO6030",
    "fabName": "NAVY/WHITE STRIPE 3110 COTTON 255GSM 91CM WIDE - discharge",
    "std": 103
+  },
+  {
+   "ref": "WO-2193",
+   "code": "OHAP300503PCL",
+   "desc": "BLACK POLY/COTTON 6\" LONGER BIB APRON",
+   "qty": 50,
+   "due": "2027-01-18",
+   "created": "2026-12-08",
+   "printedAt": "2026-12-08",
+   "customer": "",
+   "k": "WO-2193|OHAP300503PCL|PC2003ECO",
+   "fabric": "PC2003ECO",
+   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
+   "std": 48.5
   }
  ],
- "savedAt": "2026-12-08T09:45:12.261Z"
+ "savedAt": "2026-12-08T09:45:18.383Z"
 }
