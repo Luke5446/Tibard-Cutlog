@@ -19073,7 +19073,36 @@
    "fabName": "Black Coolmax mesh quality 22909 (Clockwork), as the OH black hat — oval crown, rating 0.04 m as the red; Sage has no black Philip Whitfield mesh",
    "std": 3.2,
    "extra": true
+  },
+  {
+   "ref": "WO-2270",
+   "code": "WAGHTM016024",
+   "desc": "BOTTLE/MESH VELCRO FASTEN ONE SIZE SKULL CAP + WAGAMAMA LOGO",
+   "qty": 250,
+   "due": "2027-01-15",
+   "created": "2026-12-09",
+   "printedAt": "2026-12-09",
+   "customer": "",
+   "k": "WO-2270|WAGHTM016024|PC2024",
+   "fabric": "PC2024",
+   "fabName": "BOTTLE GREEN P/COTTON 195GSM 150CM",
+   "std": 37.5
+  },
+  {
+   "ref": "WO-2270",
+   "code": "WAGHTM016024",
+   "desc": "BOTTLE/MESH VELCRO FASTEN ONE SIZE SKULL CAP + WAGAMAMA LOGO",
+   "qty": 250,
+   "due": "2027-01-15",
+   "created": "2026-12-09",
+   "printedAt": "2026-12-09",
+   "customer": "",
+   "k": "WO-2270|WAGHTM016024|MESHPW31424",
+   "fabric": "MESHPW31424",
+   "fabName": "Bottle green 100% polyester mesh (Philip Whitfield & Sons) — oval crown, rating 0.04 m as the red",
+   "std": 10,
+   "extra": true
   }
  ],
- "savedAt": "2026-12-09T10:18:20.996Z"
+ "savedAt": "2026-12-09T10:18:25.771Z"
 }
