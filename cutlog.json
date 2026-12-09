@@ -18900,7 +18900,21 @@
    "fabric": "PCFLEXI03",
    "fabName": "BLACK FLEXI STRETCH - 65/35 POLY COTTON - 220gm 145cm",
    "std": 27.2
+  },
+  {
+   "ref": "WO-2261",
+   "code": "OHCTLINCOLN3403",
+   "desc": "BLACK LINCOLN SLIM FIT TROUSER SZ 34\"",
+   "qty": 20,
+   "due": "2027-01-22",
+   "created": "2026-12-09",
+   "printedAt": "2026-12-09",
+   "customer": "",
+   "k": "WO-2261|OHCTLINCOLN3403|PCFLEXI03",
+   "fabric": "PCFLEXI03",
+   "fabName": "BLACK FLEXI STRETCH - 65/35 POLY COTTON - 220gm 145cm",
+   "std": 27.2
   }
  ],
- "savedAt": "2026-12-09T08:26:16.751Z"
+ "savedAt": "2026-12-09T08:26:21.770Z"
 }
