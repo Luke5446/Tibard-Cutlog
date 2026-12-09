@@ -19145,7 +19145,21 @@
    "fabric": "PC2064ECO",
    "fabName": "STORM GREY SUSTAINABLE 65/35 POLY/COTTON (X133 - AM299)",
    "std": 63.6
+  },
+  {
+   "ref": "WO-2273",
+   "code": "CBHT016064PG",
+   "desc": "STORM GREY VELCRO FASTEN SKULL CAP + CIAO BELLA",
+   "qty": 60,
+   "due": "2027-01-15",
+   "created": "2026-12-09",
+   "printedAt": "2026-12-09",
+   "customer": "",
+   "k": "WO-2273|CBHT016064PG|PC2064ECO",
+   "fabric": "PC2064ECO",
+   "fabName": "Storm grey 65% recycled polyester / 35% BCI cotton 200 gsm X133ECO AM299 (Tiajo) — rating 0.12 m",
+   "std": 9
   }
  ],
- "savedAt": "2026-12-09T10:30:07.038Z"
+ "savedAt": "2026-12-09T10:30:13.699Z"
 }
