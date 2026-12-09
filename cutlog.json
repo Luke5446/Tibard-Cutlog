@@ -19275,7 +19275,13 @@
    "k": "WO-2270|WAGHTM016024|PC2024",
    "fabric": "PC2024",
    "fabName": "BOTTLE GREEN P/COTTON 195GSM 150CM",
-   "std": 37.5
+   "std": 37.5,
+   "cutAt": "2026-12-09",
+   "at": "2026-12-09T15:42:52.881Z",
+   "metres": 22.72,
+   "qtyCut": 256,
+   "note": "256 cut 22.72 used",
+   "adjustedAt": "2026-12-09T15:42:52.881Z"
   },
   {
    "ref": "WO-2270",
@@ -19290,7 +19296,13 @@
    "fabric": "MESHPW31424",
    "fabName": "Bottle green 100% polyester mesh (Philip Whitfield & Sons) — oval crown, rating 0.04 m as the red",
    "std": 10,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-12-09",
+   "at": "2026-12-09T15:42:52.881Z",
+   "metres": 9,
+   "qtyCut": 256,
+   "note": "256 cut  9.0 used",
+   "adjustedAt": "2026-12-09T15:42:52.881Z"
   },
   {
    "ref": "WO-2271",
@@ -19362,5 +19374,5 @@
    "std": 9
   }
  ],
- "savedAt": "2026-12-09T15:40:18.248Z"
+ "savedAt": "2026-12-09T15:42:52.881Z"
 }
