@@ -18050,7 +18050,12 @@
    "k": "S-TIB877144-Pt1|CTT3082SS03|PC2003ECO",
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 15.12
+   "std": 15.12,
+   "cutAt": "2026-12-09",
+   "at": "2026-12-09T09:58:15.957Z",
+   "metres": 14.4,
+   "note": "14.40 used",
+   "adjustedAt": "2026-12-09T09:58:15.957Z"
   },
   {
    "ref": "S-TIB877144-Pt2",
@@ -19007,5 +19012,5 @@
    "std": 2.72
   }
  ],
- "savedAt": "2026-12-09T09:35:40.003Z"
+ "savedAt": "2026-12-09T09:58:15.957Z"
 }
