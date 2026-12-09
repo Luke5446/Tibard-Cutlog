@@ -60,9 +60,10 @@
    "fabric": "PC2015ECO",
    "fabName": "NAVY SUSTAINABLE 65/35 POLY/COTTON (X133 - AM297)",
    "std": 37.2,
-   "why": "printed more than a week before the cutting log began: cut before there was a list",
+   "why": "works order deleted from the planner, never completed: no completion date to mark cut on",
    "created": "2026-09-04",
-   "revivedAt": "2026-11-30"
+   "revivedAt": "2026-11-30",
+   "cancelledAt": "2026-12-09"
   },
   {
    "ref": "WO-1053",
@@ -566,9 +567,10 @@
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
    "std": 1.65,
-   "why": "printed more than a week before the cutting log began: cut before there was a list",
+   "why": "works order deleted from the planner, never completed: no completion date to mark cut on",
    "created": "2026-09-17",
-   "revivedAt": "2026-12-01"
+   "revivedAt": "2026-12-01",
+   "cancelledAt": "2026-12-09"
   },
   {
    "ref": "WO-1201",
@@ -583,9 +585,10 @@
    "fabName": "Coolmax mesh fabric qual 22909 white cut side panel X 1 pair + cut underarm panel X 1 pair",
    "std": 0.09,
    "extra": true,
-   "why": "printed more than a week before the cutting log began: cut before there was a list",
+   "why": "works order deleted from the planner, never completed: no completion date to mark cut on",
    "created": "2026-09-17",
-   "revivedAt": "2026-12-01"
+   "revivedAt": "2026-12-01",
+   "cancelledAt": "2026-12-09"
   },
   {
    "ref": "WO-1202",
@@ -2360,7 +2363,14 @@
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
    "std": 61.25,
-   "created": "2026-09-24"
+   "created": "2026-09-24",
+   "cutAt": "2026-10-07",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 0,
+   "note": "metres as written off on completion",
+   "adjustedAt": "2026-12-09T15:05:48.000Z",
+   "why": "marked cut 2026-12-09: works order completed 2026-10-07 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "WO-1322",
@@ -6187,7 +6197,12 @@
    "k": "WO-1501|OHAPP0597224DEN|CO5224DEN",
    "fabric": "CO5224DEN",
    "fabName": "MURRAY INDIGO DENIM 100% COTTON 315GM",
-   "std": 10.2
+   "std": 10.2,
+   "cutAt": "2026-10-19",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 10.2,
+   "why": "marked cut 2026-12-09: works order completed 2026-10-19 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "WO-1502",
@@ -6499,7 +6514,12 @@
    "k": "WO-1515|OHCJSSUFFOLK4401|PC2001ECO",
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
-   "std": 2.94
+   "std": 2.94,
+   "cutAt": "2026-10-13",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 2.94,
+   "why": "marked cut 2026-12-09: works order completed 2026-10-13 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "WO-1516",
@@ -6586,7 +6606,12 @@
    "k": "WO-1522|OHSTRAP03|CO5003ECO",
    "fabric": "CO5003ECO",
    "fabName": "BLACK 100% SUSTAINABLE COTTON (X149 - AM8)",
-   "std": 27.83
+   "std": 27.83,
+   "cutAt": "2026-10-28",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 27.83,
+   "why": "marked cut 2026-12-09: works order completed 2026-10-28 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "WO-1529",
@@ -6778,7 +6803,12 @@
    "k": "WO-1532|OHHICAPP062803DEN|CO5003DEN",
    "fabric": "CO5003DEN",
    "fabName": "MURRAY BLACK DENIM 100% COTTON 315GM",
-   "std": 15.54
+   "std": 15.54,
+   "cutAt": "2026-10-14",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 15.54,
+   "why": "marked cut 2026-12-09: works order completed 2026-10-14 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "WO-1500",
@@ -7236,7 +7266,12 @@
    "k": "S-TIB872521-Pt1|HT016064|PC2064ECO",
    "fabric": "PC2064ECO",
    "fabName": "STORM GREY SUSTAINABLE 65/35 POLY/COTTON (X133 - AM299)",
-   "std": 3.45
+   "std": 3.45,
+   "cutAt": "2026-10-20",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 3.45,
+   "why": "marked cut 2026-12-09: works order completed 2026-10-20 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "S-OH117003-Pt1",
@@ -7487,7 +7522,12 @@
    "k": "WO-1569|OHHTM016003|PC2003ECO",
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 0.39
+   "std": 0.39,
+   "cutAt": "2026-10-19",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 0.39,
+   "why": "marked cut 2026-12-09: works order completed 2026-10-19 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "S-OH117087-Pt1",
@@ -8773,7 +8813,12 @@
    "k": "WO-1631|OHCTTLANCASHIRELL03|PC2003ECO",
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 16.02
+   "std": 16.02,
+   "cutAt": "2026-11-03",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 16.02,
+   "why": "marked cut 2026-12-09: works order completed 2026-11-03 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "WO-1632",
@@ -9416,7 +9461,12 @@
    "k": "WO-1655|OHHTM016015|PC2015ECO",
    "fabric": "PC2015ECO",
    "fabName": "NAVY SUSTAINABLE 65/35 POLY/COTTON (X133 - AM297)",
-   "std": 1.04
+   "std": 1.04,
+   "cutAt": "2026-10-26",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 1.04,
+   "why": "marked cut 2026-12-09: works order completed 2026-10-26 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "WO-1655",
@@ -9431,7 +9481,12 @@
    "fabric": "MESHPW31415",
    "fabName": "Navy mesh 100% polyester (Philip Whitfield & Sons)",
    "std": 0.42,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-10-26",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 0.42,
+   "why": "marked cut 2026-12-09: works order completed 2026-10-26 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "S-OH117253-Pt1",
@@ -10259,7 +10314,12 @@
    "k": "S-TIB873858-Pt1|CTT3082XXL03|PC2028",
    "fabric": "PC2028",
    "fabName": "BLACK/WHITE CHECK GINGHAM P/C 190GSM 150CM",
-   "std": 18.48
+   "std": 18.48,
+   "cutAt": "2026-11-19",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 18.48,
+   "why": "marked cut 2026-12-09: works order completed 2026-11-19 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "S-TIB873940-Pt1",
@@ -10342,7 +10402,12 @@
    "k": "WO-1688|OHCJSMDORSET4001|CO4001NH3",
    "fabric": "CO4001NH3",
    "fabName": "WHITE 100% COTTON (QUAL 2302) FINISH NH3 SHADE 2001",
-   "std": 3.98
+   "std": 3.98,
+   "cutAt": "2026-10-28",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 3.98,
+   "why": "marked cut 2026-12-09: works order completed 2026-10-28 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "WO-1688",
@@ -10357,7 +10422,12 @@
    "fabric": "MESH2290901",
    "fabName": "Coolmax mesh fabric qual 22909 white",
    "std": 0.12,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-10-28",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 0.12,
+   "why": "marked cut 2026-12-09: works order completed 2026-10-28 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "WO-1689",
@@ -10371,7 +10441,12 @@
    "k": "WO-1689|OHCJSMDORSET4401|CO4001NH3",
    "fabric": "CO4001NH3",
    "fabName": "WHITE 100% COTTON (QUAL 2302) FINISH NH3 SHADE 2001",
-   "std": 4.02
+   "std": 4.02,
+   "cutAt": "2026-10-28",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 4.02,
+   "why": "marked cut 2026-12-09: works order completed 2026-10-28 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "WO-1689",
@@ -10386,7 +10461,12 @@
    "fabric": "MESH2290901",
    "fabName": "Coolmax mesh fabric qual 22909 white",
    "std": 0.12,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-10-28",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 0.12,
+   "why": "marked cut 2026-12-09: works order completed 2026-10-28 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "WO-1691",
@@ -10400,7 +10480,12 @@
    "k": "WO-1691|OHCJSMDORSET4001|CO4001NH3",
    "fabric": "CO4001NH3",
    "fabName": "WHITE 100% COTTON (QUAL 2302) FINISH NH3 SHADE 2001",
-   "std": 3.98
+   "std": 3.98,
+   "cutAt": "2026-10-29",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 3.98,
+   "why": "marked cut 2026-12-09: works order completed 2026-10-29 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "WO-1691",
@@ -10415,7 +10500,12 @@
    "fabric": "MESH2290901",
    "fabName": "Coolmax mesh fabric qual 22909 white",
    "std": 0.12,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-10-29",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 0.12,
+   "why": "marked cut 2026-12-09: works order completed 2026-10-29 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "WO-1692",
@@ -10429,7 +10519,12 @@
    "k": "WO-1692|OHCJSMDORSET4401|CO4001NH3",
    "fabric": "CO4001NH3",
    "fabName": "WHITE 100% COTTON (QUAL 2302) FINISH NH3 SHADE 2001",
-   "std": 1.35
+   "std": 1.35,
+   "cutAt": "2026-11-03",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 1.35,
+   "why": "marked cut 2026-12-09: works order completed 2026-11-03 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "WO-1692",
@@ -10444,7 +10539,12 @@
    "fabric": "MESH2290901",
    "fabName": "Coolmax mesh fabric qual 22909 white",
    "std": 0.04,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-11-03",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 0.04,
+   "why": "marked cut 2026-12-09: works order completed 2026-11-03 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "S-TIB874042-Pt1",
@@ -10547,7 +10647,12 @@
    "k": "WO-1702|OHCTTLANCASHIRELL03|PC2003ECO",
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 1.78
+   "std": 1.78,
+   "cutAt": "2026-10-29",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 1.78,
+   "why": "marked cut 2026-12-09: works order completed 2026-10-29 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "WO-1705",
@@ -10998,7 +11103,9 @@
    "fabric": "PC9068",
    "fabName": "BISCUIT COT/POLY 55/45 300GSM(2860 LAFCP300 COLF350-DES97DS)",
    "std": 15.9,
-   "revivedAt": "2026-11-18"
+   "revivedAt": "2026-11-18",
+   "cancelledAt": "2026-12-09",
+   "why": "works order re-split and cut as S-OH117474-Pt2 and Pt3 on 2026-11-20: duplicate line"
   },
   {
    "ref": "S-OH117474-Pt1",
@@ -11014,7 +11121,9 @@
    "fabName": "Black 3110 100% cotton 255 gsm (P and R) for the pocket, neck strap and waist ties — rating 0.26 m; the sheet gives the location as A5, Sage holds the cloth at A4",
    "std": 7.8,
    "extra": true,
-   "revivedAt": "2026-11-18"
+   "revivedAt": "2026-11-18",
+   "cancelledAt": "2026-12-09",
+   "why": "works order re-split and cut as S-OH117474-Pt2 and Pt3 on 2026-11-20: duplicate line"
   },
   {
    "ref": "WO-1729",
@@ -11087,7 +11196,12 @@
    "k": "WO-1735|OHCJMCHESHIRE3801|PC14001",
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
-   "std": 1.45
+   "std": 1.45,
+   "cutAt": "2026-11-03",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 1.45,
+   "why": "marked cut 2026-12-09: works order completed 2026-11-03 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "WO-1735",
@@ -11102,7 +11216,12 @@
    "fabric": "MESH2290901",
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 0.11,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-11-03",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 0.11,
+   "why": "marked cut 2026-12-09: works order completed 2026-11-03 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "S-OH117557-Pt1",
@@ -12433,7 +12552,12 @@
    "k": "WO-1819|OHCJMCHESHIRE5201|PC14001",
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
-   "std": 1.53
+   "std": 1.53,
+   "cutAt": "2026-11-11",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 1.53,
+   "why": "marked cut 2026-12-09: works order completed 2026-11-11 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "WO-1819",
@@ -12448,7 +12572,12 @@
    "fabric": "MESH2290901",
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 0.11,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-11-11",
+   "at": "2026-12-09T15:05:48.000Z",
+   "backdated": "2026-12-09",
+   "metres": 0.11,
+   "why": "marked cut 2026-12-09: works order completed 2026-11-11 before the cut was logged (completion was not blocked until 3 Dec 2026)"
   },
   {
    "ref": "S-TIB874419-Pt1",
@@ -13393,7 +13522,9 @@
    "fabName": "Navy 100% polyester mesh (Philip Whitfield & Sons) — oval crown, rating 0.04 m as the red",
    "std": 9.92,
    "extra": true,
-   "revivedAt": "2026-11-30"
+   "revivedAt": "2026-11-30",
+   "cancelledAt": "2026-12-09",
+   "why": "works order deleted from the planner, never completed: no completion date to mark cut on"
   },
   {
    "ref": "WO-1861",
@@ -13871,7 +14002,9 @@
    "fabric": "CMP-WEB-PU-25-83",
    "fabName": "OLIVE 25MM POLYURETHENE WEBBING",
    "std": 7,
-   "revivedAt": "2026-12-02"
+   "revivedAt": "2026-12-02",
+   "cancelledAt": "2026-12-09",
+   "why": "works order deleted from the planner, never completed: no completion date to mark cut on"
   },
   {
    "ref": "WO-1897",
@@ -19195,5 +19328,5 @@
    "std": 9
   }
  ],
- "savedAt": "2026-12-09T14:38:16.948Z"
+ "savedAt": "2026-12-09T15:05:48.000Z"
 }
