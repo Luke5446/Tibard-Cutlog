@@ -16861,7 +16861,13 @@
    "k": "WO-2114|OHAPP0544222|CO5222ECO",
    "fabric": "CO5222ECO",
    "fabName": "COCOA BROWN 100% SUSTAINABLE COTTON (X149 - AMN307)",
-   "std": 82.4
+   "std": 82.4,
+   "cutAt": "2026-12-09",
+   "at": "2026-12-09T09:35:40.003Z",
+   "metres": 69.5,
+   "qtyCut": 82,
+   "note": "Garment rating = 0.8275m. +1m Damages. Run out 69.5m roll.",
+   "adjustedAt": "2026-12-09T09:35:40.003Z"
   },
   {
    "ref": "WO-2115",
@@ -19001,5 +19007,5 @@
    "std": 2.72
   }
  ],
- "savedAt": "2026-12-09T09:14:51.860Z"
+ "savedAt": "2026-12-09T09:35:40.003Z"
 }
