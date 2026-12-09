@@ -17896,7 +17896,13 @@
    "k": "WO-2185|OHCTTDURHAM3403|PC2003ECO",
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 9.18
+   "std": 9.18,
+   "cutAt": "2026-12-09",
+   "at": "2026-12-09T08:44:03.270Z",
+   "metres": 15.6,
+   "qtyCut": 10,
+   "note": "10 CUT 15.60 USED",
+   "adjustedAt": "2026-12-09T08:44:03.270Z"
   },
   {
    "ref": "WO-2177",
@@ -18972,5 +18978,5 @@
    "std": 2.72
   }
  ],
- "savedAt": "2026-12-09T08:26:42.889Z"
+ "savedAt": "2026-12-09T08:44:03.270Z"
 }
