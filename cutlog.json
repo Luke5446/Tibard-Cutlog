@@ -15898,7 +15898,11 @@
    "k": "S-OH118258-Pt1|OHAP3005241/222CTDR|CO5241ECO",
    "fabric": "CO5241ECO",
    "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
-   "std": 4.12
+   "std": 4.12,
+   "cutAt": "2026-12-08",
+   "at": "2026-12-09T14:38:12.581Z",
+   "backdated": "2026-12-09",
+   "metres": 4.12
   },
   {
    "ref": "S-OH118258-Pt1",
@@ -19188,5 +19192,5 @@
    "std": 9
   }
  ],
- "savedAt": "2026-12-09T14:37:55.215Z"
+ "savedAt": "2026-12-09T14:38:12.581Z"
 }
