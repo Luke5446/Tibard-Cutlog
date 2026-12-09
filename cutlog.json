@@ -111,7 +111,8 @@
    "std": 4.89,
    "why": "printed more than a week before the cutting log began: cut before there was a list",
    "created": "2026-09-08",
-   "revivedAt": "2026-10-01"
+   "revivedAt": "2026-10-01",
+   "cancelledAt": "2026-12-09"
   },
   {
    "ref": "WO-1096",
@@ -19183,5 +19184,5 @@
    "std": 9
   }
  ],
- "savedAt": "2026-12-09T12:29:15.214Z"
+ "savedAt": "2026-12-09T14:23:10.104Z"
 }
