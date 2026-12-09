@@ -18816,7 +18816,21 @@
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
    "std": 7.65
+  },
+  {
+   "ref": "WO-2255",
+   "code": "OHCTDURHAM4203",
+   "desc": "BLACK DURHAM EXECUTIVE TROUSERS SZ 42\"",
+   "qty": 10,
+   "due": "2027-01-18",
+   "created": "2026-12-09",
+   "printedAt": "2026-12-09",
+   "customer": "",
+   "k": "WO-2255|OHCTDURHAM4203|PC2003ECO",
+   "fabric": "PC2003ECO",
+   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
+   "std": 15.3
   }
  ],
- "savedAt": "2026-12-09T08:22:40.391Z"
+ "savedAt": "2026-12-09T08:22:45.606Z"
 }
