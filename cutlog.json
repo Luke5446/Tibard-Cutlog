@@ -585,10 +585,7 @@
    "extra": true,
    "why": "printed more than a week before the cutting log began: cut before there was a list",
    "created": "2026-09-17",
-   "revivedAt": "2026-12-01",
-   "cutAt": "2026-12-09",
-   "at": "2026-12-09T14:25:33.514Z",
-   "metres": 0.09
+   "revivedAt": "2026-12-01"
   },
   {
    "ref": "WO-1202",
@@ -19187,5 +19184,5 @@
    "std": 9
   }
  ],
- "savedAt": "2026-12-09T14:25:53.620Z"
+ "savedAt": "2026-12-09T14:25:58.908Z"
 }
