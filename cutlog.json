@@ -19236,7 +19236,12 @@
    "k": "WO-2269|WAGHTM016003|PC2003ECO",
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 12
+   "std": 12,
+   "cutAt": "2026-12-09",
+   "at": "2026-12-09T15:40:18.248Z",
+   "metres": 7.1,
+   "note": "7.10 used",
+   "adjustedAt": "2026-12-09T15:40:18.248Z"
   },
   {
    "ref": "WO-2269",
@@ -19251,7 +19256,12 @@
    "fabric": "MESH2290903",
    "fabName": "Black Coolmax mesh quality 22909 (Clockwork), as the OH black hat — oval crown, rating 0.04 m as the red; Sage has no black Philip Whitfield mesh",
    "std": 3.2,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-12-09",
+   "at": "2026-12-09T15:40:18.248Z",
+   "metres": 3,
+   "note": "3.0 used",
+   "adjustedAt": "2026-12-09T15:40:18.248Z"
   },
   {
    "ref": "WO-2270",
@@ -19352,5 +19362,5 @@
    "std": 9
   }
  ],
- "savedAt": "2026-12-09T15:38:24.896Z"
+ "savedAt": "2026-12-09T15:40:18.248Z"
 }
