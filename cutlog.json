@@ -18094,7 +18094,12 @@
    "k": "WO-2177|WAGSB077403L|PVC600D03",
    "fabric": "PVC600D03",
    "fabName": "BLACK RECYCLED TEXTURED POLYESTER 430GSM",
-   "std": 13.8
+   "std": 13.8,
+   "cutAt": "2026-12-09",
+   "at": "2026-12-09T16:30:31.660Z",
+   "metres": 8.6,
+   "note": "Garment Rating = 0.1433m",
+   "adjustedAt": "2026-12-09T16:30:31.660Z"
   },
   {
    "ref": "S-OH118597-Pt1",
@@ -19379,5 +19384,5 @@
    "std": 9
   }
  ],
- "savedAt": "2026-12-09T16:30:08.732Z"
+ "savedAt": "2026-12-09T16:30:31.660Z"
 }
