@@ -17954,7 +17954,13 @@
    "k": "S-OH118597-Pt1|OHAP0001|PC2015ECO",
    "fabric": "PC2015ECO",
    "fabName": "Navy 65% recycled polyester 35% organic cotton 200gsm x133eco-am297 — rating 0.70M",
-   "std": 74.26
+   "std": 74.26,
+   "cutAt": "2026-12-09",
+   "at": "2026-12-09T11:43:18.656Z",
+   "metres": 74.81,
+   "qtyCut": 136,
+   "note": "cut for 136 of 135",
+   "adjustedAt": "2026-12-09T11:43:18.656Z"
   },
   {
    "ref": "S-OH118670-Pt1",
@@ -19173,5 +19179,5 @@
    "std": 9
   }
  ],
- "savedAt": "2026-12-09T11:04:30.719Z"
+ "savedAt": "2026-12-09T11:43:18.656Z"
 }
