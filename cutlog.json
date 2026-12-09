@@ -18678,7 +18678,21 @@
    "fabric": "PC4003ELAST",
    "fabName": "BLACK 210GSM 35% COTTON/35% POLYESTER/30% T400 (9326 0190/S)",
    "std": 13.8
+  },
+  {
+   "ref": "WO-2238",
+   "code": "OHCJMSTRATFORD4801",
+   "desc": "WHITE L/S STRATFORD FLY FRONT CHEF JACKET SZ 48\"",
+   "qty": 2,
+   "due": "2026-12-17",
+   "created": "2026-12-09",
+   "printedAt": "2026-12-09",
+   "customer": "",
+   "k": "WO-2238|OHCJMSTRATFORD4801|PC14001",
+   "fabric": "PC14001",
+   "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
+   "std": 3.1
   }
  ],
- "savedAt": "2026-12-08T16:22:17.421Z"
+ "savedAt": "2026-12-09T08:05:18.142Z"
 }
