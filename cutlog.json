@@ -110,9 +110,10 @@
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
    "std": 4.89,
-   "why": "printed more than a week before the cutting log began: cut before there was a list",
+   "why": "works order deleted from the planner 9 Dec 2026 (published 15:14); the delete did not reach the cut log",
    "created": "2026-09-08",
-   "revivedAt": "2026-12-09"
+   "revivedAt": "2026-12-09",
+   "cancelledAt": "2026-12-09"
   },
   {
    "ref": "WO-1096",
@@ -19327,5 +19328,5 @@
    "std": 9
   }
  ],
- "savedAt": "2026-12-09T15:11:00.892Z"
+ "savedAt": "2026-12-09T15:18:49.000Z"
 }
