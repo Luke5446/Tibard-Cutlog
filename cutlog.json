@@ -15917,7 +15917,10 @@
    "fabric": "CO5222ECO",
    "fabName": "Cocoa 100% organic cotton 260 gsm X149ECO-AM307 (Tiajo) — waist ties, rating 0.10 m",
    "std": 0.4,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-12-09",
+   "at": "2026-12-09T14:38:16.948Z",
+   "metres": 0.4
   },
   {
    "ref": "WO-2051",
@@ -19192,5 +19195,5 @@
    "std": 9
   }
  ],
- "savedAt": "2026-12-09T14:38:12.581Z"
+ "savedAt": "2026-12-09T14:38:16.948Z"
 }
