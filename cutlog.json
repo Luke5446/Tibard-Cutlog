@@ -19015,7 +19015,36 @@
    "fabric": "PCFLEXI03",
    "fabName": "BLACK FLEXI STRETCH - 65/35 POLY COTTON - 220gm 145cm",
    "std": 2.72
+  },
+  {
+   "ref": "WO-2268",
+   "code": "WAGHTM016001",
+   "desc": "WHITE/MESH VELCRO FASTEN ONE SIZE SKULL CAP + WAGAMAMA LOGO",
+   "qty": 115,
+   "due": "2027-01-15",
+   "created": "2026-12-09",
+   "printedAt": "2026-12-09",
+   "customer": "",
+   "k": "WO-2268|WAGHTM016001|PC2001ECO",
+   "fabric": "PC2001ECO",
+   "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
+   "std": 17.25
+  },
+  {
+   "ref": "WO-2268",
+   "code": "WAGHTM016001",
+   "desc": "WHITE/MESH VELCRO FASTEN ONE SIZE SKULL CAP + WAGAMAMA LOGO",
+   "qty": 115,
+   "due": "2027-01-15",
+   "created": "2026-12-09",
+   "printedAt": "2026-12-09",
+   "customer": "",
+   "k": "WO-2268|WAGHTM016001|MESHPW31401",
+   "fabric": "MESHPW31401",
+   "fabName": "White 100% polyester mesh (Philip Whitfield & Sons) — oval crown, rating 0.04 m as the red",
+   "std": 4.6,
+   "extra": true
   }
  ],
- "savedAt": "2026-12-09T09:59:05.208Z"
+ "savedAt": "2026-12-09T10:18:15.911Z"
 }
