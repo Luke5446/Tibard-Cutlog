@@ -17889,7 +17889,8 @@
    "k": "S-OH118591-Pt1|OHCJCUMBRIA5801|PC2001ECO",
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
-   "std": 2.09
+   "std": 2.09,
+   "cancelledAt": "2026-12-09"
   },
   {
    "ref": "S-OH118595-Pt1",
@@ -19179,5 +19180,5 @@
    "std": 9
   }
  ],
- "savedAt": "2026-12-09T11:43:18.656Z"
+ "savedAt": "2026-12-09T11:43:47.793Z"
 }
