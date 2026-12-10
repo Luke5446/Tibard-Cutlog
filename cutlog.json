@@ -16710,7 +16710,8 @@
    "k": "S-TIB876613-Pt1|CQHT016003|PC2003ECO",
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 2.3
+   "std": 2.3,
+   "cancelledAt": "2026-12-10"
   },
   {
    "ref": "WO-2094",
@@ -19442,5 +19443,5 @@
    "std": 4.14
   }
  ],
- "savedAt": "2026-12-10T08:51:26.387Z"
+ "savedAt": "2026-12-10T09:18:48.601Z"
 }
