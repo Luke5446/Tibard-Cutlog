@@ -24178,7 +24178,15 @@
    "machine": "DTF",
    "allocatedAt": "2026-12-10T14:54:05.598Z",
    "doneAt": "2026-12-10T14:54:18.360Z"
+  },
+  {
+   "k": "emb|WO-2032|SLCICJ0193SS03",
+   "kind": "emb",
+   "ref": "WO-2032",
+   "code": "SLCICJ0193SS03",
+   "machine": "1",
+   "allocatedAt": "2026-12-10T14:54:44.755Z"
   }
  ],
- "savedAt": "2026-12-10T14:54:18.360Z"
+ "savedAt": "2026-12-10T14:54:44.755Z"
 }
