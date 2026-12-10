@@ -19381,8 +19381,13 @@
    "k": "WO-2273|CBHT016064PG|PC2064ECO",
    "fabric": "PC2064ECO",
    "fabName": "Storm grey 65% recycled polyester / 35% BCI cotton 200 gsm X133ECO AM299 (Tiajo) — rating 0.12 m",
-   "std": 9
+   "std": 9,
+   "cutAt": "2026-12-10",
+   "at": "2026-12-10T08:24:44.890Z",
+   "metres": 8,
+   "note": "8.0 used",
+   "adjustedAt": "2026-12-10T08:24:44.890Z"
   }
  ],
- "savedAt": "2026-12-09T16:30:31.660Z"
+ "savedAt": "2026-12-10T08:24:44.890Z"
 }
