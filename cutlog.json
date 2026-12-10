@@ -19629,7 +19629,21 @@
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
    "std": 11.85
+  },
+  {
+   "ref": "WO-2298",
+   "code": "OHCJSSUFFOLK3801",
+   "desc": "WHITE S/S SUFFOLK CONCEALED STUD CHEF JACKET SZ 38\"",
+   "qty": 20,
+   "due": "2027-01-15",
+   "created": "2026-12-10",
+   "printedAt": "2026-12-10",
+   "customer": "",
+   "k": "WO-2298|OHCJSSUFFOLK3801|PC2001ECO",
+   "fabric": "PC2001ECO",
+   "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
+   "std": 22.6
   }
  ],
- "savedAt": "2026-12-10T16:34:34.743Z"
+ "savedAt": "2026-12-10T16:34:40.243Z"
 }
