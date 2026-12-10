@@ -18532,7 +18532,8 @@
    "k": "WO-2207|OHAPP063015HP1S|CO5015ECO",
    "fabric": "CO5015ECO",
    "fabName": "NAVY 100% SUSTAINABLE COTTON (X149 - AM303)",
-   "std": 39.45
+   "std": 39.45,
+   "cancelledAt": "2026-12-10"
   },
   {
    "ref": "WO-2208",
@@ -19517,5 +19518,5 @@
    "std": 3.35
   }
  ],
- "savedAt": "2026-12-10T13:35:05.235Z"
+ "savedAt": "2026-12-10T13:36:58.819Z"
 }
