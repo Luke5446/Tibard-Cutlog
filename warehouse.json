@@ -24169,7 +24169,15 @@
    "qty": 2,
    "desc": "WHITE S/S SUFFOLK CONCEALED STUD CHEF JACKET SZ 48\" - LONG",
    "bookedAt": "2026-12-09T16:48:08.294Z"
+  },
+  {
+   "k": "emb|S-TIB876425-Pt1|TRGAP300503SHARP",
+   "kind": "emb",
+   "ref": "S-TIB876425-Pt1",
+   "code": "TRGAP300503SHARP",
+   "machine": "DTF",
+   "allocatedAt": "2026-12-10T14:54:05.598Z"
   }
  ],
- "savedAt": "2026-12-09T16:48:09.045Z"
+ "savedAt": "2026-12-10T14:54:05.599Z"
 }
