@@ -19615,7 +19615,21 @@
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 0.32,
    "extra": true
+  },
+  {
+   "ref": "WO-2297",
+   "code": "OHCJSSUFFOLK3601",
+   "desc": "WHITE S/S SUFFOLK CONCEALED STUD CHEF JACKET SZ 36\"",
+   "qty": 10,
+   "due": "2027-01-15",
+   "created": "2026-12-10",
+   "printedAt": "2026-12-10",
+   "customer": "",
+   "k": "WO-2297|OHCJSSUFFOLK3601|PC2001ECO",
+   "fabric": "PC2001ECO",
+   "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
+   "std": 11.85
   }
  ],
- "savedAt": "2026-12-10T16:21:59.517Z"
+ "savedAt": "2026-12-10T16:34:34.743Z"
 }
