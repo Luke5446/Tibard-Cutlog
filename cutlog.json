@@ -11741,8 +11741,7 @@
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
    "std": 14.46,
-   "revivedAt": "2026-11-05",
-   "cancelledAt": "2026-12-10"
+   "revivedAt": "2026-12-10"
   },
   {
    "ref": "WO-1760",
@@ -11795,7 +11794,7 @@
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
    "std": 4.71,
-   "cancelledAt": "2026-12-10"
+   "revivedAt": "2026-12-10"
   },
   {
    "ref": "WO-1768",
@@ -16713,8 +16712,7 @@
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
    "std": 2.3,
-   "revivedAt": "2026-12-10",
-   "cancelledAt": "2026-12-10"
+   "revivedAt": "2026-12-10"
   },
   {
    "ref": "WO-2094",
@@ -18823,7 +18821,7 @@
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
    "std": 3.1,
-   "cancelledAt": "2026-12-10"
+   "revivedAt": "2026-12-10"
   },
   {
    "ref": "WO-2239",
@@ -19492,5 +19490,5 @@
    "std": 3.35
   }
  ],
- "savedAt": "2026-12-10T11:24:25.152Z"
+ "savedAt": "2026-12-10T11:30:07.400Z"
 }
