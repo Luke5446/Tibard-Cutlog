@@ -19441,8 +19441,13 @@
    "k": "WO-2280|OHLCTSURREY1003|PC4003ELAST",
    "fabric": "PC4003ELAST",
    "fabName": "BLACK 210GSM 35% COTTON/35% POLYESTER/30% T400 (9326 0190/S)",
-   "std": 4.14
+   "std": 4.14,
+   "cutAt": "2026-12-10",
+   "at": "2026-12-10T09:55:02.494Z",
+   "metres": 3.45,
+   "note": "Garment Rating = 1.15m",
+   "adjustedAt": "2026-12-10T09:55:02.494Z"
   }
  ],
- "savedAt": "2026-12-10T09:52:01.953Z"
+ "savedAt": "2026-12-10T09:55:02.494Z"
 }
