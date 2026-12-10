@@ -19578,7 +19578,36 @@
    "fabric": "CO5TEXAS912",
    "fabName": "TEXAS GREEN DENIM 100% COTTON TWILL 330GSM (GE62)",
    "std": 16.3
+  },
+  {
+   "ref": "WO-2295",
+   "code": "OHCJMOXFORD4401",
+   "desc": "WHITE L/S DETACH BUTTON OXFORD CHEF JACKET SZ 44\"",
+   "qty": 8,
+   "due": "2026-12-23",
+   "created": "2026-12-10",
+   "printedAt": "2026-12-10",
+   "customer": "",
+   "k": "WO-2295|OHCJMOXFORD4401|PC14001",
+   "fabric": "PC14001",
+   "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
+   "std": 12.88
+  },
+  {
+   "ref": "WO-2295",
+   "code": "OHCJMOXFORD4401",
+   "desc": "WHITE L/S DETACH BUTTON OXFORD CHEF JACKET SZ 44\"",
+   "qty": 8,
+   "due": "2026-12-23",
+   "created": "2026-12-10",
+   "printedAt": "2026-12-10",
+   "customer": "",
+   "k": "WO-2295|OHCJMOXFORD4401|MESH2290901",
+   "fabric": "MESH2290901",
+   "fabName": "Coolmax mesh fabric, qual 22909, white",
+   "std": 0.32,
+   "extra": true
   }
  ],
- "savedAt": "2026-12-10T15:36:22.455Z"
+ "savedAt": "2026-12-10T15:42:35.939Z"
 }
