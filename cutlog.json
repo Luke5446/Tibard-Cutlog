@@ -16920,13 +16920,7 @@
    "fabric": "CO5003ECO",
    "fabName": "BLACK 100% SUSTAINABLE COTTON (X149 - AM8)",
    "std": 42,
-   "qtyCut": 151,
-   "cutAt": "2026-12-07",
-   "at": "2026-12-10T08:49:56.600Z",
-   "backdated": "2026-12-10",
-   "metres": 42.28,
-   "note": "cut for 151 of 150",
-   "adjustedAt": "2026-12-10T08:49:56.600Z"
+   "qtyCut": 151
   },
   {
    "ref": "WO-2106",
@@ -19442,5 +19436,5 @@
    "std": 4.14
   }
  ],
- "savedAt": "2026-12-10T08:49:56.600Z"
+ "savedAt": "2026-12-10T08:50:23.785Z"
 }
