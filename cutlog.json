@@ -17300,7 +17300,13 @@
    "k": "WO-2123|OHSTRAP15WAIST|CO5015ECO",
    "fabric": "CO5015ECO",
    "fabName": "NAVY 100% SUSTAINABLE COTTON (X149 - AM303)",
-   "std": 4.2
+   "std": 4.2,
+   "cutAt": "2026-12-10",
+   "at": "2026-12-10T12:50:55.940Z",
+   "metres": 3.39,
+   "qtyCut": 33,
+   "note": "Garment Rating = 0.1027m",
+   "adjustedAt": "2026-12-10T12:50:55.940Z"
   },
   {
    "ref": "WO-2124",
@@ -19491,5 +19497,5 @@
    "std": 3.35
   }
  ],
- "savedAt": "2026-12-10T12:03:53.687Z"
+ "savedAt": "2026-12-10T12:50:55.940Z"
 }
