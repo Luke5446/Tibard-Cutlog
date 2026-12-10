@@ -19552,8 +19552,13 @@
    "k": "WO-2293|OHSTRAP03WAIST|CO5003ECO",
    "fabric": "CO5003ECO",
    "fabName": "BLACK 100% SUSTAINABLE COTTON (X149 - AM8)",
-   "std": 0.14
+   "std": 0.14,
+   "cutAt": "2026-12-10",
+   "at": "2026-12-10T14:52:45.362Z",
+   "metres": 0,
+   "note": "cut form waste",
+   "adjustedAt": "2026-12-10T14:52:45.362Z"
   }
  ],
- "savedAt": "2026-12-10T14:16:19.114Z"
+ "savedAt": "2026-12-10T14:52:45.362Z"
 }
