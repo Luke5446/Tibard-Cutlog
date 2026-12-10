@@ -24186,7 +24186,18 @@
    "code": "SLCICJ0193SS03",
    "machine": "1",
    "allocatedAt": "2026-12-10T14:54:44.755Z"
+  },
+  {
+   "k": "pick|WO-2032|SLCICJ0193SS03",
+   "kind": "pick",
+   "ref": "WO-2032",
+   "code": "SLCICJ0193SS03",
+   "pickCode": "CICJ0193SS03",
+   "qty": 6,
+   "due": "2026-11-27",
+   "customer": "",
+   "pickedAt": "2026-12-10T16:25:56.700Z"
   }
  ],
- "savedAt": "2026-12-10T14:57:39.221Z"
+ "savedAt": "2026-12-10T16:25:56.701Z"
 }
