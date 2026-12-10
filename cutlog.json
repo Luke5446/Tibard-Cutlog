@@ -19539,7 +19539,21 @@
    "fabric": "CO5015ECO",
    "fabName": "NAVY 100% SUSTAINABLE COTTON (X149 - AM303)",
    "std": 51.5
+  },
+  {
+   "ref": "WO-2293",
+   "code": "OHSTRAP03WAIST",
+   "desc": "BLACK DETACHABLE SHORT WAIST STRAP",
+   "qty": 1,
+   "due": "2026-12-16",
+   "created": "2026-12-10",
+   "printedAt": "2026-12-10",
+   "customer": "",
+   "k": "WO-2293|OHSTRAP03WAIST|CO5003ECO",
+   "fabric": "CO5003ECO",
+   "fabName": "BLACK 100% SUSTAINABLE COTTON (X149 - AM8)",
+   "std": 0.14
   }
  ],
- "savedAt": "2026-12-10T14:15:19.279Z"
+ "savedAt": "2026-12-10T14:16:19.114Z"
 }
