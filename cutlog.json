@@ -19516,7 +19516,21 @@
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
    "std": 3.35
+  },
+  {
+   "ref": "WO-2290",
+   "code": "OHAPP054415",
+   "desc": "NAVY 100% COTTON ADJ BIB APRON, SELF FABRIC TIES + POCKET",
+   "qty": 50,
+   "due": "2026-12-23",
+   "created": "2026-12-10",
+   "printedAt": "2026-12-10",
+   "customer": "",
+   "k": "WO-2290|OHAPP054415|CO5015ECO",
+   "fabric": "CO5015ECO",
+   "fabName": "NAVY 100% SUSTAINABLE COTTON (X149 - AM303)",
+   "std": 51.5
   }
  ],
- "savedAt": "2026-12-10T13:36:58.819Z"
+ "savedAt": "2026-12-10T13:38:13.524Z"
 }
