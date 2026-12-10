@@ -19476,7 +19476,21 @@
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
    "std": 10.78
+  },
+  {
+   "ref": "WO-2289",
+   "code": "OHCJMSTRATFORD3401",
+   "desc": "WHITE L/S STRATFORD FLY FRONT CHEF JACKET SZ 34\"",
+   "qty": 3,
+   "due": "2026-12-17",
+   "created": "2026-12-10",
+   "printedAt": "2026-12-10",
+   "customer": "",
+   "k": "WO-2289|OHCJMSTRATFORD3401|PC14001",
+   "fabric": "PC14001",
+   "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
+   "std": 3.35
   }
  ],
- "savedAt": "2026-12-10T11:23:41.015Z"
+ "savedAt": "2026-12-10T11:24:25.152Z"
 }
