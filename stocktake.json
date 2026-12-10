@@ -1747,7 +1747,8 @@
    "day": "2026-12-10",
    "code": "PC2ROSITABS",
    "abc": "C",
-   "at": "2026-12-10T08:13:36.267Z"
+   "at": "2026-12-10T08:13:36.267Z",
+   "countedK": "count|PC2ROSITABS|2026-12-10T08:16:38.487Z"
   },
   {
    "k": "pick|2026-12-10|PC2024",
@@ -1756,7 +1757,30 @@
    "code": "PC2024",
    "abc": "C",
    "at": "2026-12-10T08:13:36.267Z"
+  },
+  {
+   "k": "count|PC2ROSITABS|2026-12-10T08:16:38.487Z",
+   "kind": "count",
+   "code": "PC2ROSITABS",
+   "name": "NAVY/ROSITA BUTCHERTS STRIPE APOLLO 195GM",
+   "supName": "P&R Fabrics Ltd",
+   "day": "2026-12-10",
+   "at": "2026-12-10T08:16:38.487Z",
+   "counted": 105,
+   "note": "Eric taken 280m",
+   "why": "pick",
+   "listedOn": "2026-12-10",
+   "abc": "C",
+   "expected": {
+    "inSage": 385,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 385,
+    "sageAt": "2026-12-09"
+   },
+   "diff": -280
   }
  ],
- "savedAt": "2026-12-10T08:13:36.267Z"
+ "savedAt": "2026-12-10T08:16:39.011Z"
 }
