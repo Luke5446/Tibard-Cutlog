@@ -14104,7 +14104,14 @@
    "k": "WO-1919|OHCJSMOXFORD4201|PC14001",
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
-   "std": 53.6
+   "std": 53.6,
+   "cutAt": "2026-11-17",
+   "at": "2026-12-10T08:40:37.839Z",
+   "backdated": "2026-12-10",
+   "metres": 40.2,
+   "qtyCut": 30,
+   "note": "cut for 30 of 40",
+   "adjustedAt": "2026-12-10T08:40:37.839Z"
   },
   {
    "ref": "WO-1919",
@@ -19434,5 +19441,5 @@
    "std": 4.14
   }
  ],
- "savedAt": "2026-12-10T08:40:15.476Z"
+ "savedAt": "2026-12-10T08:40:37.839Z"
 }
