@@ -24197,7 +24197,20 @@
    "due": "2026-11-27",
    "customer": "",
    "pickedAt": "2026-12-10T16:25:56.700Z"
+  },
+  {
+   "k": "embbook|S-TIB876425-Pt1|TRGAP300503SHARP",
+   "kind": "embbook",
+   "ref": "S-TIB876425-Pt1",
+   "code": "TRGAP300503SHARP",
+   "baseCode": "AP300503",
+   "qty": 15,
+   "bookedAt": "2026-12-10T16:26:10.820Z",
+   "files": [
+    "EMB_WriteOff_S-TIB876425-Pt1_2026-12-10.csv",
+    "EMB_BookIn_S-TIB876425-Pt1_2026-12-10.csv"
+   ]
   }
  ],
- "savedAt": "2026-12-10T16:25:56.701Z"
+ "savedAt": "2026-12-10T16:26:10.820Z"
 }
