@@ -19421,7 +19421,21 @@
    "fabName": "Coolmax mesh fabric qual 22909 white",
    "std": 1.47,
    "extra": true
+  },
+  {
+   "ref": "WO-2280",
+   "code": "OHLCTSURREY1003",
+   "desc": "BLACK LADIES ADJUSTABLE SURREY SLIM FIT CHEF TROUSER SZ 10",
+   "qty": 3,
+   "due": "2026-12-10",
+   "created": "2026-12-10",
+   "printedAt": "2026-12-10",
+   "customer": "",
+   "k": "WO-2280|OHLCTSURREY1003|PC4003ELAST",
+   "fabric": "PC4003ELAST",
+   "fabName": "BLACK 210GSM 35% COTTON/35% POLYESTER/30% T400 (9326 0190/S)",
+   "std": 4.14
   }
  ],
- "savedAt": "2026-12-10T08:37:44.977Z"
+ "savedAt": "2026-12-10T08:38:14.217Z"
 }
