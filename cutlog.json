@@ -17190,7 +17190,10 @@
    "k": "WO-2120|OHCJSMOXFORD5001L|PC14001",
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
-   "std": 9.24
+   "std": 9.24,
+   "cutAt": "2026-12-10",
+   "at": "2026-12-10T13:20:54.690Z",
+   "metres": 9.24
   },
   {
    "ref": "WO-2120",
@@ -17205,7 +17208,10 @@
    "fabric": "MESH2290901",
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 0.24,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-12-10",
+   "at": "2026-12-10T13:20:54.690Z",
+   "metres": 0.24
   },
   {
    "ref": "WO-2119",
@@ -19509,5 +19515,5 @@
    "std": 3.35
   }
  ],
- "savedAt": "2026-12-10T13:20:25.988Z"
+ "savedAt": "2026-12-10T13:20:54.690Z"
 }
