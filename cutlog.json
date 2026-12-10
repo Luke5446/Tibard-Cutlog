@@ -18393,7 +18393,7 @@
    "ref": "WO-2198",
    "code": "OHAPP053515/DS",
    "desc": "NAVY CROSSOVER BIB APRON BASE + 2 HIP POCKETS",
-   "qty": 100,
+   "qty": 24,
    "due": "2027-01-18",
    "created": "2026-12-08",
    "printedAt": "2026-12-08",
@@ -18401,7 +18401,7 @@
    "k": "WO-2198|OHAPP053515/DS|CO5015ECO",
    "fabric": "CO5015ECO",
    "fabName": "NAVY 100% SUSTAINABLE COTTON (X149 - AM303)",
-   "std": 55
+   "std": 13.2
   },
   {
    "ref": "WO-2199",
@@ -19515,5 +19515,5 @@
    "std": 3.35
   }
  ],
- "savedAt": "2026-12-10T13:31:05.409Z"
+ "savedAt": "2026-12-10T13:31:55.689Z"
 }
