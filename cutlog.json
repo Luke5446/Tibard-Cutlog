@@ -18345,7 +18345,12 @@
    "k": "WO-2193|OHAP300503PCL|PC2003ECO",
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 48.5
+   "std": 48.5,
+   "cutAt": "2026-12-11",
+   "at": "2026-12-11T12:01:10.699Z",
+   "metres": 50,
+   "note": "Run out New 50m roll.",
+   "adjustedAt": "2026-12-11T12:01:10.699Z"
   },
   {
    "ref": "WO-2194",
@@ -19936,5 +19941,5 @@
    "std": 26.5
   }
  ],
- "savedAt": "2026-12-11T11:28:26.200Z"
+ "savedAt": "2026-12-11T12:01:10.699Z"
 }
