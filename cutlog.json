@@ -19952,8 +19952,13 @@
    "k": "WO-2320|OHCJSUFFOLK4401|PC2001ECO",
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
-   "std": 35.2
+   "std": 35.2,
+   "cutAt": "2026-12-11",
+   "at": "2026-12-11T12:48:13.262Z",
+   "metres": 36,
+   "note": "Run out 36m part roll.",
+   "adjustedAt": "2026-12-11T12:48:13.262Z"
   }
  ],
- "savedAt": "2026-12-11T12:45:28.679Z"
+ "savedAt": "2026-12-11T12:48:13.262Z"
 }
