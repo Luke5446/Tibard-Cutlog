@@ -19563,7 +19563,13 @@
    "k": "WO-2290|OHAPP054415|CO5015ECO",
    "fabric": "CO5015ECO",
    "fabName": "NAVY 100% SUSTAINABLE COTTON (X149 - AM303)",
-   "std": 51.5
+   "std": 51.5,
+   "cutAt": "2026-12-11",
+   "at": "2026-12-11T11:28:26.200Z",
+   "metres": 47,
+   "qtyCut": 53,
+   "note": "Run 47m part roll out. Garment Rating = 0.835m",
+   "adjustedAt": "2026-12-11T11:28:26.200Z"
   },
   {
    "ref": "WO-2293",
@@ -19930,5 +19936,5 @@
    "std": 26.5
   }
  ],
- "savedAt": "2026-12-11T11:17:09.201Z"
+ "savedAt": "2026-12-11T11:28:26.200Z"
 }
