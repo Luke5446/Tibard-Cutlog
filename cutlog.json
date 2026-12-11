@@ -19639,7 +19639,7 @@
    "metres": 0.32
   },
   {
-   "ref": "WO-2297",
+   "ref": "WO-2306",
    "code": "OHCJSSUFFOLK3601",
    "desc": "WHITE S/S SUFFOLK CONCEALED STUD CHEF JACKET SZ 36\"",
    "qty": 10,
@@ -19647,13 +19647,15 @@
    "created": "2026-12-10",
    "printedAt": "2026-12-10",
    "customer": "",
-   "k": "WO-2297|OHCJSSUFFOLK3601|PC2001ECO",
+   "k": "WO-2306|OHCJSSUFFOLK3601|PC2001ECO",
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
-   "std": 11.85
+   "std": 11.85,
+   "renumberedFrom": "WO-2297",
+   "renumberedAt": "2026-12-11"
   },
   {
-   "ref": "WO-2298",
+   "ref": "WO-2307",
    "code": "OHCJSSUFFOLK3801",
    "desc": "WHITE S/S SUFFOLK CONCEALED STUD CHEF JACKET SZ 38\"",
    "qty": 20,
@@ -19661,13 +19663,15 @@
    "created": "2026-12-10",
    "printedAt": "2026-12-10",
    "customer": "",
-   "k": "WO-2298|OHCJSSUFFOLK3801|PC2001ECO",
+   "k": "WO-2307|OHCJSSUFFOLK3801|PC2001ECO",
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
-   "std": 22.6
+   "std": 22.6,
+   "renumberedFrom": "WO-2298",
+   "renumberedAt": "2026-12-11"
   },
   {
-   "ref": "WO-2299",
+   "ref": "WO-2308",
    "code": "OHCJSSUFFOLK4001",
    "desc": "WHITE S/S SUFFOLK CONCEALED STUD CHEF JACKET SZ 40\"",
    "qty": 20,
@@ -19675,13 +19679,15 @@
    "created": "2026-12-10",
    "printedAt": "2026-12-10",
    "customer": "",
-   "k": "WO-2299|OHCJSSUFFOLK4001|PC2001ECO",
+   "k": "WO-2308|OHCJSSUFFOLK4001|PC2001ECO",
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
-   "std": 22.6
+   "std": 22.6,
+   "renumberedFrom": "WO-2299",
+   "renumberedAt": "2026-12-11"
   },
   {
-   "ref": "WO-2300",
+   "ref": "WO-2309",
    "code": "OHCJSSUFFOLK4201",
    "desc": "WHITE S/S SUFFOLK CONCEALED STUD CHEF JACKET SZ 42\"",
    "qty": 20,
@@ -19689,13 +19695,15 @@
    "created": "2026-12-10",
    "printedAt": "2026-12-10",
    "customer": "",
-   "k": "WO-2300|OHCJSSUFFOLK4201|PC2001ECO",
+   "k": "WO-2309|OHCJSSUFFOLK4201|PC2001ECO",
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
-   "std": 27.3
+   "std": 27.3,
+   "renumberedFrom": "WO-2300",
+   "renumberedAt": "2026-12-11"
   },
   {
-   "ref": "WO-2301",
+   "ref": "WO-2310",
    "code": "OHCJSSUFFOLK4601",
    "desc": "WHITE S/S SUFFOLK CONCEALED STUD CHEF JACKET SZ 46\"",
    "qty": 14,
@@ -19703,13 +19711,15 @@
    "created": "2026-12-10",
    "printedAt": "2026-12-10",
    "customer": "",
-   "k": "WO-2301|OHCJSSUFFOLK4601|PC2001ECO",
+   "k": "WO-2310|OHCJSSUFFOLK4601|PC2001ECO",
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
-   "std": 21.35
+   "std": 21.35,
+   "renumberedFrom": "WO-2301",
+   "renumberedAt": "2026-12-11"
   },
   {
-   "ref": "WO-2302",
+   "ref": "WO-2311",
    "code": "OHCJSSUFFOLK4801",
    "desc": "WHITE S/S SUFFOLK CONCEALED STUD CHEF JACKET SZ 48\"",
    "qty": 20,
@@ -19717,13 +19727,15 @@
    "created": "2026-12-10",
    "printedAt": "2026-12-10",
    "customer": "",
-   "k": "WO-2302|OHCJSSUFFOLK4801|PC2001ECO",
+   "k": "WO-2311|OHCJSSUFFOLK4801|PC2001ECO",
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
-   "std": 31
+   "std": 31,
+   "renumberedFrom": "WO-2302",
+   "renumberedAt": "2026-12-11"
   },
   {
-   "ref": "WO-2303",
+   "ref": "WO-2312",
    "code": "OHCJSSUFFOLK5201",
    "desc": "WHITE S/S SUFFOLK CONCEALED STUD CHEF JACKET SZ 52\"",
    "qty": 20,
@@ -19731,13 +19743,15 @@
    "created": "2026-12-10",
    "printedAt": "2026-12-10",
    "customer": "",
-   "k": "WO-2303|OHCJSSUFFOLK5201|PC2001ECO",
+   "k": "WO-2312|OHCJSSUFFOLK5201|PC2001ECO",
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
-   "std": 34
+   "std": 34,
+   "renumberedFrom": "WO-2303",
+   "renumberedAt": "2026-12-11"
   },
   {
-   "ref": "WO-2304",
+   "ref": "WO-2313",
    "code": "OHCJSSUFFOLK5401",
    "desc": "WHITE S/S SUFFOLK CONCEALED STUD CHEF JACKET SZ 54\"",
    "qty": 8,
@@ -19745,13 +19759,15 @@
    "created": "2026-12-10",
    "printedAt": "2026-12-10",
    "customer": "",
-   "k": "WO-2304|OHCJSSUFFOLK5401|PC2001ECO",
+   "k": "WO-2313|OHCJSSUFFOLK5401|PC2001ECO",
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
-   "std": 13.68
+   "std": 13.68,
+   "renumberedFrom": "WO-2304",
+   "renumberedAt": "2026-12-11"
   },
   {
-   "ref": "WO-2305",
+   "ref": "WO-2314",
    "code": "OHCJSSUFFOLK5601",
    "desc": "WHITE S/S SUFFOLK CONCEALED STUD CHEF JACKET SZ 56\"",
    "qty": 4,
@@ -19759,10 +19775,12 @@
    "created": "2026-12-10",
    "printedAt": "2026-12-10",
    "customer": "",
-   "k": "WO-2305|OHCJSSUFFOLK5601|PC2001ECO",
+   "k": "WO-2314|OHCJSSUFFOLK5601|PC2001ECO",
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
-   "std": 6.84
+   "std": 6.84,
+   "renumberedFrom": "WO-2305",
+   "renumberedAt": "2026-12-11"
   }
  ],
  "savedAt": "2026-12-11T10:00:24.302Z"
