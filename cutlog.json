@@ -19591,7 +19591,12 @@
    "k": "WO-2294|OHAPP0634912|CO5TEXAS912",
    "fabric": "CO5TEXAS912",
    "fabName": "TEXAS GREEN DENIM 100% COTTON TWILL 330GSM (GE62)",
-   "std": 16.3
+   "std": 16.3,
+   "cutAt": "2026-12-11",
+   "at": "2026-12-11T10:00:03.662Z",
+   "metres": 16.4,
+   "note": "Garment Rating = 0.82m",
+   "adjustedAt": "2026-12-11T10:00:03.662Z"
   },
   {
    "ref": "WO-2295",
@@ -19755,5 +19760,5 @@
    "std": 6.84
   }
  ],
- "savedAt": "2026-12-11T09:59:31.134Z"
+ "savedAt": "2026-12-11T10:00:03.662Z"
 }
