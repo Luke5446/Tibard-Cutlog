@@ -19939,7 +19939,21 @@
    "fabric": "CO5001ECO",
    "fabName": "WHITE 100% SUSTAINABLE COTTON (X149 - AM 5)",
    "std": 26.5
+  },
+  {
+   "ref": "WO-2320",
+   "code": "OHCJSUFFOLK4401",
+   "desc": "WHITE L/S SUFFOLK CONCEALED STUD CHEF JACKET SZ 44\"",
+   "qty": 22,
+   "due": "2026-12-16",
+   "created": "2026-12-11",
+   "printedAt": "2026-12-11",
+   "customer": "",
+   "k": "WO-2320|OHCJSUFFOLK4401|PC2001ECO",
+   "fabric": "PC2001ECO",
+   "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
+   "std": 35.2
   }
  ],
- "savedAt": "2026-12-11T12:01:10.699Z"
+ "savedAt": "2026-12-11T12:45:28.679Z"
 }
