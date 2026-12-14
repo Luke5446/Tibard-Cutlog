@@ -19946,7 +19946,13 @@
    "k": "WO-2302|OHAPP059703/153DEN|CO5003DEN",
    "fabric": "CO5003DEN",
    "fabName": "MURRAY BLACK DENIM 100% COTTON 315GM",
-   "std": 6.52
+   "std": 6.52,
+   "cutAt": "2026-12-14",
+   "at": "2026-12-14T12:06:27.113Z",
+   "metres": 7.82,
+   "qtyCut": 12,
+   "note": "cut for 12 of 10",
+   "adjustedAt": "2026-12-14T12:06:27.113Z"
   },
   {
    "ref": "WO-2302",
@@ -19961,7 +19967,13 @@
    "fabric": "CO5153ECO",
    "fabName": "Khaki 3110 100% cotton (for neck and waist ties) — contrast marker 0597A (neck tie + ties) — was CO5153, changed to the Tiajo ECO cloth CO5153ECO 23 Nov 2026",
    "std": 1.73,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-12-14",
+   "at": "2026-12-14T12:06:27.113Z",
+   "metres": 3,
+   "qtyCut": 12,
+   "note": "Used 3m part roll. 1m damages.",
+   "adjustedAt": "2026-12-14T12:06:27.113Z"
   },
   {
    "ref": "WO-2304",
@@ -20003,5 +20015,5 @@
    "adjustedAt": "2026-12-11T12:48:13.262Z"
   }
  ],
- "savedAt": "2026-12-14T11:46:16.011Z"
+ "savedAt": "2026-12-14T12:06:27.113Z"
 }
