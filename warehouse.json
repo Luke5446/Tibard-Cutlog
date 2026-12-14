@@ -24550,7 +24550,18 @@
    "qty": 9,
    "desc": "BLACK ELASTICATED/DRAWSTRING CHEF TROUSERS WITH SIDE SEAM POCKETS SZ MEDIUM (30\"-32\") - TALL LEG",
    "bookedAt": "2026-12-11T14:15:03.027Z"
+  },
+  {
+   "k": "pick|S-TIB876613-Pt4|CQHT016003",
+   "kind": "pick",
+   "ref": "S-TIB876613-Pt4",
+   "code": "CQHT016003",
+   "pickCode": "HT016003",
+   "qty": 4,
+   "due": "2026-12-15",
+   "customer": "Big Table Group - Chiquitos - DS",
+   "pickedAt": "2026-12-14T15:55:09.846Z"
   }
  ],
- "savedAt": "2026-12-11T14:15:03.461Z"
+ "savedAt": "2026-12-14T15:55:09.847Z"
 }
