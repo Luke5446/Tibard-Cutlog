@@ -20072,7 +20072,12 @@
    "k": "WO-2327|OHAPP352831|CO6030",
    "fabric": "CO6030",
    "fabName": "NAVY/WHITE STRIPE 3110 COTTON 255GSM 91CM WIDE - discharge",
-   "std": 8.65
+   "std": 8.65,
+   "cutAt": "2026-12-14",
+   "at": "2026-12-14T14:38:12.862Z",
+   "metres": 7.6,
+   "note": "GARMENT  RATIND 0.76M",
+   "adjustedAt": "2026-12-14T14:38:12.862Z"
   },
   {
    "ref": "WO-2331",
@@ -20142,5 +20147,5 @@
    "std": 6.12
   }
  ],
- "savedAt": "2026-12-14T14:34:29.190Z"
+ "savedAt": "2026-12-14T14:38:12.862Z"
 }
