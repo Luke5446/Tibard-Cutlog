@@ -20182,7 +20182,21 @@
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
    "std": 49.84
+  },
+  {
+   "ref": "WO-2344",
+   "code": "OHAP300515L",
+   "desc": "NAVY POLY/COTTON 6\" LONGER BIB APRON",
+   "qty": 50,
+   "due": "2026-12-21",
+   "created": "2026-12-14",
+   "printedAt": "2026-12-14",
+   "customer": "",
+   "k": "WO-2344|OHAP300515L|PC2015ECO",
+   "fabric": "PC2015ECO",
+   "fabName": "NAVY SUSTAINABLE 65/35 POLY/COTTON (X133 - AM297)",
+   "std": 48.5
   }
  ],
- "savedAt": "2026-12-14T16:08:07.083Z"
+ "savedAt": "2026-12-14T16:23:39.495Z"
 }
