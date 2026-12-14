@@ -19845,7 +19845,13 @@
    "k": "WO-2300|OHAP3005241/222CTLC|CO5241ECO",
    "fabric": "CO5241ECO",
    "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
-   "std": 25.75
+   "std": 25.75,
+   "cutAt": "2026-12-14",
+   "at": "2026-12-14T09:51:22.615Z",
+   "metres": 22,
+   "qtyCut": 26,
+   "note": "26 CUT 22.0 USED",
+   "adjustedAt": "2026-12-14T09:51:22.615Z"
   },
   {
    "ref": "WO-2300",
@@ -19860,7 +19866,13 @@
    "fabric": "CO5222ECO",
    "fabName": "Cocoa 100% organic cotton 260 gsm X149ECO-AM307 (Tiajo) — waist ties, rating 0.10 m",
    "std": 2.5,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-12-14",
+   "at": "2026-12-14T09:51:22.615Z",
+   "metres": 2,
+   "qtyCut": 26,
+   "note": "2.0 USED",
+   "adjustedAt": "2026-12-14T09:51:22.615Z"
   },
   {
    "ref": "WO-2300",
@@ -19876,7 +19888,10 @@
    "fabName": "Leather for the neck strap NKSTP62 (lobster clasp) - cut 62 cm x 2.5 cm: 80 garments a hide, 0.0125 of a hide (cutting room count, 10 Dec 2026) - leather is written off by the half hide",
    "std": 0.5,
    "extra": true,
-   "hide": true
+   "hide": true,
+   "cutAt": "2026-12-14",
+   "at": "2026-12-14T09:51:22.615Z",
+   "metres": 0.5
   },
   {
    "ref": "WO-2301",
@@ -19970,5 +19985,5 @@
    "adjustedAt": "2026-12-11T12:48:13.262Z"
   }
  ],
- "savedAt": "2026-12-14T09:14:43.961Z"
+ "savedAt": "2026-12-14T09:51:22.615Z"
 }
