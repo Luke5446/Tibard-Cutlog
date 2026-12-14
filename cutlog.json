@@ -20031,7 +20031,13 @@
    "k": "WO-2321|OHLCJHAMPSHIRE1201|PC14001",
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
-   "std": 3.28
+   "std": 3.28,
+   "cutAt": "2026-12-14",
+   "at": "2026-12-14T14:30:33.132Z",
+   "metres": 4.37,
+   "qtyCut": 4,
+   "note": "cut for 4 of 3",
+   "adjustedAt": "2026-12-14T14:30:33.132Z"
   },
   {
    "ref": "WO-2321",
@@ -20046,7 +20052,13 @@
    "fabric": "MESH2290901",
    "fabName": "Coolmax mesh fabric qual 22909 white cut side /underarm panel x 2 pair",
    "std": 0.09,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-12-14",
+   "at": "2026-12-14T14:30:33.132Z",
+   "metres": 0.12,
+   "qtyCut": 4,
+   "note": "cut for 4 of 3",
+   "adjustedAt": "2026-12-14T14:30:33.132Z"
   },
   {
    "ref": "WO-2327",
@@ -20127,5 +20139,5 @@
    "std": 6.12
   }
  ],
- "savedAt": "2026-12-14T14:30:13.056Z"
+ "savedAt": "2026-12-14T14:30:33.132Z"
 }
