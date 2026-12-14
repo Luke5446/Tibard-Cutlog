@@ -18073,7 +18073,12 @@
    "k": "WO-2184|OHAPP0544173|CO5173ECO",
    "fabric": "CO5173ECO",
    "fabName": "SAGE GREEN 100% SUSTAINABLE COTTON (X149 - AMN304)",
-   "std": 103
+   "std": 103,
+   "cutAt": "2026-12-14",
+   "at": "2026-12-14T08:32:05.790Z",
+   "metres": 83.5,
+   "note": "83.50 USED",
+   "adjustedAt": "2026-12-14T08:32:05.790Z"
   },
   {
    "ref": "S-OH118591-Pt1",
@@ -19960,5 +19965,5 @@
    "adjustedAt": "2026-12-11T12:48:13.262Z"
   }
  ],
- "savedAt": "2026-12-11T12:48:13.262Z"
+ "savedAt": "2026-12-14T08:32:05.790Z"
 }
