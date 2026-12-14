@@ -19963,7 +19963,13 @@
    "k": "WO-2304|AP300501|CO5001ECO",
    "fabric": "CO5001ECO",
    "fabName": "WHITE 100% SUSTAINABLE COTTON (X149 - AM 5)",
-   "std": 26.5
+   "std": 26.5,
+   "cutAt": "2026-12-14",
+   "at": "2026-12-14T10:52:49.313Z",
+   "metres": 25.61,
+   "qtyCut": 52,
+   "note": "Garment Rating = 0.4925m",
+   "adjustedAt": "2026-12-14T10:52:49.313Z"
   },
   {
    "ref": "WO-2320",
@@ -19985,5 +19991,5 @@
    "adjustedAt": "2026-12-11T12:48:13.262Z"
   }
  ],
- "savedAt": "2026-12-14T09:51:22.615Z"
+ "savedAt": "2026-12-14T10:52:49.313Z"
 }
