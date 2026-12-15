@@ -24823,7 +24823,18 @@
    "pickCode": "CICJ0193XS01",
    "qty": 10,
    "printedAt": "2026-12-15T16:05:21.820Z"
+  },
+  {
+   "k": "pick|WO-2157|EGOCICJ01935201",
+   "kind": "pick",
+   "ref": "WO-2157",
+   "code": "EGOCICJ01935201",
+   "pickCode": "CICJ01935201",
+   "qty": 12,
+   "due": "2026-12-17",
+   "customer": "",
+   "pickedAt": "2026-12-15T16:15:34.559Z"
   }
  ],
- "savedAt": "2026-12-15T16:05:21.820Z"
+ "savedAt": "2026-12-15T16:15:34.559Z"
 }
