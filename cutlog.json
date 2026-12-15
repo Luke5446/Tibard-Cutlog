@@ -18498,7 +18498,13 @@
    "k": "WO-2201|OHAPP053583|CO5083ECO",
    "fabric": "CO5083ECO",
    "fabName": "OLIVE GREEN 100% SUSTAINABLE COTTON (X149 - AMN302)",
-   "std": 28.39
+   "std": 28.39,
+   "cutAt": "2026-12-15",
+   "at": "2026-12-15T15:22:55.727Z",
+   "metres": 30,
+   "qtyCut": 48,
+   "note": "Run out 30m part roll, finished short.",
+   "adjustedAt": "2026-12-15T15:22:55.727Z"
   },
   {
    "ref": "WO-2202",
@@ -21431,5 +21437,5 @@
    "std": 51.5
   }
  ],
- "savedAt": "2026-12-15T15:22:02.194Z"
+ "savedAt": "2026-12-15T15:22:55.727Z"
 }
