@@ -21351,7 +21351,36 @@
    "fabName": "Coolmax mesh fabric qual 22909 white",
    "std": 0.28,
    "extra": true
+  },
+  {
+   "ref": "WO-2394",
+   "code": "OHCJSMDORSET5201",
+   "desc": "WHITE S/S 100% COTTON DORSET CHEF JACKET SZ 52\"",
+   "qty": 1,
+   "due": "2027-01-22",
+   "created": "2026-12-15",
+   "printedAt": "2026-12-15",
+   "customer": "",
+   "k": "WO-2394|OHCJSMDORSET5201|CO4001NH3",
+   "fabric": "CO4001NH3",
+   "fabName": "WHITE 100% COTTON (QUAL 2302) FINISH NH3 SHADE 2001",
+   "std": 1.53
+  },
+  {
+   "ref": "WO-2394",
+   "code": "OHCJSMDORSET5201",
+   "desc": "WHITE S/S 100% COTTON DORSET CHEF JACKET SZ 52\"",
+   "qty": 1,
+   "due": "2027-01-22",
+   "created": "2026-12-15",
+   "printedAt": "2026-12-15",
+   "customer": "",
+   "k": "WO-2394|OHCJSMDORSET5201|MESH2290901",
+   "fabric": "MESH2290901",
+   "fabName": "Coolmax mesh fabric qual 22909 white",
+   "std": 0.04,
+   "extra": true
   }
  ],
- "savedAt": "2026-12-15T14:36:42.679Z"
+ "savedAt": "2026-12-15T14:36:48.879Z"
 }
