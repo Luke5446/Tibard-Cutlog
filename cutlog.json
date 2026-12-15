@@ -20349,7 +20349,36 @@
    "std": 0.5,
    "extra": true,
    "hide": true
+  },
+  {
+   "ref": "WO-2355",
+   "code": "OHCJSMDEVON3801",
+   "desc": "WHITE S/S RING STUD MESH BACK DEVON CHEF JACKET SZ 38\"",
+   "qty": 15,
+   "due": "2026-12-21",
+   "created": "2026-12-15",
+   "printedAt": "2026-12-15",
+   "customer": "",
+   "k": "WO-2355|OHCJSMDEVON3801|PC14001",
+   "fabric": "PC14001",
+   "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
+   "std": 14.87
+  },
+  {
+   "ref": "WO-2355",
+   "code": "OHCJSMDEVON3801",
+   "desc": "WHITE S/S RING STUD MESH BACK DEVON CHEF JACKET SZ 38\"",
+   "qty": 15,
+   "due": "2026-12-21",
+   "created": "2026-12-15",
+   "printedAt": "2026-12-15",
+   "customer": "",
+   "k": "WO-2355|OHCJSMDEVON3801|MESH2290901",
+   "fabric": "MESH2290901",
+   "fabName": "Coolmax mesh fabric qual 22909 white",
+   "std": 3.15,
+   "extra": true
   }
  ],
- "savedAt": "2026-12-15T10:13:51.085Z"
+ "savedAt": "2026-12-15T10:48:36.624Z"
 }
