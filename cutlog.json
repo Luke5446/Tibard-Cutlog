@@ -20238,7 +20238,12 @@
    "k": "WO-2345|SLAPP063015|PC6015",
    "fabric": "PC6015",
    "fabName": "NAVY P/COTTON 245GMS 150CM",
-   "std": 29.92
+   "std": 29.92,
+   "cutAt": "2026-12-15",
+   "at": "2026-12-15T10:57:37.628Z",
+   "metres": 27.83,
+   "note": "Garment Rating = 0.6325m",
+   "adjustedAt": "2026-12-15T10:57:37.628Z"
   },
   {
    "ref": "WO-2345",
@@ -20380,5 +20385,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-15T10:48:36.624Z"
+ "savedAt": "2026-12-15T10:57:37.628Z"
 }
