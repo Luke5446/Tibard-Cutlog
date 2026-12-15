@@ -19835,7 +19835,8 @@
    "k": "WO-2303|SLAPP063015|PC6015",
    "fabric": "PC6015",
    "fabName": "NAVY P/COTTON 245GMS 150CM",
-   "std": 34
+   "std": 34,
+   "cancelledAt": "2026-12-15"
   },
   {
    "ref": "WO-2303",
@@ -19851,7 +19852,8 @@
    "fabName": "Leather loop for the neck strap - cut 2.5 cm x 14 cm, 1 per apron: 400 pieces a hide, 0.0025 of a hide (cutting room count, 10 Dec 2026) - leather is written off by the half hide",
    "std": 0.5,
    "extra": true,
-   "hide": true
+   "hide": true,
+   "cancelledAt": "2026-12-15"
   },
   {
    "ref": "WO-2300",
@@ -20201,5 +20203,5 @@
    "std": 48.5
   }
  ],
- "savedAt": "2026-12-14T16:24:26.327Z"
+ "savedAt": "2026-12-15T08:12:15.455Z"
 }
