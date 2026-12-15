@@ -20230,7 +20230,13 @@
    "k": "WO-2344|OHAP300515L|PC2015ECO",
    "fabric": "PC2015ECO",
    "fabName": "NAVY SUSTAINABLE 65/35 POLY/COTTON (X133 - AM297)",
-   "std": 48.5
+   "std": 48.5,
+   "cutAt": "2026-12-15",
+   "at": "2026-12-15T12:22:57.488Z",
+   "metres": 51,
+   "qtyCut": 55,
+   "note": "Run out 51m part roll.",
+   "adjustedAt": "2026-12-15T12:22:57.488Z"
   },
   {
    "ref": "WO-2345",
@@ -20408,5 +20414,5 @@
    "adjustedAt": "2026-12-15T11:48:24.165Z"
   }
  ],
- "savedAt": "2026-12-15T12:21:40.800Z"
+ "savedAt": "2026-12-15T12:22:57.488Z"
 }
