@@ -14854,7 +14854,7 @@
    "code": "OHCJSMSTRATFORD4801",
    "desc": "WHITE S/S STRATFORD FLY FRONT CHEF JACKET SZ 48\"",
    "qty": 18,
-   "due": "2026-12-30",
+   "due": "2026-12-09",
    "created": "2026-11-13",
    "printedAt": "2026-11-23",
    "customer": "",
@@ -14868,7 +14868,7 @@
    "code": "OHCJSMSTRATFORD4801",
    "desc": "WHITE S/S STRATFORD FLY FRONT CHEF JACKET SZ 48\"",
    "qty": 18,
-   "due": "2026-12-30",
+   "due": "2026-12-09",
    "created": "2026-11-13",
    "printedAt": "2026-11-23",
    "customer": "",
@@ -20319,7 +20319,7 @@
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
    "std": 29.75,
-   "cancelledAt": "2026-12-15"
+   "revivedAt": "2026-12-15"
   },
   {
    "ref": "WO-2350",
@@ -20335,7 +20335,7 @@
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 2.75,
    "extra": true,
-   "cancelledAt": "2026-12-15"
+   "revivedAt": "2026-12-15"
   },
   {
    "ref": "WO-2351",
@@ -20916,7 +20916,21 @@
    "fabName": "Coolmax mesh fabric qual 22909 white",
    "std": 0.12,
    "extra": true
+  },
+  {
+   "ref": "WO-2361",
+   "code": "OHCTLANCASHIREMM03",
+   "desc": "BLACK LANCASHIRE TROUSERS SZ MEDIUM",
+   "qty": 30,
+   "due": "2026-12-17",
+   "created": "2026-11-19",
+   "printedAt": "2026-11-19",
+   "customer": "",
+   "k": "WO-2361|OHCTLANCASHIREMM03|PC2003ECO",
+   "fabric": "PC2003ECO",
+   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
+   "std": 53.4
   }
  ],
- "savedAt": "2026-12-15T14:11:17.573Z"
+ "savedAt": "2026-12-15T14:16:26.441Z"
 }
