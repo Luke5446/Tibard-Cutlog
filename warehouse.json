@@ -24856,7 +24856,18 @@
    "due": "2026-12-17",
    "customer": "",
    "pickedAt": "2026-12-15T16:15:43.649Z"
+  },
+  {
+   "k": "pick|WO-2159|EGOCICJ0193MM01",
+   "kind": "pick",
+   "ref": "WO-2159",
+   "code": "EGOCICJ0193MM01",
+   "pickCode": "CICJ0193MM01",
+   "qty": 10,
+   "due": "2026-12-17",
+   "customer": "",
+   "pickedAt": "2026-12-15T16:15:47.410Z"
   }
  ],
- "savedAt": "2026-12-15T16:15:43.649Z"
+ "savedAt": "2026-12-15T16:15:47.410Z"
 }
