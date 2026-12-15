@@ -20259,7 +20259,12 @@
    "fabName": "Leather loop for the neck strap - cut 2.5 cm x 14 cm, 1 per apron: 400 pieces a hide, 0.0025 of a hide (cutting room count, 10 Dec 2026) - leather is written off by the half hide",
    "std": 0.5,
    "extra": true,
-   "hide": true
+   "hide": true,
+   "cutAt": "2026-12-15",
+   "at": "2026-12-15T11:39:25.832Z",
+   "metres": 0,
+   "note": "Cut from waste.",
+   "adjustedAt": "2026-12-15T11:39:25.832Z"
   },
   {
    "ref": "WO-2346",
@@ -20385,5 +20390,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-15T10:57:37.628Z"
+ "savedAt": "2026-12-15T11:39:25.832Z"
 }
