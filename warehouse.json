@@ -24761,7 +24761,15 @@
    "qty": 5,
    "desc": "BLACK DURHAM EXECUTIVE TROUSERS SZ 36\"",
    "bookedAt": "2026-12-14T16:37:53.261Z"
+  },
+  {
+   "k": "emb|S-TIB876613-Pt4|CQHT016003",
+   "kind": "emb",
+   "ref": "S-TIB876613-Pt4",
+   "code": "CQHT016003",
+   "machine": "1",
+   "allocatedAt": "2026-12-15T11:49:42.904Z"
   }
  ],
- "savedAt": "2026-12-14T16:37:54.054Z"
+ "savedAt": "2026-12-15T11:49:42.904Z"
 }
