@@ -20298,7 +20298,52 @@
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 2.75,
    "extra": true
+  },
+  {
+   "ref": "WO-2351",
+   "code": "OHAP3005241/222CTLC",
+   "desc": "SLATE GREY LEATHER ADJ NECK STRAP WITH CLASPS, COCOA TIES",
+   "qty": 24,
+   "due": "2027-01-21",
+   "created": "2026-12-15",
+   "printedAt": "2026-12-15",
+   "customer": "",
+   "k": "WO-2351|OHAP3005241/222CTLC|CO5241ECO",
+   "fabric": "CO5241ECO",
+   "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
+   "std": 24.72
+  },
+  {
+   "ref": "WO-2351",
+   "code": "OHAP3005241/222CTLC",
+   "desc": "SLATE GREY LEATHER ADJ NECK STRAP WITH CLASPS, COCOA TIES",
+   "qty": 24,
+   "due": "2027-01-21",
+   "created": "2026-12-15",
+   "printedAt": "2026-12-15",
+   "customer": "",
+   "k": "WO-2351|OHAP3005241/222CTLC|CO5222ECO",
+   "fabric": "CO5222ECO",
+   "fabName": "Cocoa 100% organic cotton 260 gsm X149ECO-AM307 (Tiajo) — waist ties, rating 0.10 m",
+   "std": 2.4,
+   "extra": true
+  },
+  {
+   "ref": "WO-2351",
+   "code": "OHAP3005241/222CTLC",
+   "desc": "SLATE GREY LEATHER ADJ NECK STRAP WITH CLASPS, COCOA TIES",
+   "qty": 24,
+   "due": "2027-01-21",
+   "created": "2026-12-15",
+   "printedAt": "2026-12-15",
+   "customer": "",
+   "k": "WO-2351|OHAP3005241/222CTLC|LEATHERHIDE",
+   "fabric": "LEATHERHIDE",
+   "fabName": "Leather for the neck strap NKSTP62 (lobster clasp) - cut 62 cm x 2.5 cm: 80 garments a hide, 0.0125 of a hide (cutting room count, 10 Dec 2026) - leather is written off by the half hide",
+   "std": 0.5,
+   "extra": true,
+   "hide": true
   }
  ],
- "savedAt": "2026-12-15T09:09:47.388Z"
+ "savedAt": "2026-12-15T09:41:24.010Z"
 }
