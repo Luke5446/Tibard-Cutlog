@@ -20702,7 +20702,36 @@
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 2.75,
    "extra": true
+  },
+  {
+   "ref": "WO-2372",
+   "code": "OHCJSMCHESHIRE4401",
+   "desc": "WHITE S/S CHESHIRE PRESS STUD CHEF JACKET SZ 44''",
+   "qty": 25,
+   "due": "2026-12-30",
+   "created": "2026-12-15",
+   "printedAt": "2026-12-15",
+   "customer": "",
+   "k": "WO-2372|OHCJSMCHESHIRE4401|PC14001",
+   "fabric": "PC14001",
+   "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
+   "std": 31
+  },
+  {
+   "ref": "WO-2372",
+   "code": "OHCJSMCHESHIRE4401",
+   "desc": "WHITE S/S CHESHIRE PRESS STUD CHEF JACKET SZ 44''",
+   "qty": 25,
+   "due": "2026-12-30",
+   "created": "2026-12-15",
+   "printedAt": "2026-12-15",
+   "customer": "",
+   "k": "WO-2372|OHCJSMCHESHIRE4401|MESH2290901",
+   "fabric": "MESH2290901",
+   "fabName": "Coolmax mesh fabric, qual 22909, white",
+   "std": 2.75,
+   "extra": true
   }
  ],
- "savedAt": "2026-12-15T13:54:21.880Z"
+ "savedAt": "2026-12-15T13:54:27.001Z"
 }
