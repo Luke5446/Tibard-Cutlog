@@ -20319,7 +20319,10 @@
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
    "std": 29.75,
-   "revivedAt": "2026-12-15"
+   "revivedAt": "2026-12-15",
+   "cutAt": "2026-12-15",
+   "at": "2026-12-15T15:22:02.194Z",
+   "metres": 29.75
   },
   {
    "ref": "WO-2350",
@@ -20335,7 +20338,10 @@
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 2.75,
    "extra": true,
-   "revivedAt": "2026-12-15"
+   "revivedAt": "2026-12-15",
+   "cutAt": "2026-12-15",
+   "at": "2026-12-15T15:22:02.194Z",
+   "metres": 2.75
   },
   {
    "ref": "WO-2351",
@@ -21425,5 +21431,5 @@
    "std": 51.5
   }
  ],
- "savedAt": "2026-12-15T15:01:17.015Z"
+ "savedAt": "2026-12-15T15:22:02.194Z"
 }
