@@ -14854,7 +14854,7 @@
    "code": "OHCJSMSTRATFORD4801",
    "desc": "WHITE S/S STRATFORD FLY FRONT CHEF JACKET SZ 48\"",
    "qty": 18,
-   "due": "2026-12-09",
+   "due": "2026-12-30",
    "created": "2026-11-13",
    "printedAt": "2026-11-23",
    "customer": "",
@@ -14868,7 +14868,7 @@
    "code": "OHCJSMSTRATFORD4801",
    "desc": "WHITE S/S STRATFORD FLY FRONT CHEF JACKET SZ 48\"",
    "qty": 18,
-   "due": "2026-12-09",
+   "due": "2026-12-30",
    "created": "2026-11-13",
    "printedAt": "2026-11-23",
    "customer": "",
@@ -21396,5 +21396,5 @@
    "std": 53.4
   }
  ],
- "savedAt": "2026-12-15T14:46:25.602Z"
+ "savedAt": "2026-12-15T14:47:57.188Z"
 }
