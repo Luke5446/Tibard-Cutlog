@@ -20551,7 +20551,8 @@
    "k": "WO-2366|OHCJSMSTRATFORD4601|PC14001",
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
-   "std": 23.9
+   "std": 23.9,
+   "cancelledAt": "2026-12-15"
   },
   {
    "ref": "WO-2366",
@@ -20566,7 +20567,8 @@
    "fabric": "MESH2290901",
    "fabName": "Coolmax mesh fabric qual 22909 white cut side panel X 1 pair + cut underarm panel X 1 pair",
    "std": 1.8,
-   "extra": true
+   "extra": true,
+   "cancelledAt": "2026-12-15"
   },
   {
    "ref": "WO-2367",
@@ -20875,5 +20877,5 @@
    "cancelledAt": "2026-12-15"
   }
  ],
- "savedAt": "2026-12-15T13:57:16.789Z"
+ "savedAt": "2026-12-15T13:57:21.825Z"
 }
