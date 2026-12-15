@@ -24769,7 +24769,16 @@
    "code": "CQHT016003",
    "machine": "1",
    "allocatedAt": "2026-12-15T11:49:42.904Z"
+  },
+  {
+   "k": "print|WO-2157",
+   "kind": "print",
+   "ref": "WO-2157",
+   "code": "EGOCICJ01935201",
+   "pickCode": "CICJ01935201",
+   "qty": 12,
+   "printedAt": "2026-12-15T16:04:29.424Z"
   }
  ],
- "savedAt": "2026-12-15T11:49:42.904Z"
+ "savedAt": "2026-12-15T16:04:29.424Z"
 }
