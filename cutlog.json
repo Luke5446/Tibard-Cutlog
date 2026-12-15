@@ -18552,7 +18552,13 @@
    "k": "WO-2205|OHAPP0596GD|CO5014DEN",
    "fabric": "CO5014DEN",
    "fabName": "MURRAY LT GREY DENIM 100% COTTON 315GM",
-   "std": 7.24
+   "std": 7.24,
+   "cutAt": "2026-12-15",
+   "at": "2026-12-15T12:21:40.800Z",
+   "metres": 8.69,
+   "qtyCut": 12,
+   "note": "12 CUT",
+   "adjustedAt": "2026-12-15T12:21:40.800Z"
   },
   {
    "ref": "WO-2206",
@@ -20402,5 +20408,5 @@
    "adjustedAt": "2026-12-15T11:48:24.165Z"
   }
  ],
- "savedAt": "2026-12-15T11:48:24.165Z"
+ "savedAt": "2026-12-15T12:21:40.800Z"
 }
