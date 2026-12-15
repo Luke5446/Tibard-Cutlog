@@ -24796,7 +24796,16 @@
    "pickCode": "CICJ0193MM01",
    "qty": 10,
    "printedAt": "2026-12-15T16:04:47.160Z"
+  },
+  {
+   "k": "print|WO-2160",
+   "kind": "print",
+   "ref": "WO-2160",
+   "code": "EGOCICJ0193SS01",
+   "pickCode": "CICJ0193SS01",
+   "qty": 10,
+   "printedAt": "2026-12-15T16:04:59.690Z"
   }
  ],
- "savedAt": "2026-12-15T16:04:47.160Z"
+ "savedAt": "2026-12-15T16:04:59.690Z"
 }
