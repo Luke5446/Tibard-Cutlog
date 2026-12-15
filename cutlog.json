@@ -18518,7 +18518,12 @@
    "k": "WO-2202|OHAPP054401C|CO5001ECO",
    "fabric": "CO5001ECO",
    "fabName": "WHITE 100% SUSTAINABLE COTTON (X149 - AM 5)",
-   "std": 51.5
+   "std": 51.5,
+   "cutAt": "2026-12-15",
+   "at": "2026-12-15T15:51:23.165Z",
+   "metres": 41.75,
+   "note": "41.75 USED",
+   "adjustedAt": "2026-12-15T15:51:23.165Z"
   },
   {
    "ref": "WO-2203",
@@ -21437,5 +21442,5 @@
    "std": 51.5
   }
  ],
- "savedAt": "2026-12-15T15:22:55.727Z"
+ "savedAt": "2026-12-15T15:51:23.165Z"
 }
