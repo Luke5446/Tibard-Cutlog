@@ -18419,7 +18419,12 @@
    "k": "WO-2197|OHAPP0535110/DSSHT|CO5364ECO",
    "fabric": "CO5364ECO",
    "fabName": "PUTTY 100% SUSTAINABLE COTTON (X149 - AM305)",
-   "std": 10.6
+   "std": 10.6,
+   "cutAt": "2026-12-15",
+   "at": "2026-12-15T08:30:59.117Z",
+   "metres": 8.85,
+   "note": "8.85 USED",
+   "adjustedAt": "2026-12-15T08:30:59.117Z"
   },
   {
    "ref": "WO-2198",
@@ -20251,5 +20256,5 @@
    "std": 136
   }
  ],
- "savedAt": "2026-12-15T08:21:27.512Z"
+ "savedAt": "2026-12-15T08:30:59.117Z"
 }
