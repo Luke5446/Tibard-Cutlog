@@ -21443,7 +21443,21 @@
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
    "std": 51.5
+  },
+  {
+   "ref": "S-OH118721-Pt1",
+   "code": "OHAPB0004",
+   "desc": "HONEY GOLD/CREAM STRIPE CROSS BACK BIB APRON + MALVERLEYS LOGO",
+   "qty": 50,
+   "due": "2027-01-08",
+   "created": "2026-12-15",
+   "printedAt": "2026-12-15",
+   "customer": "Malverleys Farm & Dining",
+   "k": "S-OH118721-Pt1|OHAPB0004|CO2218940/66",
+   "fabric": "CO2218940/66",
+   "fabName": "MALVERLEYS HONEY GOLD / WARM CREAM PRINTED STRIPE 100% COTTON (BASE 2218 OPTIC, 1.48M WIDTH, MANCHESTER MANUFACTURING, 45m+ price)",
+   "std": 44.18
   }
  ],
- "savedAt": "2026-12-15T15:51:48.057Z"
+ "savedAt": "2026-12-15T15:59:31.247Z"
 }
