@@ -20692,7 +20692,8 @@
    "k": "WO-2371|OHCJSMCHESHIRE4201|PC14001",
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
-   "std": 29.75
+   "std": 29.75,
+   "cancelledAt": "2026-12-15"
   },
   {
    "ref": "WO-2371",
@@ -20707,7 +20708,8 @@
    "fabric": "MESH2290901",
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 2.75,
-   "extra": true
+   "extra": true,
+   "cancelledAt": "2026-12-15"
   },
   {
    "ref": "WO-2372",
@@ -20855,5 +20857,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-15T13:55:18.915Z"
+ "savedAt": "2026-12-15T13:55:23.463Z"
 }
