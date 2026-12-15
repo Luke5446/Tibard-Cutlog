@@ -20499,7 +20499,36 @@
    "fabName": "Coolmax mesh fabric qual 22909 white cut side panel X 1 pair + cut underarm panel X 1 pair",
    "std": 1.8,
    "extra": true
+  },
+  {
+   "ref": "WO-2365",
+   "code": "OHCJSMSTRATFORD4401",
+   "desc": "WHITE S/S STRATFORD FLY FRONT CHEF JACKET SZ 44\"",
+   "qty": 20,
+   "due": "2027-01-25",
+   "created": "2026-12-15",
+   "printedAt": "2026-12-15",
+   "customer": "",
+   "k": "WO-2365|OHCJSMSTRATFORD4401|PC14001",
+   "fabric": "PC14001",
+   "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
+   "std": 23.7
+  },
+  {
+   "ref": "WO-2365",
+   "code": "OHCJSMSTRATFORD4401",
+   "desc": "WHITE S/S STRATFORD FLY FRONT CHEF JACKET SZ 44\"",
+   "qty": 20,
+   "due": "2027-01-25",
+   "created": "2026-12-15",
+   "printedAt": "2026-12-15",
+   "customer": "",
+   "k": "WO-2365|OHCJSMSTRATFORD4401|MESH2290901",
+   "fabric": "MESH2290901",
+   "fabName": "Coolmax mesh fabric qual 22909 white cut side panel X 1 pair + cut underarm panel X 1 pair",
+   "std": 1.8,
+   "extra": true
   }
  ],
- "savedAt": "2026-12-15T13:50:46.158Z"
+ "savedAt": "2026-12-15T13:50:51.492Z"
 }
