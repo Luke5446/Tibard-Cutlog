@@ -19874,7 +19874,10 @@
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
    "std": 13.68,
    "renumberedFrom": "WO-2304",
-   "renumberedAt": "2026-12-11"
+   "renumberedAt": "2026-12-11",
+   "cutAt": "2026-12-16",
+   "at": "2026-12-16T12:33:20.381Z",
+   "metres": 13.68
   },
   {
    "ref": "WO-2314",
@@ -21568,5 +21571,5 @@
    "std": 53.4
   }
  ],
- "savedAt": "2026-12-16T12:15:02.623Z"
+ "savedAt": "2026-12-16T12:33:20.381Z"
 }
