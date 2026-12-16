@@ -1733,7 +1733,8 @@
    "day": "2026-12-09",
    "code": "PC2X13383",
    "abc": "C",
-   "at": "2026-12-09T08:04:43.116Z"
+   "at": "2026-12-09T08:04:43.116Z",
+   "countedK": "count|PC2X13383|2026-12-16T12:21:20.727Z"
   },
   {
    "k": "pick|2026-12-09|PC6003",
@@ -1916,7 +1917,30 @@
    },
    "diff": -64.15,
    "recountOf": "count|PC2001ECO|2026-12-08T14:23:30.357Z"
+  },
+  {
+   "k": "count|PC2X13383|2026-12-16T12:21:20.727Z",
+   "kind": "count",
+   "code": "PC2X13383",
+   "name": "OLIVE POLY/COTTON 200G (X133 COLOUR 106)",
+   "supName": "Tiajo Comercio De Texteis LDA",
+   "day": "2026-12-16",
+   "at": "2026-12-16T12:21:20.727Z",
+   "counted": 163,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-12-09",
+   "abc": "C",
+   "expected": {
+    "inSage": 163,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 163,
+    "sageAt": "2026-12-16"
+   },
+   "diff": 0
   }
  ],
- "savedAt": "2026-12-16T12:21:10.704Z"
+ "savedAt": "2026-12-16T12:21:21.166Z"
 }
