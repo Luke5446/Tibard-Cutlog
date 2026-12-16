@@ -25129,7 +25129,15 @@
    "qty": 12,
    "desc": "COCOA LEATHER STUDDED SHORT NECK STRAP",
    "bookedAt": "2026-12-15T16:18:52.124Z"
+  },
+  {
+   "k": "emb|WO-2157|EGOCICJ01935201",
+   "kind": "emb",
+   "ref": "WO-2157",
+   "code": "EGOCICJ01935201",
+   "machine": "3",
+   "allocatedAt": "2026-12-16T13:45:14.838Z"
   }
  ],
- "savedAt": "2026-12-15T16:18:52.716Z"
+ "savedAt": "2026-12-16T13:45:14.838Z"
 }
