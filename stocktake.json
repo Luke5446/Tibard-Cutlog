@@ -1760,7 +1760,8 @@
    "day": "2026-12-10",
    "code": "PC2024",
    "abc": "C",
-   "at": "2026-12-10T08:13:36.267Z"
+   "at": "2026-12-10T08:13:36.267Z",
+   "countedK": "count|PC2024|2026-12-16T12:21:29.364Z"
   },
   {
    "k": "count|PC2ROSITABS|2026-12-10T08:16:38.487Z",
@@ -1940,7 +1941,30 @@
     "sageAt": "2026-12-16"
    },
    "diff": 0
+  },
+  {
+   "k": "count|PC2024|2026-12-16T12:21:29.364Z",
+   "kind": "count",
+   "code": "PC2024",
+   "name": "BOTTLE GREEN P/COTTON 195GSM 150CM",
+   "supName": "P&R Fabrics Ltd",
+   "day": "2026-12-16",
+   "at": "2026-12-16T12:21:29.364Z",
+   "counted": 42,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-12-10",
+   "abc": "C",
+   "expected": {
+    "inSage": 54.87,
+    "cutLive": 20.59,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 34.28,
+    "sageAt": "2026-12-16"
+   },
+   "diff": 7.72
   }
  ],
- "savedAt": "2026-12-16T12:21:21.166Z"
+ "savedAt": "2026-12-16T12:21:30.138Z"
 }
