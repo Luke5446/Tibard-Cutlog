@@ -1807,7 +1807,8 @@
    "day": "2026-12-14",
    "code": "CO5TEXAS911",
    "abc": "C",
-   "at": "2026-12-14T14:01:40.086Z"
+   "at": "2026-12-14T14:01:40.086Z",
+   "countedK": "count|CO5TEXAS911|2026-12-16T12:21:48.018Z"
   },
   {
    "k": "pick|2026-12-16|CO5153ECO",
@@ -1988,7 +1989,30 @@
     "sageAt": "2026-12-16"
    },
    "diff": 18.88
+  },
+  {
+   "k": "count|CO5TEXAS911|2026-12-16T12:21:48.018Z",
+   "kind": "count",
+   "code": "CO5TEXAS911",
+   "name": "TEXAS RED DENIM 100% COTTON TWILL 330GSM (RD85)",
+   "supName": "Tiajo Comercio De Texteis LDA",
+   "day": "2026-12-16",
+   "at": "2026-12-16T12:21:48.018Z",
+   "counted": 170,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-12-14",
+   "abc": "C",
+   "expected": {
+    "inSage": 163.36,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 163.36,
+    "sageAt": "2026-12-16"
+   },
+   "diff": 6.64
   }
  ],
- "savedAt": "2026-12-16T12:21:40.648Z"
+ "savedAt": "2026-12-16T12:21:48.527Z"
 }
