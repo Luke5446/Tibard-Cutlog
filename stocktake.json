@@ -1739,7 +1739,8 @@
    "day": "2026-12-09",
    "code": "PC6003",
    "abc": "C",
-   "at": "2026-12-09T08:04:43.116Z"
+   "at": "2026-12-09T08:04:43.116Z",
+   "countedK": "count|PC6003|2026-12-16T11:46:04.010Z"
   },
   {
    "k": "pick|2026-12-10|PC2ROSITABS",
@@ -1842,7 +1843,30 @@
     "sageAt": "2026-12-16"
    },
    "diff": 0
+  },
+  {
+   "k": "count|PC6003|2026-12-16T11:46:04.010Z",
+   "kind": "count",
+   "code": "PC6003",
+   "name": "BLACK P/COTTON 245GSM 150CM",
+   "supName": "USE A/C 503  CARRINGTONS CARE",
+   "day": "2026-12-16",
+   "at": "2026-12-16T11:46:04.010Z",
+   "counted": 51,
+   "note": "Eric taken the rest",
+   "why": "pick",
+   "listedOn": "2026-12-09",
+   "abc": "C",
+   "expected": {
+    "inSage": 84,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 84,
+    "sageAt": "2026-12-16"
+   },
+   "diff": -33
   }
  ],
- "savedAt": "2026-12-16T11:27:09.606Z"
+ "savedAt": "2026-12-16T11:46:04.460Z"
 }
