@@ -25145,7 +25145,15 @@
    "code": "EGOCICJ0193LL01",
    "machine": "3",
    "allocatedAt": "2026-12-16T13:45:18.543Z"
+  },
+  {
+   "k": "emb|WO-2159|EGOCICJ0193MM01",
+   "kind": "emb",
+   "ref": "WO-2159",
+   "code": "EGOCICJ0193MM01",
+   "machine": "3",
+   "allocatedAt": "2026-12-16T13:45:23.963Z"
   }
  ],
- "savedAt": "2026-12-16T13:45:18.543Z"
+ "savedAt": "2026-12-16T13:45:23.963Z"
 }
