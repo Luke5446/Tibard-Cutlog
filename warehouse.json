@@ -25401,7 +25401,20 @@
     "EMB_WriteOff_WO-2157_2026-12-16.csv",
     "EMB_BookIn_WO-2157_2026-12-16.csv"
    ]
+  },
+  {
+   "k": "embbook|WO-2158|EGOCICJ0193LL01",
+   "kind": "embbook",
+   "ref": "WO-2158",
+   "code": "EGOCICJ0193LL01",
+   "baseCode": "CICJ0193LL01",
+   "qty": 10,
+   "bookedAt": "2026-12-16T16:48:48.144Z",
+   "files": [
+    "EMB_WriteOff_WO-2158_2026-12-16.csv",
+    "EMB_BookIn_WO-2158_2026-12-16.csv"
+   ]
   }
  ],
- "savedAt": "2026-12-16T16:48:41.628Z"
+ "savedAt": "2026-12-16T16:48:48.144Z"
 }
