@@ -21677,7 +21677,21 @@
    "fabric": "POPLAZA03",
    "fabName": "BLACK PLAZA 100% POLYESTER 200gms 1.5M WIDTH",
    "std": 35.52
+  },
+  {
+   "ref": "WO-2427",
+   "code": "OHHICAPP062703DEN/DS",
+   "desc": "BLACK DENIM CROSSOVER BIB APRON ZIPPED PKTS + EMB",
+   "qty": 4,
+   "due": "2027-01-06",
+   "created": "2026-12-16",
+   "printedAt": "2026-12-16",
+   "customer": "",
+   "k": "WO-2427|OHHICAPP062703DEN/DS|CO5003DEN",
+   "fabric": "CO5003DEN",
+   "fabName": "MURRAY BLACK DENIM 100% COTTON 315GM",
+   "std": 2.65
   }
  ],
- "savedAt": "2026-12-16T13:45:08.587Z"
+ "savedAt": "2026-12-16T13:47:24.236Z"
 }
