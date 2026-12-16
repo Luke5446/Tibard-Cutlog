@@ -21467,7 +21467,36 @@
    "fabric": "CO2218940/66",
    "fabName": "MALVERLEYS HONEY GOLD / WARM CREAM PRINTED STRIPE 100% COTTON (BASE 2218 OPTIC, 1.48M WIDTH, MANCHESTER MANUFACTURING, 45m+ price)",
    "std": 44.18
+  },
+  {
+   "ref": "WO-2406",
+   "code": "OHCJSMCHESHIRE4201",
+   "desc": "WHITE S/S CHESHIRE PRESS STUD CHEF JACKET SZ 42''",
+   "qty": 25,
+   "due": "2027-01-05",
+   "created": "2026-12-16",
+   "printedAt": "2026-12-16",
+   "customer": "",
+   "k": "WO-2406|OHCJSMCHESHIRE4201|PC14001",
+   "fabric": "PC14001",
+   "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
+   "std": 29.75
+  },
+  {
+   "ref": "WO-2406",
+   "code": "OHCJSMCHESHIRE4201",
+   "desc": "WHITE S/S CHESHIRE PRESS STUD CHEF JACKET SZ 42''",
+   "qty": 25,
+   "due": "2027-01-05",
+   "created": "2026-12-16",
+   "printedAt": "2026-12-16",
+   "customer": "",
+   "k": "WO-2406|OHCJSMCHESHIRE4201|MESH2290901",
+   "fabric": "MESH2290901",
+   "fabName": "Coolmax mesh fabric, qual 22909, white",
+   "std": 2.75,
+   "extra": true
   }
  ],
- "savedAt": "2026-12-16T08:52:34.533Z"
+ "savedAt": "2026-12-16T08:53:55.336Z"
 }
