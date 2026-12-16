@@ -21568,18 +21568,18 @@
   },
   {
    "ref": "WO-2419",
-   "code": "OHCTLANCASHIREMM03",
-   "desc": "BLACK LANCASHIRE TROUSERS SZ MEDIUM",
-   "qty": 30,
-   "due": "2026-12-17",
-   "created": "2026-11-19",
-   "printedAt": "2026-11-19",
+   "code": "OHCTLINCOLN2603",
+   "desc": "BLACK LINCOLN SLIM FIT TROUSER SZ 26\"",
+   "qty": 4,
+   "due": "2027-01-27",
+   "created": "2026-12-16",
+   "printedAt": "2026-12-16",
    "customer": "",
-   "k": "WO-2419|OHCTLANCASHIREMM03|PC2003ECO",
-   "fabric": "PC2003ECO",
-   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 53.4
+   "k": "WO-2419|OHCTLINCOLN2603|PCFLEXI03",
+   "fabric": "PCFLEXI03",
+   "fabName": "BLACK FLEXI STRETCH - 65/35 POLY COTTON - 220gm 145cm",
+   "std": 5.44
   }
  ],
- "savedAt": "2026-12-16T12:36:15.954Z"
+ "savedAt": "2026-12-16T13:30:43.370Z"
 }
