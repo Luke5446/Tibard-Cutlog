@@ -18692,7 +18692,13 @@
    "k": "WO-2212|OHAPP065103|PC2003ECO",
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 6.64
+   "std": 6.64,
+   "cutAt": "2026-12-16",
+   "at": "2026-12-16T15:27:59.316Z",
+   "metres": 7.97,
+   "qtyCut": 12,
+   "note": "12 CUT 7.95 USED",
+   "adjustedAt": "2026-12-16T15:27:59.316Z"
   },
   {
    "ref": "WO-2213",
@@ -21746,5 +21752,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-16T14:27:42.027Z"
+ "savedAt": "2026-12-16T15:27:59.316Z"
 }
