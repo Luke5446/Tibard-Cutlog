@@ -21477,7 +21477,10 @@
    "k": "WO-2394|OHCJSMDORSET5201|CO4001NH3",
    "fabric": "CO4001NH3",
    "fabName": "WHITE 100% COTTON (QUAL 2302) FINISH NH3 SHADE 2001",
-   "std": 1.53
+   "std": 1.53,
+   "cutAt": "2026-12-16",
+   "at": "2026-12-16T14:16:13.601Z",
+   "metres": 1.53
   },
   {
    "ref": "WO-2394",
@@ -21492,7 +21495,10 @@
    "fabric": "MESH2290901",
    "fabName": "Coolmax mesh fabric qual 22909 white",
    "std": 0.04,
-   "extra": true
+   "extra": true,
+   "cutAt": "2026-12-16",
+   "at": "2026-12-16T14:16:13.601Z",
+   "metres": 0.04
   },
   {
    "ref": "S-OH118942-Pt1",
@@ -21699,5 +21705,5 @@
    "std": 2.65
   }
  ],
- "savedAt": "2026-12-16T13:56:02.583Z"
+ "savedAt": "2026-12-16T14:16:13.601Z"
 }
