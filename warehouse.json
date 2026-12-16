@@ -25375,7 +25375,20 @@
    "qty": 15,
    "desc": "SLATE GREY LEATHER ADJ NECK STRAP WITH CLASPS, COCOA TIES",
    "bookedAt": "2026-12-16T16:40:02.289Z"
+  },
+  {
+   "k": "embbook|S-TIB876613-Pt4|CQHT016003",
+   "kind": "embbook",
+   "ref": "S-TIB876613-Pt4",
+   "code": "CQHT016003",
+   "baseCode": "HT016003",
+   "qty": 4,
+   "bookedAt": "2026-12-16T16:48:32.536Z",
+   "files": [
+    "EMB_WriteOff_S-TIB876613-Pt4_2026-12-16.csv",
+    "EMB_BookIn_S-TIB876613-Pt4_2026-12-16.csv"
+   ]
   }
  ],
- "savedAt": "2026-12-16T16:40:02.652Z"
+ "savedAt": "2026-12-16T16:48:32.536Z"
 }
