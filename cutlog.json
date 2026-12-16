@@ -21649,7 +21649,21 @@
    "fabric": "PC4003ELAST",
    "fabName": "BLACK 210GSM 35% COTTON/35% POLYESTER/30% T400 (9326 0190/S)",
    "std": 5.52
+  },
+  {
+   "ref": "WO-2425",
+   "code": "OHLCTSURREY1803",
+   "desc": "BLACK LADIES ADJUSTABLE SURREY SLIM FIT CHEF TROUSER SZ 18",
+   "qty": 4,
+   "due": "2027-01-27",
+   "created": "2026-12-16",
+   "printedAt": "2026-12-16",
+   "customer": "",
+   "k": "WO-2425|OHLCTSURREY1803|PC4003ELAST",
+   "fabric": "PC4003ELAST",
+   "fabName": "BLACK 210GSM 35% COTTON/35% POLYESTER/30% T400 (9326 0190/S)",
+   "std": 5.52
   }
  ],
- "savedAt": "2026-12-16T13:31:14.285Z"
+ "savedAt": "2026-12-16T13:31:22.459Z"
 }
