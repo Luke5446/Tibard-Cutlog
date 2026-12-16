@@ -1698,7 +1698,8 @@
    },
    "diff": -100.62,
    "recountAt": "2026-12-08T15:44:43.565Z",
-   "recountNote": ""
+   "recountNote": "",
+   "recountedBy": "count|CO5001ECO|2026-12-16T12:20:59.349Z"
   },
   {
    "k": "count|PC2001ECO|2026-12-08T14:23:30.357Z",
@@ -1866,7 +1867,31 @@
     "sageAt": "2026-12-16"
    },
    "diff": -33
+  },
+  {
+   "k": "count|CO5001ECO|2026-12-16T12:20:59.349Z",
+   "kind": "count",
+   "code": "CO5001ECO",
+   "name": "WHITE 100% SUSTAINABLE COTTON (X149 - AM 5)",
+   "supName": "Tiajo Comercio De Texteis LDA",
+   "day": "2026-12-16",
+   "at": "2026-12-16T12:20:59.349Z",
+   "counted": 1277,
+   "note": "",
+   "why": "recount",
+   "listedOn": "2026-12-08",
+   "abc": "A",
+   "expected": {
+    "inSage": 1565.92,
+    "cutLive": 187.66000000000003,
+    "notWrittenOff": 0,
+    "waiting": 35.26,
+    "toHand": 1378.26,
+    "sageAt": "2026-12-16"
+   },
+   "diff": -101.26,
+   "recountOf": "count|CO5001ECO|2026-12-08T14:23:19.971Z"
   }
  ],
- "savedAt": "2026-12-16T11:46:04.460Z"
+ "savedAt": "2026-12-16T12:20:59.711Z"
 }
