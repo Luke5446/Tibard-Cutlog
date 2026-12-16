@@ -1798,7 +1798,8 @@
    "day": "2026-12-14",
    "code": "CO5015ECO",
    "abc": "A",
-   "at": "2026-12-14T14:01:40.086Z"
+   "at": "2026-12-14T14:01:40.086Z",
+   "countedK": "count|CO5015ECO|2026-12-16T12:21:40.324Z"
   },
   {
    "k": "pick|2026-12-14|CO5TEXAS911",
@@ -1964,7 +1965,30 @@
     "sageAt": "2026-12-16"
    },
    "diff": 7.72
+  },
+  {
+   "k": "count|CO5015ECO|2026-12-16T12:21:40.324Z",
+   "kind": "count",
+   "code": "CO5015ECO",
+   "name": "NAVY 100% SUSTAINABLE COTTON (X149 - AM303)",
+   "supName": "Tiajo Comercio De Texteis LDA",
+   "day": "2026-12-16",
+   "at": "2026-12-16T12:21:40.324Z",
+   "counted": 86,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-12-14",
+   "abc": "A",
+   "expected": {
+    "inSage": 170.92,
+    "cutLive": 60.2,
+    "notWrittenOff": 43.6,
+    "waiting": 0,
+    "toHand": 67.12,
+    "sageAt": "2026-12-16"
+   },
+   "diff": 18.88
   }
  ],
- "savedAt": "2026-12-16T12:21:30.138Z"
+ "savedAt": "2026-12-16T12:21:40.648Z"
 }
