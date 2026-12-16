@@ -1817,8 +1817,32 @@
    "day": "2026-12-16",
    "code": "CMP-WEB-PU-25-83",
    "abc": "C",
-   "at": "2026-12-16T08:19:19.616Z"
+   "at": "2026-12-16T08:19:19.616Z",
+   "countedK": "count|CMP-WEB-PU-25-83|2026-12-16T11:27:09.278Z"
+  },
+  {
+   "k": "count|CMP-WEB-PU-25-83|2026-12-16T11:27:09.278Z",
+   "kind": "count",
+   "code": "CMP-WEB-PU-25-83",
+   "name": "OLIVE 25MM POLYURETHENE WEBBING",
+   "supName": "Newlace Ltd",
+   "day": "2026-12-16",
+   "at": "2026-12-16T11:27:09.278Z",
+   "counted": 70,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-12-16",
+   "abc": "C",
+   "expected": {
+    "inSage": 90,
+    "cutLive": 20,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 70,
+    "sageAt": "2026-12-16"
+   },
+   "diff": 0
   }
  ],
- "savedAt": "2026-12-16T08:19:19.616Z"
+ "savedAt": "2026-12-16T11:27:09.606Z"
 }
