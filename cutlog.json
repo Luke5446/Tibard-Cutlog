@@ -22110,7 +22110,10 @@
    "k": "WO-2457|OHTAB06|CMP-WEB-PU-25-06",
    "fabric": "CMP-WEB-PU-25-06",
    "fabName": "BURGUNDY 25MM POLYURETHENE WEBBING",
-   "std": 4
+   "std": 4,
+   "cutAt": "2026-12-17",
+   "at": "2026-12-17T16:12:37.591Z",
+   "metres": 4
   },
   {
    "ref": "WO-2458",
@@ -22147,5 +22150,5 @@
    "metres": 4
   }
  ],
- "savedAt": "2026-12-17T16:12:28.809Z"
+ "savedAt": "2026-12-17T16:12:37.591Z"
 }
