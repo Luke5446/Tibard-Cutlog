@@ -2043,7 +2043,8 @@
    "day": "2026-12-17",
    "code": "PO7015",
    "abc": "C",
-   "at": "2026-12-17T08:02:28.546Z"
+   "at": "2026-12-17T08:02:28.546Z",
+   "countedK": "count|PO7015|2026-12-17T08:11:44.790Z"
   },
   {
    "k": "pick|2026-12-17|PC2018",
@@ -2076,7 +2077,30 @@
     "sageAt": "2026-12-16"
    },
    "diff": 0
+  },
+  {
+   "k": "count|PO7015|2026-12-17T08:11:44.790Z",
+   "kind": "count",
+   "code": "PO7015",
+   "name": "NAVY 4oz PU COATED POLYESTER (P910-NAVY2)",
+   "supName": "Henderson Textiles Co Ltd",
+   "day": "2026-12-17",
+   "at": "2026-12-17T08:11:44.790Z",
+   "counted": 255,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-12-17",
+   "abc": "C",
+   "expected": {
+    "inSage": 255,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 255,
+    "sageAt": "2026-12-16"
+   },
+   "diff": 0
   }
  ],
- "savedAt": "2026-12-17T08:11:39.184Z"
+ "savedAt": "2026-12-17T08:11:45.116Z"
 }
