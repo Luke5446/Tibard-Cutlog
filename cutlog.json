@@ -21745,7 +21745,13 @@
    "k": "WO-2426|SHAAPP054203|POPLAZA03",
    "fabric": "POPLAZA03",
    "fabName": "BLACK PLAZA 100% POLYESTER 200gms 1.5M WIDTH",
-   "std": 35.52
+   "std": 35.52,
+   "cutAt": "2026-12-17",
+   "at": "2026-12-17T10:02:36.489Z",
+   "metres": 36.48,
+   "qtyCut": 76,
+   "note": "76.CUT",
+   "adjustedAt": "2026-12-17T10:02:36.489Z"
   },
   {
    "ref": "WO-2427",
@@ -21859,5 +21865,5 @@
    "std": 17.8
   }
  ],
- "savedAt": "2026-12-17T09:05:38.125Z"
+ "savedAt": "2026-12-17T10:02:36.489Z"
 }
