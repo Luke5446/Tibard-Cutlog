@@ -22026,7 +22026,21 @@
    "std": 0.5,
    "extra": true,
    "hide": true
+  },
+  {
+   "ref": "WO-2447",
+   "code": "OHAPP078682",
+   "desc": "BROWN POLY/COTTON UTILITY BIB APRON BASE",
+   "qty": 20,
+   "due": "2027-01-07",
+   "created": "2026-12-17",
+   "printedAt": "2026-12-17",
+   "customer": "",
+   "k": "WO-2447|OHAPP078682|PC2082ECO",
+   "fabric": "PC2082ECO",
+   "fabName": "BROWN SUSTAINABLE 65/35 POLY/COTTON (X133 - AM300)",
+   "std": 16.8
   }
  ],
- "savedAt": "2026-12-17T11:35:16.666Z"
+ "savedAt": "2026-12-17T11:35:59.141Z"
 }
