@@ -22096,7 +22096,10 @@
    "k": "WO-2456|OHTAB01|CMP-WEB-PU-25-01",
    "fabric": "CMP-WEB-PU-25-01",
    "fabName": "WHITE 25MM POLYURETHENE WEBBING",
-   "std": 2
+   "std": 2,
+   "cutAt": "2026-12-17",
+   "at": "2026-12-17T16:12:48.344Z",
+   "metres": 2
   },
   {
    "ref": "WO-2457",
@@ -22150,5 +22153,5 @@
    "metres": 4
   }
  ],
- "savedAt": "2026-12-17T16:12:37.591Z"
+ "savedAt": "2026-12-17T16:12:48.344Z"
 }
