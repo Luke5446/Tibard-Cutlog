@@ -2051,8 +2051,32 @@
    "day": "2026-12-17",
    "code": "PC2018",
    "abc": "C",
-   "at": "2026-12-17T08:02:28.546Z"
+   "at": "2026-12-17T08:02:28.546Z",
+   "countedK": "count|PC2018|2026-12-17T08:11:38.856Z"
+  },
+  {
+   "k": "count|PC2018|2026-12-17T08:11:38.856Z",
+   "kind": "count",
+   "code": "PC2018",
+   "name": "COMO BLUE P/COTTN 190GSM 150CM",
+   "supName": "USE A/C 503  CARRINGTONS CARE",
+   "day": "2026-12-17",
+   "at": "2026-12-17T08:11:38.856Z",
+   "counted": 66,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-12-17",
+   "abc": "C",
+   "expected": {
+    "inSage": 66,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 66,
+    "sageAt": "2026-12-16"
+   },
+   "diff": 0
   }
  ],
- "savedAt": "2026-12-17T08:02:28.546Z"
+ "savedAt": "2026-12-17T08:11:39.184Z"
 }
