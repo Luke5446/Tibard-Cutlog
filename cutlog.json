@@ -22085,20 +22085,6 @@
    "std": 53.4
   },
   {
-   "ref": "WO-2456",
-   "code": "OHAPP0544222",
-   "desc": "COCOA 100% COTTON ADJ BIB APRON, SELF FABRIC TIES + POCKET",
-   "qty": 80,
-   "due": "2027-01-11",
-   "created": "2026-12-02",
-   "printedAt": "2026-12-02",
-   "customer": "",
-   "k": "WO-2456|OHAPP0544222|CO5222ECO",
-   "fabric": "CO5222ECO",
-   "fabName": "COCOA BROWN 100% SUSTAINABLE COTTON (X149 - AMN307)",
-   "std": 82.4
-  },
-  {
    "ref": "WO-2442",
    "code": "OHCTLANCASHIREMM03",
    "desc": "BLACK LANCASHIRE TROUSERS SZ MEDIUM",
@@ -22111,7 +22097,21 @@
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
    "std": 35.6
+  },
+  {
+   "ref": "WO-2456",
+   "code": "OHTAB01",
+   "desc": "WHITE WEBBING STUDDED SHORT NECK STRAP",
+   "qty": 10,
+   "due": "2027-01-12",
+   "created": "2026-12-17",
+   "printedAt": "2026-12-17",
+   "customer": "",
+   "k": "WO-2456|OHTAB01|CMP-WEB-PU-25-01",
+   "fabric": "CMP-WEB-PU-25-01",
+   "fabName": "WHITE 25MM POLYURETHENE WEBBING",
+   "std": 2
   }
  ],
- "savedAt": "2026-12-17T16:01:49.514Z"
+ "savedAt": "2026-12-17T16:09:50.906Z"
 }
