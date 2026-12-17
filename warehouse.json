@@ -14224,10 +14224,10 @@
    "movedFrom": "this PC"
   },
   {
-   "k": "book|S-TIB870132-Pt1|CT0001|2026-09-30|275",
+   "k": "book|S-TIB870132-Pt1|CT0001S|2026-09-30|275",
    "kind": "book",
    "ref": "S-TIB870132-Pt1",
-   "code": "CT0001",
+   "code": "CT0001S",
    "completed": "2026-09-30",
    "qty": 275,
    "desc": "BLACK CHEFS ELASTICATED DRAWSTRING TROUSERS SZ SML (26-28\") CUT DOWN TO 29” SHORT LEG LENGTHCUT DOWN TO 29” SHORT LEG LENGTH",
