@@ -21829,18 +21829,18 @@
   },
   {
    "ref": "WO-2433",
-   "code": "OHCTLANCASHIREMM03",
-   "desc": "BLACK LANCASHIRE TROUSERS SZ MEDIUM",
-   "qty": 30,
-   "due": "2026-12-17",
-   "created": "2026-11-19",
-   "printedAt": "2026-11-19",
+   "code": "OHLCJSDERBYSHIRE1201",
+   "desc": "WHITE LADIES S/S DERBYSHIRE CONCEALED STUD CHEF JACKET SZ 12",
+   "qty": 10,
+   "due": "2027-01-08",
+   "created": "2026-12-17",
+   "printedAt": "2026-12-17",
    "customer": "",
-   "k": "WO-2433|OHCTLANCASHIREMM03|PC2003ECO",
-   "fabric": "PC2003ECO",
-   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 53.4
+   "k": "WO-2433|OHLCJSDERBYSHIRE1201|PC2001ECO",
+   "fabric": "PC2001ECO",
+   "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
+   "std": 11.3
   }
  ],
- "savedAt": "2026-12-17T10:28:35.390Z"
+ "savedAt": "2026-12-17T10:32:13.780Z"
 }
