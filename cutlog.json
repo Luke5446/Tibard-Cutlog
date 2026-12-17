@@ -21598,7 +21598,7 @@
    "k": "S-OH118721-Pt1|OHAPB0004|CO2218940/66",
    "fabric": "CO2218940/66",
    "fabName": "MALVERLEYS HONEY GOLD / WARM CREAM PRINTED STRIPE 100% COTTON (BASE 2218 OPTIC, 1.48M WIDTH, MANCHESTER MANUFACTURING, 45m+ price)",
-   "std": 43.85
+   "std": 44.18
   },
   {
    "ref": "WO-2406",
@@ -21812,7 +21812,49 @@
    "cutAt": "2026-12-16",
    "at": "2026-12-16T16:24:46.612Z",
    "metres": 7.6
+  },
+  {
+   "ref": "WO-2433",
+   "code": "OHCTLANCASHIREMM03",
+   "desc": "BLACK LANCASHIRE TROUSERS SZ MEDIUM",
+   "qty": 30,
+   "due": "2026-12-17",
+   "created": "2026-11-19",
+   "printedAt": "2026-11-19",
+   "customer": "",
+   "k": "WO-2433|OHCTLANCASHIREMM03|PC2003ECO",
+   "fabric": "PC2003ECO",
+   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
+   "std": 53.4
+  },
+  {
+   "ref": "WO-2432",
+   "code": "OHCTLANCASHIREMM03",
+   "desc": "BLACK LANCASHIRE TROUSERS SZ MEDIUM",
+   "qty": 20,
+   "due": "2026-12-17",
+   "created": "2026-11-19",
+   "printedAt": "2026-11-19",
+   "customer": "",
+   "k": "WO-2432|OHCTLANCASHIREMM03|PC2003ECO",
+   "fabric": "PC2003ECO",
+   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
+   "std": 35.6
+  },
+  {
+   "ref": "WO-2413",
+   "code": "OHCTLANCASHIREMM03",
+   "desc": "BLACK LANCASHIRE TROUSERS SZ MEDIUM",
+   "qty": 10,
+   "due": "2026-12-17",
+   "created": "2026-11-19",
+   "printedAt": "2026-11-19",
+   "customer": "",
+   "k": "WO-2413|OHCTLANCASHIREMM03|PC2003ECO",
+   "fabric": "PC2003ECO",
+   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
+   "std": 17.8
   }
  ],
- "savedAt": "2026-12-16T16:24:46.612Z"
+ "savedAt": "2026-12-17T08:58:20.354Z"
 }
