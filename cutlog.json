@@ -22125,7 +22125,21 @@
    "fabric": "CMP-WEB-PU-25-11",
    "fabName": "YELLOW 25MM POLYURETHENE WEBBING",
    "std": 2
+  },
+  {
+   "ref": "WO-2459",
+   "code": "OHTAB14",
+   "desc": "DARK GREY WEBBING STUDDED SHORT NECK STRAP",
+   "qty": 20,
+   "due": "2027-01-12",
+   "created": "2026-12-17",
+   "printedAt": "2026-12-17",
+   "customer": "",
+   "k": "WO-2459|OHTAB14|CMP-WEB-PU-25-14",
+   "fabric": "CMP-WEB-PU-25-14",
+   "fabName": "DARK GREY 25MM POLYURETHENE WEBBING",
+   "std": 4
   }
  ],
- "savedAt": "2026-12-17T16:10:00.794Z"
+ "savedAt": "2026-12-17T16:10:05.864Z"
 }
