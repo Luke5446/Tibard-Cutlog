@@ -21941,18 +21941,18 @@
   },
   {
    "ref": "WO-2443",
-   "code": "OHCTLANCASHIREMM03",
-   "desc": "BLACK LANCASHIRE TROUSERS SZ MEDIUM",
-   "qty": 30,
-   "due": "2026-12-17",
-   "created": "2026-11-19",
-   "printedAt": "2026-11-19",
+   "code": "OHAPP053431",
+   "desc": "NAVY/WHITE 100% COTTON BUTCHERS ADJUST BIB APRON + PKT",
+   "qty": 4,
+   "due": "2027-01-20",
+   "created": "2026-12-17",
+   "printedAt": "2026-12-17",
    "customer": "",
-   "k": "WO-2443|OHCTLANCASHIREMM03|PC2003ECO",
-   "fabric": "PC2003ECO",
-   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 53.4
+   "k": "WO-2443|OHAPP053431|CO6030",
+   "fabric": "CO6030",
+   "fabName": "NAVY/WHITE STRIPE 3110 COTTON 255GSM 91CM WIDE - discharge",
+   "std": 2.3
   }
  ],
- "savedAt": "2026-12-17T11:24:34.964Z"
+ "savedAt": "2026-12-17T11:31:43.018Z"
 }
