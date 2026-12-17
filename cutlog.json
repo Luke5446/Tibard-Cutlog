@@ -22138,8 +22138,11 @@
    "k": "WO-2459|OHTAB14|CMP-WEB-PU-25-14",
    "fabric": "CMP-WEB-PU-25-14",
    "fabName": "DARK GREY 25MM POLYURETHENE WEBBING",
-   "std": 4
+   "std": 4,
+   "cutAt": "2026-12-17",
+   "at": "2026-12-17T16:12:15.653Z",
+   "metres": 4
   }
  ],
- "savedAt": "2026-12-17T16:10:05.864Z"
+ "savedAt": "2026-12-17T16:12:15.653Z"
 }
