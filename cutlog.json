@@ -21952,7 +21952,21 @@
    "fabric": "CO6030",
    "fabName": "NAVY/WHITE STRIPE 3110 COTTON 255GSM 91CM WIDE - discharge",
    "std": 2.3
+  },
+  {
+   "ref": "WO-2444",
+   "code": "OHAPP0597224DEN",
+   "desc": "INDIGO DENIM STUD FASTENED BIB APRON + 2 HIP POCKETS",
+   "qty": 10,
+   "due": "2027-01-27",
+   "created": "2026-12-17",
+   "printedAt": "2026-12-17",
+   "customer": "",
+   "k": "WO-2444|OHAPP0597224DEN|CO5224DEN",
+   "fabric": "CO5224DEN",
+   "fabName": "MURRAY INDIGO DENIM 100% COTTON 315GM",
+   "std": 7.29
   }
  ],
- "savedAt": "2026-12-17T11:31:43.018Z"
+ "savedAt": "2026-12-17T11:33:27.299Z"
 }
