@@ -21966,7 +21966,37 @@
    "fabric": "CO5224DEN",
    "fabName": "MURRAY INDIGO DENIM 100% COTTON 315GM",
    "std": 7.29
+  },
+  {
+   "ref": "WO-2445",
+   "code": "OHAPP0630682KP",
+   "desc": "HEATHER GREEN ADJ BIB APRON, LEATHER STRAP + KANGAROO PKT",
+   "qty": 12,
+   "due": "2027-01-15",
+   "created": "2026-12-17",
+   "printedAt": "2026-12-17",
+   "customer": "",
+   "k": "WO-2445|OHAPP0630682KP|PC90682",
+   "fabric": "PC90682",
+   "fabName": "HEATHER GREEN COT/POLY 55/45 300GSM(2860 VT/SK COL97KS)",
+   "std": 10.17
+  },
+  {
+   "ref": "WO-2445",
+   "code": "OHAPP0630682KP",
+   "desc": "HEATHER GREEN ADJ BIB APRON, LEATHER STRAP + KANGAROO PKT",
+   "qty": 12,
+   "due": "2027-01-15",
+   "created": "2026-12-17",
+   "printedAt": "2026-12-17",
+   "customer": "",
+   "k": "WO-2445|OHAPP0630682KP|LEATHERHIDE",
+   "fabric": "LEATHERHIDE",
+   "fabName": "Leather loop for the neck strap - cut 2.5 cm x 14 cm, 1 per apron: 400 pieces a hide, 0.0025 of a hide (cutting room count, 10 Dec 2026) - leather is written off by the half hide",
+   "std": 0.5,
+   "extra": true,
+   "hide": true
   }
  ],
- "savedAt": "2026-12-17T11:33:27.299Z"
+ "savedAt": "2026-12-17T11:34:46.883Z"
 }
