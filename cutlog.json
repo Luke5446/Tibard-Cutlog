@@ -21996,7 +21996,37 @@
    "std": 0.5,
    "extra": true,
    "hide": true
+  },
+  {
+   "ref": "WO-2446",
+   "code": "OHAPP0612GD",
+   "desc": "GREY DENIM BIB APRON WITH DETACHABLE LEATHER NECK STRAP",
+   "qty": 10,
+   "due": "2027-01-21",
+   "created": "2026-12-17",
+   "printedAt": "2026-12-17",
+   "customer": "",
+   "k": "WO-2446|OHAPP0612GD|CO5014DEN",
+   "fabric": "CO5014DEN",
+   "fabName": "MURRAY LT GREY DENIM 100% COTTON 315GM",
+   "std": 7.3
+  },
+  {
+   "ref": "WO-2446",
+   "code": "OHAPP0612GD",
+   "desc": "GREY DENIM BIB APRON WITH DETACHABLE LEATHER NECK STRAP",
+   "qty": 10,
+   "due": "2027-01-21",
+   "created": "2026-12-17",
+   "printedAt": "2026-12-17",
+   "customer": "",
+   "k": "WO-2446|OHAPP0612GD|LEATHERHIDE",
+   "fabric": "LEATHERHIDE",
+   "fabName": "Leather trim, variant 0610 - 1 long neck strap 90 cm x 3.2 cm, 1 short strap with D ring loop, 1 pocket strap, 1 short bib strap: 40 garments a hide, 0.025 of a hide (cutting room count, 10 Dec 2026) - leather is written off by the half hide",
+   "std": 0.5,
+   "extra": true,
+   "hide": true
   }
  ],
- "savedAt": "2026-12-17T11:34:46.883Z"
+ "savedAt": "2026-12-17T11:35:16.666Z"
 }
