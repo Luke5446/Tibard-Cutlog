@@ -21867,7 +21867,13 @@
    "k": "WO-2435|OHLCJSDERBYSHIRE1601|PC2001ECO",
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
-   "std": 8.8
+   "std": 8.8,
+   "cutAt": "2026-12-17",
+   "at": "2026-12-17T11:19:13.950Z",
+   "metres": 10.06,
+   "qtyCut": 8,
+   "note": "cut for 8 of 7",
+   "adjustedAt": "2026-12-17T11:19:13.950Z"
   },
   {
    "ref": "WO-2438",
@@ -21962,5 +21968,5 @@
    "std": 35.6
   }
  ],
- "savedAt": "2026-12-17T11:18:05.520Z"
+ "savedAt": "2026-12-17T11:19:13.950Z"
 }
