@@ -22174,7 +22174,21 @@
    "fabric": "PC2015ECO",
    "fabName": "NAVY SUSTAINABLE 65/35 POLY/COTTON (X133 - AM297)",
    "std": 97
+  },
+  {
+   "ref": "WO-2467",
+   "code": "OHHTM016003",
+   "desc": "BLACK MESH VELCRO FASTEN ONE SIZE SKULL CAP",
+   "qty": 100,
+   "due": "2027-01-20",
+   "created": "2026-12-18",
+   "printedAt": "2026-12-18",
+   "customer": "",
+   "k": "WO-2467|OHHTM016003|PC2003ECO",
+   "fabric": "PC2003ECO",
+   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
+   "std": 13
   }
  ],
- "savedAt": "2026-12-18T10:01:08.723Z"
+ "savedAt": "2026-12-18T10:02:22.492Z"
 }
