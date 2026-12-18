@@ -22160,7 +22160,21 @@
    "cutAt": "2026-12-17",
    "at": "2026-12-17T16:12:15.653Z",
    "metres": 4
+  },
+  {
+   "ref": "WO-2466",
+   "code": "OHAP300515L",
+   "desc": "NAVY POLY/COTTON 6\" LONGER BIB APRON",
+   "qty": 100,
+   "due": "2027-01-08",
+   "created": "2026-12-18",
+   "printedAt": "2026-12-18",
+   "customer": "",
+   "k": "WO-2466|OHAP300515L|PC2015ECO",
+   "fabric": "PC2015ECO",
+   "fabName": "NAVY SUSTAINABLE 65/35 POLY/COTTON (X133 - AM297)",
+   "std": 97
   }
  ],
- "savedAt": "2026-12-18T09:45:44.968Z"
+ "savedAt": "2026-12-18T10:01:08.723Z"
 }
