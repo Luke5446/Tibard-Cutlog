@@ -22337,7 +22337,21 @@
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
    "std": 23.14
+  },
+  {
+   "ref": "WO-2479",
+   "code": "OHLCJDERBYSHIRE0801",
+   "desc": "WHITE LADIES L/S DERBYSHIRE CONCEALED STUD CHEF JACKET SZ 08",
+   "qty": 4,
+   "due": "2026-12-23",
+   "created": "2026-12-21",
+   "printedAt": "2026-12-21",
+   "customer": "",
+   "k": "WO-2479|OHLCJDERBYSHIRE0801|PC2001ECO",
+   "fabric": "PC2001ECO",
+   "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
+   "std": 5.16
   }
  ],
- "savedAt": "2026-12-21T11:04:43.453Z"
+ "savedAt": "2026-12-21T11:13:51.043Z"
 }
