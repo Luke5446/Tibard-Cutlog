@@ -22736,7 +22736,21 @@
    "fabName": "Coolmax mesh fabric qual 22909 white cut side /underarm panel x 2 pair",
    "std": 0.06,
    "extra": true
+  },
+  {
+   "ref": "WO-2514",
+   "code": "OHLCJDERBYSHIRE1801",
+   "desc": "WHITE LADIES L/S DERBYSHIRE CONCEALED STUD CHEF JACKET SZ 18",
+   "qty": 2,
+   "due": "2027-01-18",
+   "created": "2026-12-21",
+   "printedAt": "2026-12-21",
+   "customer": "",
+   "k": "WO-2514|OHLCJDERBYSHIRE1801|PC2001ECO",
+   "fabric": "PC2001ECO",
+   "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
+   "std": 3.14
   }
  ],
- "savedAt": "2026-12-21T15:42:40.247Z"
+ "savedAt": "2026-12-21T15:42:46.756Z"
 }
