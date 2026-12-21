@@ -22077,7 +22077,10 @@
    "k": "WO-2447|OHAPP078682|PC2082ECO",
    "fabric": "PC2082ECO",
    "fabName": "BROWN SUSTAINABLE 65/35 POLY/COTTON (X133 - AM300)",
-   "std": 16.8
+   "std": 16.8,
+   "cutAt": "2026-12-21",
+   "at": "2026-12-21T10:57:32.819Z",
+   "metres": 16.8
   },
   {
    "ref": "WO-2442",
@@ -22305,5 +22308,5 @@
    "std": 2.1
   }
  ],
- "savedAt": "2026-12-21T09:51:15.310Z"
+ "savedAt": "2026-12-21T10:57:32.819Z"
 }
