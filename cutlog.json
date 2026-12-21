@@ -22534,7 +22534,21 @@
    "fabric": "PC2X133153",
    "fabName": "KHAKI POLY/COTTON 200G (X133 COLOUR 124)",
    "std": 20.16
+  },
+  {
+   "ref": "WO-2498",
+   "code": "OHCJMSTRATFORD4601",
+   "desc": "WHITE L/S STRATFORD FLY FRONT CHEF JACKET SZ 46\"",
+   "qty": 5,
+   "due": "2027-01-27",
+   "created": "2026-12-21",
+   "printedAt": "2026-12-21",
+   "customer": "",
+   "k": "WO-2498|OHCJMSTRATFORD4601|PC14001",
+   "fabric": "PC14001",
+   "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
+   "std": 7.7
   }
  ],
- "savedAt": "2026-12-21T15:28:45.755Z"
+ "savedAt": "2026-12-21T15:29:48.320Z"
 }
