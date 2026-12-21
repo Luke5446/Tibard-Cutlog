@@ -22246,7 +22246,21 @@
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 0.55,
    "extra": true
+  },
+  {
+   "ref": "WO-2473",
+   "code": "OHCJMSTRATFORD5001",
+   "desc": "WHITE L/S STRATFORD FLY FRONT CHEF JACKET SZ 50\"",
+   "qty": 7,
+   "due": "2026-12-23",
+   "created": "2026-12-21",
+   "printedAt": "2026-12-21",
+   "customer": "",
+   "k": "WO-2473|OHCJMSTRATFORD5001|PC14001",
+   "fabric": "PC14001",
+   "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
+   "std": 10.85
   }
  ],
- "savedAt": "2026-12-21T07:48:32.085Z"
+ "savedAt": "2026-12-21T07:51:32.293Z"
 }
