@@ -1908,7 +1908,11 @@
    "diff": -101.26,
    "recountOf": "count|CO5001ECO|2026-12-08T14:23:19.971Z",
    "pmOk": true,
-   "pmAt": "2026-12-21T08:24:46.704Z"
+   "pmAt": "2026-12-21T08:24:46.704Z",
+   "closedAt": "2026-12-21T08:24:58.204Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-21T08:24:58.204Z",
+   "exportFile": "StockTake_WriteOff_2026-12-21_0824.csv"
   },
   {
    "k": "count|PC2001ECO|2026-12-16T12:21:10.259Z",
@@ -1934,7 +1938,11 @@
    "diff": -64.15,
    "recountOf": "count|PC2001ECO|2026-12-08T14:23:30.357Z",
    "pmOk": true,
-   "pmAt": "2026-12-21T08:24:48.746Z"
+   "pmAt": "2026-12-21T08:24:48.746Z",
+   "closedAt": "2026-12-21T08:24:58.204Z",
+   "closedHow": "writeoff",
+   "exportedAt": "2026-12-21T08:24:58.204Z",
+   "exportFile": "StockTake_WriteOff_2026-12-21_0824.csv"
   },
   {
    "k": "count|PC2X13383|2026-12-16T12:21:20.727Z",
@@ -2134,5 +2142,5 @@
    "closedHow": "matched"
   }
  ],
- "savedAt": "2026-12-21T08:24:48.746Z"
+ "savedAt": "2026-12-21T08:24:58.506Z"
 }
