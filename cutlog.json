@@ -22606,7 +22606,21 @@
    "fabric": "CO5003ECO",
    "fabName": "BLACK 100% SUSTAINABLE COTTON (X149 - AM8)",
    "std": 2.24
+  },
+  {
+   "ref": "WO-2519",
+   "code": "OHLCJSYORK1401",
+   "desc": "WHITE LADIES S/S YORK PRESS STUD CHEF JACKET SZ 14",
+   "qty": 10,
+   "due": "2027-01-18",
+   "created": "2026-12-21",
+   "printedAt": "2026-12-21",
+   "customer": "",
+   "k": "WO-2519|OHLCJSYORK1401|PC2001ECO",
+   "fabric": "PC2001ECO",
+   "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
+   "std": 14.8
   }
  ],
- "savedAt": "2026-12-21T15:39:32.265Z"
+ "savedAt": "2026-12-21T15:42:07.951Z"
 }
