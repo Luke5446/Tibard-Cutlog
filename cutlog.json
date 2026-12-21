@@ -22908,7 +22908,36 @@
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 0.04,
    "extra": true
+  },
+  {
+   "ref": "WO-2506",
+   "code": "OHCJMOXFORD5001L",
+   "desc": "WHITE L/S DETACH BUTTON OXFORD CHEF JACKET SZ 50\" - LONG",
+   "qty": 1,
+   "due": "2027-01-18",
+   "created": "2026-12-21",
+   "printedAt": "2026-12-21",
+   "customer": "",
+   "k": "WO-2506|OHCJMOXFORD5001L|PC14001",
+   "fabric": "PC14001",
+   "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
+   "std": 1.76
+  },
+  {
+   "ref": "WO-2506",
+   "code": "OHCJMOXFORD5001L",
+   "desc": "WHITE L/S DETACH BUTTON OXFORD CHEF JACKET SZ 50\" - LONG",
+   "qty": 1,
+   "due": "2027-01-18",
+   "created": "2026-12-21",
+   "printedAt": "2026-12-21",
+   "customer": "",
+   "k": "WO-2506|OHCJMOXFORD5001L|MESH2290901",
+   "fabric": "MESH2290901",
+   "fabName": "Coolmax mesh fabric, qual 22909, white",
+   "std": 0.04,
+   "extra": true
   }
  ],
- "savedAt": "2026-12-21T15:43:26.741Z"
+ "savedAt": "2026-12-21T15:43:33.675Z"
 }
