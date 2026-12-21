@@ -22323,7 +22323,21 @@
    "cutAt": "2026-12-21",
    "at": "2026-12-21T11:01:53.437Z",
    "metres": 5.34
+  },
+  {
+   "ref": "WO-2478",
+   "code": "OHCTTLANCASHIREMM03",
+   "desc": "BLACK LANCASHIRE TROUSERS SZ MEDIUM - TALL LEG",
+   "qty": 13,
+   "due": "2027-01-13",
+   "created": "2026-12-21",
+   "printedAt": "2026-12-21",
+   "customer": "",
+   "k": "WO-2478|OHCTTLANCASHIREMM03|PC2003ECO",
+   "fabric": "PC2003ECO",
+   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
+   "std": 23.14
   }
  ],
- "savedAt": "2026-12-21T11:01:53.438Z"
+ "savedAt": "2026-12-21T11:04:43.453Z"
 }
