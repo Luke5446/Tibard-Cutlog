@@ -22520,7 +22520,21 @@
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 1.2,
    "extra": true
+  },
+  {
+   "ref": "WO-2497",
+   "code": "OHAPP0786153",
+   "desc": "KHAKI POLY/COTTON UTILITY BIB APRON BASE",
+   "qty": 24,
+   "due": "2027-01-28",
+   "created": "2026-12-21",
+   "printedAt": "2026-12-21",
+   "customer": "",
+   "k": "WO-2497|OHAPP0786153|PC2X133153",
+   "fabric": "PC2X133153",
+   "fabName": "KHAKI POLY/COTTON 200G (X133 COLOUR 124)",
+   "std": 20.16
   }
  ],
- "savedAt": "2026-12-21T15:26:23.563Z"
+ "savedAt": "2026-12-21T15:28:45.755Z"
 }
