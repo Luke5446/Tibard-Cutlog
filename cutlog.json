@@ -22306,7 +22306,21 @@
    "fabric": "CO5003DEN",
    "fabName": "MURRAY BLACK DENIM 100% COTTON 315GM",
    "std": 2.1
+  },
+  {
+   "ref": "WO-2477",
+   "code": "OHCTTLANCASHIREMM03",
+   "desc": "BLACK LANCASHIRE TROUSERS SZ MEDIUM - TALL LEG",
+   "qty": 3,
+   "due": "2026-12-23",
+   "created": "2026-12-21",
+   "printedAt": "2026-12-21",
+   "customer": "",
+   "k": "WO-2477|OHCTTLANCASHIREMM03|PC2003ECO",
+   "fabric": "PC2003ECO",
+   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
+   "std": 5.34
   }
  ],
- "savedAt": "2026-12-21T10:57:32.819Z"
+ "savedAt": "2026-12-21T11:01:26.607Z"
 }
