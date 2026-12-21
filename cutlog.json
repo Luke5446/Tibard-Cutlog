@@ -18718,7 +18718,13 @@
    "k": "WO-2213|OHAPP065183|PC2083ECO",
    "fabric": "PC2083ECO",
    "fabName": "OLIVE GREEN SUSTAINABLE 65/35 POLY/COTTON (X133 - AM298)",
-   "std": 14.59
+   "std": 14.59,
+   "cutAt": "2026-12-21",
+   "at": "2026-12-21T14:00:11.583Z",
+   "metres": 15.92,
+   "qtyCut": 24,
+   "note": "24 CUT",
+   "adjustedAt": "2026-12-21T14:00:11.583Z"
   },
   {
    "ref": "WO-2214",
@@ -22371,5 +22377,5 @@
    "metres": 5.16
   }
  ],
- "savedAt": "2026-12-21T13:58:56.547Z"
+ "savedAt": "2026-12-21T14:00:11.583Z"
 }
