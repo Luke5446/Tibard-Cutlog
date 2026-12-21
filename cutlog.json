@@ -22265,7 +22265,10 @@
    "k": "WO-2473|OHCJMSTRATFORD5001|PC14001",
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
-   "std": 10.85
+   "std": 10.85,
+   "cutAt": "2026-12-21",
+   "at": "2026-12-21T09:50:55.051Z",
+   "metres": 10.85
   },
   {
    "ref": "S-TIB877871-Pt1",
@@ -22296,5 +22299,5 @@
    "std": 2.1
   }
  ],
- "savedAt": "2026-12-21T09:03:35.554Z"
+ "savedAt": "2026-12-21T09:50:55.051Z"
 }
