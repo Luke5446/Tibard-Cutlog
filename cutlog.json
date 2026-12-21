@@ -22406,7 +22406,21 @@
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
    "std": 28.6
+  },
+  {
+   "ref": "WO-2491",
+   "code": "OHCTLINCOLN2803",
+   "desc": "BLACK LINCOLN SLIM FIT TROUSER SZ 28\"",
+   "qty": 8,
+   "due": "2027-01-20",
+   "created": "2026-12-21",
+   "printedAt": "2026-12-21",
+   "customer": "",
+   "k": "WO-2491|OHCTLINCOLN2803|PCFLEXI03",
+   "fabric": "PCFLEXI03",
+   "fabName": "BLACK FLEXI STRETCH - 65/35 POLY COTTON - 220gm 145cm",
+   "std": 10.88
   }
  ],
- "savedAt": "2026-12-21T15:21:46.297Z"
+ "savedAt": "2026-12-21T15:22:51.247Z"
 }
