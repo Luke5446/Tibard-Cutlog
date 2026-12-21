@@ -22260,7 +22260,21 @@
    "fabric": "PC14001",
    "fabName": "WHITE COOLTEX 1 - 215GSM 50/50 poly cotton - SHADE 002",
    "std": 10.85
+  },
+  {
+   "ref": "S-TIB877871-Pt1",
+   "code": "APB0001",
+   "desc": "WHITE LADIES LONG LENGTH BIB APRON WITH SHAPED BIB FACING AND DARTS, LONG CROSS OVER STRAPS SET INTO BIB TOP AND FASTENED THROUGH EYELETS, WIDE POCKET WITH NO CENTRE STITCH DIVIDE + BETTY'S LOGO",
+   "qty": 4,
+   "due": "2027-01-26",
+   "created": "2026-12-21",
+   "printedAt": "2026-12-21",
+   "customer": "Bettys & Taylors of Harrogate Ltd",
+   "k": "S-TIB877871-Pt1|APB0001|CO5001ECO",
+   "fabric": "CO5001ECO",
+   "fabName": "WHITE 100% SUSTAINABLE COTTON (X149 - AM 5)",
+   "std": 3.02
   }
  ],
- "savedAt": "2026-12-21T07:51:32.293Z"
+ "savedAt": "2026-12-21T07:58:26.641Z"
 }
