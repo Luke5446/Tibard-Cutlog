@@ -22420,7 +22420,21 @@
    "fabric": "PCFLEXI03",
    "fabName": "BLACK FLEXI STRETCH - 65/35 POLY COTTON - 220gm 145cm",
    "std": 10.88
+  },
+  {
+   "ref": "WO-2492",
+   "code": "OHLCJSYORK0801",
+   "desc": "WHITE LADIES S/S YORK PRESS STUD CHEF JACKET SZ 08",
+   "qty": 10,
+   "due": "2027-01-11",
+   "created": "2026-12-21",
+   "printedAt": "2026-12-21",
+   "customer": "",
+   "k": "WO-2492|OHLCJSYORK0801|PC2001ECO",
+   "fabric": "PC2001ECO",
+   "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
+   "std": 14.1
   }
  ],
- "savedAt": "2026-12-21T15:22:51.247Z"
+ "savedAt": "2026-12-21T15:23:25.615Z"
 }
