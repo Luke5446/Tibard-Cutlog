@@ -18869,7 +18869,13 @@
    "k": "WO-2222|OHAPP352815|PC2015ECO",
    "fabric": "PC2015ECO",
    "fabName": "NAVY SUSTAINABLE 65/35 POLY/COTTON (X133 - AM297)",
-   "std": 51.84
+   "std": 51.84,
+   "cutAt": "2026-12-21",
+   "at": "2026-12-21T12:12:32.663Z",
+   "metres": 60,
+   "qtyCut": 108,
+   "note": "108 cut 60.0 USED",
+   "adjustedAt": "2026-12-21T12:12:32.663Z"
   },
   {
    "ref": "S-OH118434-Pt1",
@@ -22356,5 +22362,5 @@
    "std": 5.16
   }
  ],
- "savedAt": "2026-12-21T11:35:56.384Z"
+ "savedAt": "2026-12-21T12:12:32.663Z"
 }
