@@ -22378,7 +22378,21 @@
    "cutAt": "2026-12-21",
    "at": "2026-12-21T13:58:18.367Z",
    "metres": 5.16
+  },
+  {
+   "ref": "WO-2489",
+   "code": "OHLCJSYORK1001",
+   "desc": "WHITE LADIES S/S YORK PRESS STUD CHEF JACKET SZ 10",
+   "qty": 30,
+   "due": "2027-01-11",
+   "created": "2026-12-21",
+   "printedAt": "2026-12-21",
+   "customer": "",
+   "k": "WO-2489|OHLCJSYORK1001|PC2001ECO",
+   "fabric": "PC2001ECO",
+   "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
+   "std": 42.3
   }
  ],
- "savedAt": "2026-12-21T14:00:43.275Z"
+ "savedAt": "2026-12-21T15:20:48.429Z"
 }
