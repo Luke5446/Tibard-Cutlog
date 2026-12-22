@@ -23206,7 +23206,21 @@
    "fabName": "Coolmax mesh fabric, qual 22909, white",
    "std": 1.1,
    "extra": true
+  },
+  {
+   "ref": "WO-2525",
+   "code": "OHAPP0544241",
+   "desc": "SLATE GREY ADJ BIB APRON, SELF FABRIC TIES + POCKET",
+   "qty": 50,
+   "due": "2027-01-27",
+   "created": "2026-12-22",
+   "printedAt": "2026-12-22",
+   "customer": "",
+   "k": "WO-2525|OHAPP0544241|CO5241ECO",
+   "fabric": "CO5241ECO",
+   "fabName": "SLATE GREY 100% SUSTAINABLE COTTON (X149 - AM308)",
+   "std": 51.5
   }
  ],
- "savedAt": "2026-12-22T08:34:51.076Z"
+ "savedAt": "2026-12-22T08:49:55.053Z"
 }
