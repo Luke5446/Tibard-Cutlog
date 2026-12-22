@@ -22417,7 +22417,10 @@
    "k": "WO-2490|OHLCJSYORK1201|PC2001ECO",
    "fabric": "PC2001ECO",
    "fabName": "WHITE SUSTAINABLE 65/35 POLY/COTTON (X133 - AM101)",
-   "std": 28.6
+   "std": 28.6,
+   "cutAt": "2026-12-22",
+   "at": "2026-12-22T08:50:49.404Z",
+   "metres": 28.6
   },
   {
    "ref": "WO-2491",
@@ -23225,5 +23228,5 @@
    "std": 51.5
   }
  ],
- "savedAt": "2026-12-22T08:50:34.064Z"
+ "savedAt": "2026-12-22T08:50:49.404Z"
 }
