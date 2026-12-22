@@ -20317,7 +20317,12 @@
    "k": "WO-2342|OHCTLANCASHIREMM03|PC2003ECO",
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 35.6
+   "std": 35.6,
+   "cutAt": "2026-12-22",
+   "at": "2026-12-22T11:38:03.373Z",
+   "metres": 28.8,
+   "note": "Garment Rating = 1.44m",
+   "adjustedAt": "2026-12-22T11:38:03.373Z"
   },
   {
    "ref": "WO-2343",
@@ -23263,5 +23268,5 @@
    "std": 51.5
   }
  ],
- "savedAt": "2026-12-22T11:13:48.526Z"
+ "savedAt": "2026-12-22T11:38:03.373Z"
 }
