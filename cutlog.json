@@ -23134,7 +23134,21 @@
    "fabric": "CO7003",
    "fabName": "BLACK 3111 COTTON 305GSM 150CM",
    "std": 5.6
+  },
+  {
+   "ref": "S-OH119115-Pt1",
+   "code": "OHCJSCUMBRIA5203",
+   "desc": "BLACK S/S CUMBRIA PRESS STUD POLY/COTTON CHEF JACKET SZ 52\"",
+   "qty": 2,
+   "due": "2027-01-15",
+   "created": "2026-12-22",
+   "printedAt": "2026-12-22",
+   "customer": "Boatyard - Dean Fairbairn",
+   "k": "S-OH119115-Pt1|OHCJSCUMBRIA5203|PC2003ECO",
+   "fabric": "PC2003ECO",
+   "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
+   "std": 3.16
   }
  ],
- "savedAt": "2026-12-21T16:11:59.950Z"
+ "savedAt": "2026-12-22T07:56:15.621Z"
 }
