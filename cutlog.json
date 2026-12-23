@@ -22350,7 +22350,10 @@
    "k": "S-TIB877871-Pt1|APB0001|CO5001ECO",
    "fabric": "CO5001ECO",
    "fabName": "WHITE 100% SUSTAINABLE COTTON (X149 - AM 5)",
-   "std": 3.02
+   "std": 3.02,
+   "cutAt": "2026-12-23",
+   "at": "2026-12-23T08:44:16.230Z",
+   "metres": 3.02
   },
   {
    "ref": "WO-2474",
@@ -23419,5 +23422,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-23T08:30:26.266Z"
+ "savedAt": "2026-12-23T08:44:16.230Z"
 }
