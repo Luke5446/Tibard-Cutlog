@@ -23231,7 +23231,10 @@
    "k": "S-OH119115-Pt1|OHCJSCUMBRIA5203|PC2003ECO",
    "fabric": "PC2003ECO",
    "fabName": "BLACK SUSTAINABLE 65/35 POLY/COTTON (X133 - AM125)",
-   "std": 3.16
+   "std": 3.16,
+   "cutAt": "2026-12-23",
+   "at": "2026-12-23T08:45:32.434Z",
+   "metres": 3.16
   },
   {
    "ref": "WO-2523",
@@ -23422,5 +23425,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-23T08:44:16.230Z"
+ "savedAt": "2026-12-23T08:45:32.434Z"
 }
