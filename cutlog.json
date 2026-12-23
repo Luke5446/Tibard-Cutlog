@@ -21679,7 +21679,13 @@
    "k": "S-OH118721-Pt1|OHAPB0004|CO2218940/66",
    "fabric": "CO2218940/66",
    "fabName": "MALVERLEYS HONEY GOLD / WARM CREAM PRINTED STRIPE 100% COTTON (BASE 2218 OPTIC, 1.48M WIDTH, MANCHESTER MANUFACTURING, 45m+ price)",
-   "std": 43.85
+   "std": 43.85,
+   "cutAt": "2026-12-23",
+   "at": "2026-12-23T08:30:26.266Z",
+   "metres": 48,
+   "qtyCut": 54,
+   "note": "54 CUT 48.0 UESD",
+   "adjustedAt": "2026-12-23T08:30:26.266Z"
   },
   {
    "ref": "WO-2406",
@@ -23413,5 +23419,5 @@
    "extra": true
   }
  ],
- "savedAt": "2026-12-22T16:10:41.476Z"
+ "savedAt": "2026-12-23T08:30:26.266Z"
 }
