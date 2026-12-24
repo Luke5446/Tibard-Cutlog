@@ -2181,7 +2181,8 @@
    "day": "2026-12-24",
    "code": "CMP-WEB-PU-25-286",
    "abc": "C",
-   "at": "2026-12-24T09:18:27.273Z"
+   "at": "2026-12-24T09:18:27.273Z",
+   "countedK": "count|CMP-WEB-PU-25-286|2026-12-24T09:19:40.615Z"
   },
   {
    "k": "pick|2026-12-24|PC2X13306",
@@ -2190,7 +2191,31 @@
    "code": "PC2X13306",
    "abc": "C",
    "at": "2026-12-24T09:18:27.273Z"
+  },
+  {
+   "k": "count|CMP-WEB-PU-25-286|2026-12-24T09:19:40.615Z",
+   "kind": "count",
+   "code": "CMP-WEB-PU-25-286",
+   "name": "SILVER GREY 25MM POLYURETHENE WEBBING",
+   "supName": "Newlace Ltd",
+   "day": "2026-12-24",
+   "at": "2026-12-24T09:19:40.615Z",
+   "counted": 100,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-12-24",
+   "abc": "C",
+   "expected": {
+    "inSage": 100,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 100,
+    "sageAt": "2026-12-23"
+   },
+   "diff": 0,
+   "sageStale": true
   }
  ],
- "savedAt": "2026-12-24T09:18:27.273Z"
+ "savedAt": "2026-12-24T09:20:07.243Z"
 }
