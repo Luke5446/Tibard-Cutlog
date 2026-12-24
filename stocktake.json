@@ -2191,7 +2191,8 @@
    "day": "2026-12-24",
    "code": "PC2X13306",
    "abc": "C",
-   "at": "2026-12-24T09:18:27.273Z"
+   "at": "2026-12-24T09:18:27.273Z",
+   "countedK": "count|PC2X13306|2026-12-24T09:31:02.973Z"
   },
   {
    "k": "count|CMP-WEB-PU-25-286|2026-12-24T09:19:40.615Z",
@@ -2240,7 +2241,31 @@
    },
    "diff": 19.04,
    "sageStale": true
+  },
+  {
+   "k": "count|PC2X13306|2026-12-24T09:31:02.973Z",
+   "kind": "count",
+   "code": "PC2X13306",
+   "name": "BURGUNDY POLY/COTTON 200G (X133 COLOUR 133)",
+   "supName": "Tiajo Comercio De Texteis LDA",
+   "day": "2026-12-24",
+   "at": "2026-12-24T09:31:02.973Z",
+   "counted": 28.8,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-12-24",
+   "abc": "C",
+   "expected": {
+    "inSage": 41.35,
+    "cutLive": 12.6,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 28.75,
+    "sageAt": "2026-12-23"
+   },
+   "diff": 0.05,
+   "sageStale": true
   }
  ],
- "savedAt": "2026-12-24T09:30:26.654Z"
+ "savedAt": "2026-12-24T09:31:04.508Z"
 }
