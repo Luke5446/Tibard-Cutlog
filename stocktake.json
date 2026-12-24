@@ -2165,7 +2165,8 @@
    "day": "2026-12-22",
    "code": "PC2028",
    "abc": "C",
-   "at": "2026-12-22T08:02:49.687Z"
+   "at": "2026-12-22T08:02:49.687Z",
+   "countedK": "count|PC2028|2026-12-24T09:30:19.208Z"
   },
   {
    "k": "pick|2026-12-22|CO6034",
@@ -2215,7 +2216,31 @@
    },
    "diff": 0,
    "sageStale": true
+  },
+  {
+   "k": "count|PC2028|2026-12-24T09:30:19.208Z",
+   "kind": "count",
+   "code": "PC2028",
+   "name": "BLACK/WHITE CHECK GINGHAM P/C 190GSM 150CM",
+   "supName": "P&R Fabrics Ltd",
+   "day": "2026-12-24",
+   "at": "2026-12-24T09:30:19.208Z",
+   "counted": 25,
+   "note": "",
+   "why": "pick",
+   "listedOn": "2026-12-22",
+   "abc": "C",
+   "expected": {
+    "inSage": 5.96,
+    "cutLive": 0,
+    "notWrittenOff": 0,
+    "waiting": 0,
+    "toHand": 5.96,
+    "sageAt": "2026-12-23"
+   },
+   "diff": 19.04,
+   "sageStale": true
   }
  ],
- "savedAt": "2026-12-24T09:20:07.243Z"
+ "savedAt": "2026-12-24T09:30:26.654Z"
 }
